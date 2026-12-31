@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T17:36:17+00:00",
+ "updated": "2026-12-31T22:55:54+00:00",
  "sources": [
   {
    "name": "প্রথম আলো",
-   "count": 25
+   "count": 14
   },
   {
    "name": "বিডিনিউজ২৪",
@@ -100,15 +100,70 @@
  ],
  "top": [
   {
-   "id": "e3860d67d83a",
-   "title": "সিলেটের তামাবিল সীমান্তে অনুপ্রবেশ, বিজিবির হাতে বিএসএফ সদস্য আটক",
-   "link": "https://www.dhakapost.com/country/509553",
+   "id": "b7a29b007fbb",
+   "title": "আতশবাজি, ঘণ্টা, ড্রোন শো: বর্ণিল আয়োজনে নতুন বছরকে বরণ করছে বিশ্ব",
+   "link": "https://www.bbc.co.uk/bengali/live/cm622xl2j9l4t?at_medium=RSS&at_campaign=rss",
+   "source": "বিবিসি বাংলা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/250f/live/e61d1a30-0531-11f2-99bc-6bc8f8b395ce.jpg",
+   "summary": "বিশ্বের বিভিন্ন অঞ্চল ইংরেজি নতুন বছর ২০২৭ সালকে স্বাগত জানাচ্ছে নানা আয়োজনে। অন্যান্য অঞ্চলের তুলনায় বেশ কয়েক ঘণ্টা আগে নতুন বছরকে স্বাগত জানিয়েছেন প্রশান্ত মহাসাগরের পূর্ব দিকের ছোটো দ্বীপগুলোর বাসিন্দারা।",
+   "published": 1798757751,
+   "score": 24.0
+  },
+  {
+   "id": "56cbb41f8813",
+   "title": "৩৯ বছর পর ঢাবিতে প্রথম বর্ষে ক্লাস করবেন বিএনপির এমপি কামরুজ্জামান রতন",
+   "link": "https://www.dhakapost.com/campus/509563",
    "source": "ঢাকা পোস্ট",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/dhaka-post-9-20261231225737.jpg?cid=509553",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/du-logo-20270101033222.jpg?cid=509563",
    "summary": "",
-   "published": 1798736306,
-   "score": 23.68
+   "published": 1798752742,
+   "score": 23.3
+  },
+  {
+   "id": "65f6c48ef7af",
+   "title": "প্রবাসী আয় কমায় ও ডলার বিক্রির কারণে রিজার্ভ কমে ২৮ বিলিয়ন ডলারের ঘরে",
+   "link": "https://www.prothomalo.com/business/bank/ftgb70e8ks",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2025-09-15/a25kk0eg/10.avif",
+   "summary": "আন্তর্জাতিক মুদ্রা তহবিলের (আইএমএফ) হিসাবপদ্ধতি বিপিএম৬ অনুযায়ী গত ২৪ ডিসেম্বর রিজার্ভের পরিমাণ ছিল ২ হাজার ৯২৫ কোটি মার্কিন ডলার।",
+   "published": 1798748541,
+   "score": 22.72
+  },
+  {
+   "id": "bbd121991752",
+   "title": "মা হচ্ছেন তাসনিম জারা",
+   "link": "https://www.dhakapost.com/social-media/509561",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/tasnim-jara-a-20270101021839.jpg?cid=509561",
+   "summary": "",
+   "published": 1798748319,
+   "score": 22.69
+  },
+  {
+   "id": "77c884bbcd86",
+   "title": "সিলেট সীমান্তে বিএসএফ সদস্য আটক, বিজিবির কাছে হস্তান্তর",
+   "link": "https://www.ajkerpatrika.com/bangladesh/sylhet/ajpnrhbf0hepe",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/BSF-39ab24.jpg",
+   "summary": "সিলেটের তামাবিল সীমান্তের সোনাটিলা এলাকায় বাংলাদেশের ভেতরে প্রবেশের অভিযোগে বিএসএফের এক সদস্যকে আটক করেন স্থানীয়রা। পরে তাঁকে বিজিবির কাছে হস্তান্তর করা হয়। বিজিবি জানিয়েছে, পতাকা বৈঠকের মাধ্যমে তাঁকে ফেরত পাঠানোর উদ্যোগ",
+   "published": 1798741686,
+   "score": 21.77
+  },
+  {
+   "id": "a75301132365",
+   "title": "থার্টিফার্স্টের রাতে মিরপুরে বাসার ছাদে আগুন, ফানুসের সন্দেহ",
+   "link": "https://www.dhakapost.com/national/509556",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/fireaa-20270101002409.jpg?cid=509556",
+   "summary": "",
+   "published": 1798741449,
+   "score": 21.74
   },
   {
    "id": "fbb50ec569db",
@@ -119,51 +174,337 @@
    "image": "https://images.ajkerpatrika.com/original_images/jnprssn-mntrnly.jpg",
    "summary": "যশোর ও নড়াইলের জেলা প্রশাসককে (ডিসি) দায়িত্ব থেকে প্রত্যাহার করেছে সরকার। এ বিষয়ে আজ বৃহস্পতিবার (৩১ ডিসেম্বর) রাতে পৃথক প্রজ্ঞাপন জারি করেছে জনপ্রশাসন মন্ত্রণালয়। বিস্তারিত",
    "published": 1798736005,
-   "score": 23.64
+   "score": 20.98
   },
   {
-   "id": "30c6afb46727",
-   "title": "‘শেখ হাসিনা ফিরলে কোপাব’, মেসেজ দিয়ে বাকৃবিতে নিষিদ্ধ ছাত্রলীগ কর্মী আটক",
-   "link": "https://www.ajkerpatrika.com/bangladesh/mymensingh/ajpxi3pagchyg",
+   "id": "cba8e840c0e8",
+   "title": "বুর্জ খলিফার আতশবাজি, ড্রোন শো ও সার্কাসে ২০২৭ সালকে বরণ করল দুবাই",
+   "link": "https://www.dhakapost.com/probash/509565",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/burge-khalifa-dubai-20270101044150.jpg?cid=509565",
+   "summary": "",
+   "published": 1798756910,
+   "score": 13.88
+  },
+  {
+   "id": "faf7ad471bb6",
+   "title": "শিক্ষার্থীদের জন্য সুখবর, আবারও শুরু হচ্ছে উপবৃত্তির আবেদন",
+   "link": "https://www.dhakapost.com/national/509564",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/prime-minister-help-trust-20270101040931.jpg?cid=509564",
+   "summary": "",
+   "published": 1798754971,
+   "score": 13.61
+  },
+  {
+   "id": "97d9f7ae1b45",
+   "title": "আজকের নামাজের সময়সূচি: ০১ জানুয়ারি ২০২৭",
+   "link": "https://www.ajkerpatrika.com/islam/ajp2cty1skivb",
    "source": "আজকের পত্রিকা",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/বাকৃবি-ae52ce.jpg",
-   "summary": "ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরা নিয়ে ফেসবুকে পোস্ট দেওয়ার পাশাপাশি এক সহপাঠীকে মেসেঞ্জারে ‘শেখ হাসিনা ফিরলে দুজনকে কোপাব’ লিখে হুমকি দেওয়ার অভিযোগ উঠেছে বাংলাদেশ কৃষি বিশ্ববিদ্যালয়ের (বাকৃবি) এক ছাত",
-   "published": 1798734668,
-   "score": 23.46
+   "image": "https://images.ajkerpatrika.com/original_images/Jummah-juma-Friday-salat-time-Islam-namaz.jpg",
+   "summary": "নামাজ আমাদের জীবনের এক অবিচ্ছেদ্য অংশ। একজন মুমিনের জন্য নামাজ হলো আধ্যাত্মিক প্রশান্তি ও জীবনের বরকত লাভের সর্বোত্তম মাধ্যম। প্রতিদিন সময়মতো নামাজ আদায় করা প্রতিটি মুসলমানের ওপর ফরজ। নিচে ঢাকা ও তার পার্শ্ববর্তী এলাকার ",
+   "published": 1798750854,
+   "score": 13.04
   },
   {
-   "id": "601516779ffd",
-   "title": "সালতামামি ২০২৬ : শিল্প-সাহিত্য হারালো যাদের | বিশেষ প্রতিবেদন | বাংলাদেশ সংবাদ সংস্থা (বাসস)",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LeHFINF9ZYVJBeDRmX2hfTTNNSXBvZnQ5YnVrcFBEU3RwZUU3T1pIZVR3VXZNOGE1OGV3LXlWQkVSQ2pzMjhhblp5TnppU1d6azVMV1NkUkYzOTNaNjI1azF3?oc=5",
-   "source": "Bangladesh Sangbad Sangstha (BSS)",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bssnews.net&sz=64",
-   "image": "",
-   "summary": "সালতামামি ২০২৬ : শিল্প-সাহিত্য হারালো যাদের | বিশেষ প্রতিবেদন | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS) ২০২৬: যে মৃত্যু নাড়িয়ে দিয়েছে এ শহরকে, যে প্রয়াণে ধাক্কা খেয়েছে কলকাতার বিনোদনদুনিয়া Anandab",
-   "published": 1798730640,
-   "score": 20.9
+   "id": "53900662ccf0",
+   "title": "ভারতের অঙ্গরাজ্য হওয়ার জন্য দেশ স্বাধীন করিনি: আবদুস সালাম",
+   "link": "https://www.prothomalo.com/politics/r90m8n1dpx",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/5h8d4ab3/Abdus-Salam-01.jpeg",
+   "summary": "তিনি বলেছেন, বাংলাদেশের এক ইঞ্চি জমির মর্যাদা রক্ষায় প্রয়োজনে জীবন দিতে হবে, তবু আপস করা যাবে না।",
+   "published": 1798750764,
+   "score": 13.03
   },
   {
-   "id": "d6553d8ae503",
-   "title": "শেখ হাসিনার ফেরার চেষ্টার আগের রাতে নিজের ভূমিকা কী ছিল, জানালেন রাশেদ",
-   "link": "https://www.jagonews24.com/politics/news/1196124",
+   "id": "dc044821bd93",
+   "title": "খুলনায় আতঙ্ক কাটছেই না: এক বছরে ৯২ হত্যাকাণ্ড",
+   "link": "https://www.ajkerpatrika.com/bangladesh/khulna/ajp6nw22r92wo",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/Untitled-2-4e90f7.jpg",
+   "summary": "দেশের অন্যান্য অঞ্চলের তুলনায় ২০২৬ সালে খুনখারাপি, চাঁদাবাজি, মব, গোলাগুলিসহ অপরাধপ্রবণতার কারণে আলোচনায় ছিল খুলনা। নগর ও জেলায় হত্যা মামলা হয়েছে ৮৭টি। হত্যাকাণ্ডের ঘটনা ঘটেছে ৯২টি। বিস্তারিত",
+   "published": 1798750702,
+   "score": 13.02
+  },
+  {
+   "id": "72da7c5475da",
+   "title": "যশোরের নতুন পুলিশ সুপার তৌহিদুল আরিফ",
+   "link": "https://www.dhakapost.com/country/509562",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/police-super-jashore-20270101025540.jpg?cid=509562",
+   "summary": "",
+   "published": 1798750540,
+   "score": 13.0
+  },
+  {
+   "id": "bee89b6136c5",
+   "title": "ভোলার বোরহানউদ্দিন: সড়ক পাকা হয়নি তিন বছরেও, উড়ছে ধুলা",
+   "link": "https://www.ajkerpatrika.com/bangladesh/bhola/ajp6d9z87qhce",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/রাস্তা-2-0da291.jpg",
+   "summary": "ভোলার বোরহানউদ্দিন উপজেলার সাচড়া ইউনিয়নের দরুন বাজার থেকে সোনা বাজার পর্যন্ত ছয় কিলোমিটার সড়ক পাকাকরণের কাজ প্রায় তিন বছরেও শেষ করতে পারেনি ঠিকাদারি প্রতিষ্ঠান। সড়কের কাজ মাঝপথে বন্ধ থাকায় দীর্ঘদিন ধরে দুর্ভোগ পোহাচ্ছেন ",
+   "published": 1798750103,
+   "score": 12.94
+  },
+  {
+   "id": "acab11932cdf",
+   "title": "বরিশাল বিভাগীয় পুলিশ হাসপাতাল: ১৪ হাজার পুলিশের জন্য ৪ চিকিৎসক",
+   "link": "https://www.ajkerpatrika.com/bangladesh/barisal/ajprp5eu7u2ah",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/বিভাগীয়-পুলিশ-f425b9.jpg",
+   "summary": "প্রায় ১৪ হাজার পুলিশ সদস্য ও তাঁদের পরিবারের চিকিৎসাসেবার দায়িত্ব বরিশাল বিভাগীয় পুলিশ হাসপাতালের। অথচ হাসপাতালটিতে চিকিৎসক রয়েছেন মাত্র চারজন। প্রতিদিন গড়ে ৫০০ রোগীর চাপ সামলাতে গিয়ে হিমশিম খাচ্ছেন তাঁরা। ফলে দীর্ঘ সময় ",
+   "published": 1798749816,
+   "score": 12.9
+  },
+  {
+   "id": "db9adf400b84",
+   "title": "ঢাকা বিশ্ববিদ্যালয়ের হলে ঝুলন্ত অবস্থায় শিক্ষার্থীকে উদ্ধার, হাসপাতালে নেওয়ার পর মৃত ঘোষণা",
+   "link": "https://www.prothomalo.com/bangladesh/capital/88310quw9k",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo/import/media/2017/08/18/7f5d1edb8552aedeb9fb0a48e86d8e3d-5996e94ebf1d6.jpg",
+   "summary": "ওই শিক্ষার্থীর নাম মেহেদী হাসান। তিনি বিশ্ববিদ্যালয়ের ম্যানেজমেন্ট বিভাগের ২০২০-২১ শিক্ষাবর্ষের শিক্ষার্থী। তাঁর বাড়ি গোপালগঞ্জ জেলার মুকসুদপুর এলাকায়। তবে তাঁর পরিবার খুলনায় থাকত।",
+   "published": 1798749770,
+   "score": 12.89
+  },
+  {
+   "id": "c2c0d17bb71e",
+   "title": "গোপালগঞ্জ হয়ে ১১ জেলার যান চলাচল স্বাভাবিক, ফিরছে স্বস্তি",
+   "link": "https://www.prothomalo.com/bangladesh/m5zs22efci",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/em3q5r0a/Capture.PNG",
+   "summary": "সেনাবাহিনীসহ যৌথ বাহিনীর টহল–অভিযান। খুলছে দোকানপাট। টানা ১১ দিনের অবরোধের পর সচল হয়েছে ঢাকা–বরিশাল মহাসড়কের টেকেরহাট অংশ।",
+   "published": 1798749363,
+   "score": 12.83
+  },
+  {
+   "id": "348102c9b0a0",
+   "title": "আগামী আগস্টের আগেই শেষ হবে বিচারকাজ",
+   "link": "https://www.ajkerpatrika.com/national/ajpvsseso6grw",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/Aminul-Islam-30cd4c.jpg",
+   "summary": "জুলাই-আগস্টের আন্দোলন চলাকালে মানবতাবিরোধী অপরাধের বিচারের জন্য পুনর্গঠিত আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল এ পর্যন্ত ১০টি মামলার রায় দিয়েছেন। বিচারাধীন রয়েছে বেশ কয়েকটি। বিচারপ্রক্রিয়া নিয়ে কথা বলেছেন ট্রাইব্যুনালের চিফ প্",
+   "published": 1798749149,
+   "score": 12.8
+  },
+  {
+   "id": "a8ae9eb08e2d",
+   "title": "নতুন বছরের অর্থনীতি: প্রবৃদ্ধি বাড়ানোর চেয়ে বড় চ্যালেঞ্জ আস্থা ফেরানো",
+   "link": "https://www.ajkerpatrika.com/business/ajp5s3fgz475t",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/arthnt-ekhno-skcnmkh-07_h2398Lk.jpg",
+   "summary": "নতুন বছর মানেই অর্থনীতিতে নতুন সম্ভাবনার প্রত্যাশা। কিন্তু ২০২৭ সালের শুরুতে দেশের সামনে সম্ভাবনার চেয়ে পুরোনো সংকটের বোঝাই বেশি। মূল্যস্ফীতির চাপ, দুর্বল ব্যাংকব্যবস্থা, বেসরকারি বিনিয়োগে স্থবিরতা, জ্বালানি অনিশ্চয়তা ও ",
+   "published": 1798748731,
+   "score": 12.75
+  },
+  {
+   "id": "8544acfa6a17",
+   "title": "ক্র্যাবের সভাপতি আলাউদ্দিন, সাধারণ সম্পাদক সিরাজুল",
+   "link": "https://www.prothomalo.com/bangladesh/n87obtljip",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/zk53leod/crab.jpeg",
+   "summary": "বৃহস্পতিবার নির্বাচনের ফল ঘোষণা করা হয়। এর আগে সকাল ৯টা থেকে বিকেল ৪টা পর্যন্ত ভোট গ্রহণ চলে।",
+   "published": 1798748487,
+   "score": 12.71
+  },
+  {
+   "id": "8b97048caf7c",
+   "title": "আইনশৃঙ্খলা: বন্ধ করা যাচ্ছে না মব",
+   "link": "https://www.ajkerpatrika.com/national/ajp9qmx89iwx2",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/sbrstr-mntrnly_3dTyL1o.jpg",
+   "summary": "কোনোভাবেই বন্ধ করা যাচ্ছে না ‘মব ভায়োলেন্স’ বা বেআইনিভাবে দলবদ্ধ বিশৃঙ্খলার ঘটনা। ড. মুহাম্মদ ইউনূসের অন্তর্বর্তী সরকারের আমলে শুরু হওয়া মব সহিংসতা নির্বাচিত সরকার দায়িত্ব নেওয়ার ১০ মাস পরও তেমন নিয়ন্ত্রণে আসেনি। মাঝে কি",
+   "published": 1798748460,
+   "score": 12.71
+  },
+  {
+   "id": "d62f476e1072",
+   "title": "ডিকাবের সভাপতি রাশেদ মেহেদী, সা. সম্পাদক আশিকুর",
+   "link": "https://www.prothomalo.com/bangladesh/vohac209i0",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/81afmhwg/Untitled-2.jpg",
+   "summary": "ডিপ্লোমেটিক করেসপনডেন্টস অ্যাসোসিয়েশন বাংলাদেশের (ডিকাব) নতুন সভাপতি রাশেদ মেহেদী এবং সাধারণ সম্পাদক নির্বাচিত হয়েছেন মো. আশিকুর রহমান।",
+   "published": 1798748274,
+   "score": 12.68
+  },
+  {
+   "id": "dd72633a226c",
+   "title": "আতশবাজির আলোর ঝলকানিতে নতুন বর্ষবরণ",
+   "link": "https://www.prothomalo.com/bangladesh/capital/afl5oo608e",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/cg36zl77/Dhaka-New-Year-01.jpeg",
+   "summary": "মধ্যরাতে আতশবাজির আলোর ঝলকানিতে খ্রিষ্টীয় নতুন বছর ২০২৭ কে বরণ করে নিলেন ঢাকার বাসিন্দারা।",
+   "published": 1798747630,
+   "score": 12.59
+  },
+  {
+   "id": "1e16383d6b83",
+   "title": "ঢাবিতে প্রবেশে কড়াকড়ি, থার্টিফার্স্টের রাতে ফাঁকা ক্যাম্পাস",
+   "link": "https://www.dhakapost.com/campus/509560",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/checking-20270101015416.jpg?cid=509560",
+   "summary": "",
+   "published": 1798746856,
+   "score": 12.49
+  },
+  {
+   "id": "b7cd9785af26",
+   "title": "ঢাবির হলকক্ষে শিক্ষার্থীর মৃত্যু, মিলল চিরকুট",
+   "link": "https://www.dhakapost.com/campus/509559",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/dath-s-20270101012709.jpg?cid=509559",
+   "summary": "",
+   "published": 1798745229,
+   "score": 12.26
+  },
+  {
+   "id": "326783f8997f",
+   "title": "প্রপদ কার্যালয়, পাঠক সমাবেশ ও জাবি শিক্ষক রেজওয়ানা করিমের কক্ষে হামলা একই সুতায় গাঁথা",
+   "link": "https://www.prothomalo.com/bangladesh/uifockxpa2",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2025-12-19/ulzbxw1w/%E0%A6%97%E0%A6%A3%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%95-%E0%A6%85%E0%A6%A7%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BF.avif",
+   "summary": "এসব ঘটনাকে ‘পরিকল্পিত অপচেষ্টা’ উল্লেখ করে গণতান্ত্রিক অধিকার কমিটি বলেছে, ঘটনাগুলো একই সুতায় গাঁথা।",
+   "published": 1798745053,
+   "score": 12.24
+  },
+  {
+   "id": "0e92b7a3e426",
+   "title": "নতুন বছরের শুরুতেই ৪ জেলার এসপি পদে রদবদল",
+   "link": "https://www.dhakapost.com/national/509558",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/police-super-20270101011236.jpg?cid=509558",
+   "summary": "",
+   "published": 1798744356,
+   "score": 12.14
+  },
+  {
+   "id": "e53c14287ac8",
+   "title": "আপিল বিভাগে গত বছরের তুলনায় মামলা নিষ্পত্তি বেড়েছে ৮৭ শতাংশের বেশি বেড়েছে",
+   "link": "https://www.prothomalo.com/bangladesh/dgkc6vq50u",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-07-02/zc58a8zg/Supreme.png",
+   "summary": "বিজ্ঞপ্তি অনুযায়ী, ২০২৫ সালের তুলনায় ২০২৬ সালে আপিল বিভাগে মামলা নিষ্পত্তি বেড়েছে ৮৭ দশমিক ২ শতাংশ। আর হাইকোর্ট বিভাগে বেড়েছে ৯০ দশমিক ৩ শতাংশ।",
+   "published": 1798743223,
+   "score": 11.98
+  },
+  {
+   "id": "692a15e0c8b2",
+   "title": "খুলনা রেঞ্জের ডিআইজি এলেন ঢাকা রেঞ্জের দায়িত্বে, শরীয়তপুর-ময়মনসিংহের এসপিও বদল",
+   "link": "https://www.prothomalo.com/bangladesh/ku8taj3ahz",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-11-23/7pu2jjyk/WhatsApp-Image-2026-11-23-at-12.46.48-PM.jpeg",
+   "summary": "মৃত্যুদণ্ডপ্রাপ্ত শেখ হাসিনার পেট্রাপোল সীমান্তে আসার আগের রাতে যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের তৎপরতা ঠেকাতে ভূমিকার জন্য আলোচিত হয়েছিলেন পুলিশের খুলনা রেঞ্জের উপমহাপরিদর্শক (ডিআইজি) মো. রেজাউল করিম।",
+   "published": 1798743187,
+   "score": 11.98
+  },
+  {
+   "id": "1cf868cd82e5",
+   "title": "ময়মনসিংহে কম্বল পেলেন ২৪০ জন",
+   "link": "https://www.prothomalo.com/bangladesh/district/qctak7xf2c",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/4da722fi/mymensingh11111111111111111111111.jpg",
+   "summary": "শীতার্ত মানুষের খোঁজ নিতে কম্বল বিতরণের আগের দুই দিন গ্রামে গ্রামে ঘুরেছেন ময়মনসিংহ বন্ধুসভার সদস্যরা।",
+   "published": 1798743141,
+   "score": 11.97
+  },
+  {
+   "id": "623865f6d2ce",
+   "title": "কড়াকড়ি নিরাপত্তার মধ্যেও রাজধানীতে আতশবাজি ও ফানুসে নতুন বছর বরণ",
+   "link": "https://www.ajkerpatrika.com/bangladesh/dhaka/ajpprca00r5gn",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/2027-667222.jpg",
+   "summary": "ইংরেজি নববর্ষ ২০২৭-এর প্রথম প্রহরে আলোকসজ্জা ও আতশবাজিতে মুখর ছিল রাজধানী ঢাকা। আতশবাজি, পটকা ও ফানুস ওড়ানোর নিষেধাজ্ঞা উপেক্ষার অভিযোগ ওঠে। নিরাপত্তায় চেকপোস্ট, তল্লাশি ও বাড়তি টহল দেয় পুলিশ। মিরপুর-১৪-তে একটি ছাদের আগু",
+   "published": 1798742984,
+   "score": 11.95
+  },
+  {
+   "id": "e6f5e8406c76",
+   "title": "নিষেধাজ্ঞা উপেক্ষা করে পটকা-আতশবাজিতে নতুন বছর উদযাপন",
+   "link": "https://www.dhakapost.com/national/509557",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/thirty-fist-20270101003940.jpg?cid=509557",
+   "summary": "",
+   "published": 1798742380,
+   "score": 11.86
+  },
+  {
+   "id": "be2588327065",
+   "title": "ভুয়া গুদামে সার ডিলার নিয়োগ, পানির পাইপ-শৌচাগারেও অনিয়ম",
+   "link": "https://www.jagonews24.com/economy/news/1196159",
    "source": "জাগো নিউজ",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
    "image": "",
-   "summary": "শেখ হাসিনার ফেরার চেষ্টার আগের রাতে নিজের ভূমিকা কী ছিল, জানালেন রাশেদ",
-   "published": 1798730113,
-   "score": 20.82
+   "summary": "দেশের চার জেলায় বিভিন্ন সরকারি প্রকল্প ও প্রতিষ্ঠানে অনিয়ম, দুর্নীতি এবং অর্থ আত্মসাতের অভিযোগে অভিযান চালিয়েছে দুর্নীতি দমন কমিশনের (দুদক) এনফোর্সমেন্ট ইউনিট...",
+   "published": 1798756530,
+   "score": 11.83
   },
   {
-   "id": "b7a29b007fbb",
-   "title": "আতশবাজি, ঘণ্টা, ড্রোন শো: বর্ণিল আয়োজনে নতুন বছরকে বরণ করছে বিশ্ব",
-   "link": "https://www.bbc.co.uk/bengali/live/cm622xl2j9l4t?at_medium=RSS&at_campaign=rss",
-   "source": "বিবিসি বাংলা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/250f/live/e61d1a30-0531-11f2-99bc-6bc8f8b395ce.jpg",
-   "summary": "বিশ্বের বিভিন্ন অঞ্চল ইংরেজি নতুন বছর ২০২৭ সালকে স্বাগত জানাচ্ছে নানা আয়োজনে। অন্যান্য অঞ্চলের তুলনায় বেশ কয়েক ঘণ্টা আগে নতুন বছরকে স্বাগত জানিয়েছেন প্রশান্ত মহাসাগরের পূর্ব দিকের ছোটো দ্বীপগুলোর বাসিন্দারা।",
-   "published": 1798738575,
-   "score": 14.0
+   "id": "354bd66d4305",
+   "title": "চাঁদপুরে শটগান-কার্তুজ ও গাঁজাসহ যুবক গ্রেপ্তার",
+   "link": "https://www.dhakapost.com/country/509555",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/short-gan-20261231235724.jpg?cid=509555",
+   "summary": "",
+   "published": 1798739844,
+   "score": 11.51
+  },
+  {
+   "id": "508cfecdfe10",
+   "title": "প্রাইম ব্যাংক নিউ ইয়ার কাপ গলফ টুর্নামেন্টের সমাপনী ও পুরস্কার বিতরণী অনুষ্ঠিত",
+   "link": "https://www.ajkerpatrika.com/bangladesh/dhaka/ajpy9sywpebju",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/army-golf-8bc363.jpg",
+   "summary": "ঢাকা সেনানিবাসের আর্মি গলফ ক্লাবে আজ বৃহস্পতিবার ৫ম প্রাইম ব্যাংক নিউ ইয়ার কাপ গলফ টুর্নামেন্ট ২০২৬-এর সমাপনী ও পুরস্কার বিতরণী অনুষ্ঠান অনুষ্ঠিত হয়েছে। অনুষ্ঠানে সেনাপ্রধান জেনারেল ওয়াকার-উজ-জামান, এসবিপি, ওএসপি, এসজিপি",
+   "published": 1798738839,
+   "score": 11.37
+  },
+  {
+   "id": "5600b561e707",
+   "title": "সিলেটে ছাত্র জোট-ছাত্রশক্তির সংঘর্ষ, আহত ৮",
+   "link": "https://www.dhakapost.com/country/509554",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/conflict-ncp-democratic-chatrajot-20261231233700.jpg?cid=509554",
+   "summary": "",
+   "published": 1798738620,
+   "score": 11.34
+  },
+  {
+   "id": "1e425c0c45ad",
+   "title": "নিরাপত্তার কারণে বন্ধ থাকা বেনাপোল রুটের সব ট্রেন চালু হচ্ছে আজ",
+   "link": "https://www.jagonews24.com/country/news/1196158",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "নতুন বছরের প্রথম দিন শুক্রবার (১ জানুয়ারি) থেকে যশোরের বেনাপোল থেকে দুটি আন্তনগর ও একটি কমিউটার ট্রেন আবারও চলবে। বৃহস্পতিবার (৩১ ডিসেম্বর) রেলওয়ে পশ্চিম অঞ্চলের জেনারেল ম্যানেজারের সই করা এক পত্রে বিষয়টি জানা গেছে...",
+   "published": 1798752495,
+   "score": 11.27
   },
   {
    "id": "050bfa417069",
@@ -172,75 +513,20 @@
    "source": "আজকের পত্রিকা",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
    "image": "https://images.ajkerpatrika.com/original_images/নিহত-6ce222.jpg",
-   "summary": "শেরপুরের ঝিনাইগাতীতে দুলাল কোচ নামে এক ক্ষুদ্র নৃগোষ্ঠীর যুবকের রক্তাক্ত মরদেহ উদ্ধার করেছে পুলিশ। বৃহস্পতিবার দুপুরে উপজেলার নলকুড়া ইউনিয়নের ডাকাবর গ্রামের মো. আলমগীর হোসেনের বাড়ি থেকে তাঁর মরদেহ উদ্ধার করা হয়। এ সময় পু",
+   "summary": "শেরপুরের ঝিনাইগাতীতে দুলাল কোচ নামের এক ক্ষুদ্র নৃগোষ্ঠীর যুবকের রক্তাক্ত মরদেহ উদ্ধার করেছে পুলিশ। আজ বৃহস্পতিবার দুপুরে উপজেলার নলকুড়া ইউনিয়নের ডাকাবর গ্রামের মো. আলমগীর হোসেনের বাড়ি থেকে তাঁর মরদেহ উদ্ধার করা হয়। এ সম",
    "published": 1798738063,
-   "score": 13.93
+   "score": 11.27
   },
   {
    "id": "1674042a4343",
-   "title": "চীনের সঙ্গে উত্তেজনার কারণ হতে পারেন মঙ্গোলিয়ার ১১ বছর বয়সী নতুন ধর্মীয় নেতা",
+   "title": "চীনের সঙ্গে উত্তেজনার কারণ হতে পারে মঙ্গোলিয়ার ১১ বছর বয়সী নতুন ধর্মীয় নেতা",
    "link": "https://www.ajkerpatrika.com/international/asia/ajpjrotrolgw7",
    "source": "আজকের পত্রিকা",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
    "image": "https://images.ajkerpatrika.com/original_images/ruyjhngfiujm-1d647f.jpg",
-   "summary": "মঙ্গোলিয়ার নতুন আধ্যাত্মিক নেতা হিসেবে নির্বাচিত হয়েছে ১১ বছর বয়সী এক বালক। তিব্বতি বৌদ্ধধর্মের কয়েক শতাব্দী পুরোনো ঐতিহ্য অনুসরণ করে তাকে জেবৎসুন্দাম্বা খুতুখতু বা বোগদ গেগেনের দশম পুনর্জন্ম হিসেবে স্বীকৃতি দেওয়া হয়েছে।",
+   "summary": "মঙ্গোলিয়ার নতুন আধ্যাত্মিক নেতা হিসেবে নির্বাচিত হয়েছে ১১ বছর বয়সী এক কিশোর। তিব্বতি বৌদ্ধধর্মের কয়েক শতাব্দী পুরোনো ঐতিহ্য অনুসরণ করে তাকে জেবৎসুন্দাম্বা খুতুখতু বা বোগদ গেগেনের দশম পুনর্জন্ম হিসেবে স্বীকৃতি দেওয়া হয়েছে",
    "published": 1798737917,
-   "score": 13.91
-  },
-  {
-   "id": "be97fb38c6c1",
-   "title": "হঠাৎ বিকট শব্দ, মহাসড়কে গাড়ি থামতেই গলায় ছুরি ধরে ডাকাত দল",
-   "link": "https://www.prothomalo.com/bangladesh/district/wbr5kqf3o2",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/oalnybpl/WhatsApp-Image-2026-12-31-at-11.06.10-PM.jpeg",
-   "summary": "শব্দ শুনে চালক গাড়ি থামিয়ে নিচে নামতেই তাঁকে ঘিরে ধরে অস্ত্রধারী কয়েকজন। গলায় ছুরি ধরে জিম্মি করা হয় গাড়িতে থাকা এক সেনাসদস্যের স্ত্রী ও মেয়েকে।",
-   "published": 1798737732,
-   "score": 13.88
-  },
-  {
-   "id": "24ea96e6a044",
-   "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের বিচার অপরিহার্য, বললেন চিফ প্রসিকিউটর ও অন্যান্য খবর",
-   "link": "https://www.prothomalo.com/video/bangladesh/63s577uawn",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/n69a5am9/AUDIO-NEWS-THUMB-UP.jpg",
-   "summary": "",
-   "published": 1798737289,
-   "score": 13.82
-  },
-  {
-   "id": "98e3afa80cbd",
-   "title": "সুদ ২–৩ শতাংশ কমলে ৮১ শতাংশ উদ্যোক্তা ঋণ ৫০ শতাংশ বেশি নেবেন",
-   "link": "https://www.prothomalo.com/business/bank/kobo0qa1ed",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/s66b9221/WhatsApp-Image-2026-12-31-at-11.05.17-PM.jpeg",
-   "summary": "বেসরকারি খাতের ঋণপ্রবাহ বাড়াতে নীতি সুদহার কমিয়েছে বাংলাদেশ ব্যাংক। তবে বিনিয়োগ বাড়াতে ব্যবসার পরিবেশের উন্নয়নও জরুরি।",
-   "published": 1798737248,
-   "score": 13.82
-  },
-  {
-   "id": "b493eb51b8ab",
-   "title": "টানা ৮ বছর গ্রাহকের কাছে দেশসেরা ব্র্যান্ড বিকাশ",
-   "link": "https://www.prothomalo.com/video/9bp7aouyub",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/qpmo1wkw/WhatsApp-Image-2026-12-31-at-3.08.28-PM-1.jpeg",
-   "summary": "",
-   "published": 1798737160,
-   "score": 13.8
-  },
-  {
-   "id": "cc1deae3a50a",
-   "title": "২৮ ডিসেম্বর শুধু শেখ হাসিনাকে পুশ ইন নয়, এটা ছিল বাংলাদেশ দখলের পরিকল্পনা",
-   "link": "https://www.prothomalo.com/bangladesh/district/l21o1q91s3",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/osakcccf/cumilla1.jpg",
-   "summary": "কুমিল্লার দেবীদ্বার উপজেলা পরিষদ চত্বরের কেন্দ্রীয় শহীদ মিনারে এক সমাবেশে প্রধান অতিথির বক্তব্যে নাহিদ ইসলাম এ কথা বলেন।",
-   "published": 1798736401,
-   "score": 13.7
+   "score": 11.24
   },
   {
    "id": "2fc013bc1dce",
@@ -251,293 +537,7 @@
    "image": "https://images.ajkerpatrika.com/original_images/মারধর-2965c8.jpg",
    "summary": "মেহেরপুর সদর উপজেলার কুতুবপুর ইউনিয়নের কার্যক্রম নিষিদ্ধ সংগঠন আওয়ামী লীগের নেতা ও সাবেক ইউপি সদস্য গোলাম মোর্তজা মতুকে গণপিটুনি দিয়ে পুলিশে সোপর্দ করেছেন স্থানীয় বিএনপি নেতা-কর্মীরা। স্থানীয় নির্বাচনে অংশ নিতে চেয়ারম্যা",
    "published": 1798736237,
-   "score": 13.68
-  },
-  {
-   "id": "b15ab023aac2",
-   "title": "এক বছরে ১৪৪টি বন্য প্রাণী উদ্ধার করল বন্য প্রাণী সেবা ফাউন্ডেশন",
-   "link": "https://www.ajkerpatrika.com/bangladesh/moulvibazar/ajppmg1bozqwg",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/শ্রীমঙ্গল-48c327.jpg",
-   "summary": "নিরাপদ আবাসস্থল সংকুচিত হওয়া এবং খাদ্য সংকটের কারণে লোকালয়ে বাড়ছে বন্যপ্রাণীর আনাগোনা। কখনো বসতবাড়ি, কখনো চা-বাগান, বাজার কিংবা মহাসড়কের পাশে দেখা মিলছে বিভিন্ন প্রজাতির বন্যপ্রাণীর। এসব প্রাণীকে হত্যা না করে নিরাপদে উদ্",
-   "published": 1798736058,
-   "score": 13.65
-  },
-  {
-   "id": "40365354b3fb",
-   "title": "কে এই সিলভিয়া তুয়া, যাঁর যোগ দেওয়ার পর জয়ের দেখা পাচ্ছে ইউনাইটেড",
-   "link": "https://www.prothomalo.com/sports/football/u6yigq7052",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/mgycv216/2026-12-30T192159Z1204939871UP1EMCU1HSMB3RTRMADP3SOCCER-ENGLAND-MUN-SUN.JPG",
-   "summary": "",
-   "published": 1798735924,
-   "score": 13.63
-  },
-  {
-   "id": "60ab2afc65be",
-   "title": "সুবর্ণচরে মোটরসাইকেল দুর্ঘটনায় কিশোর নিহত",
-   "link": "https://www.ajkerpatrika.com/bangladesh/noakhali/ajpy967mno2qr",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/Untitled-15-37c244.jpg",
-   "summary": "নোয়াখালীর সুবর্ণচর উপজেলায় মোটরসাইকেলের নিয়ন্ত্রণ হারিয়ে বৈদ্যুতিক খুঁটিতে ধাক্কা লেগে নুর ইসলাম রনি (১৫) নামের এক কিশোর নিহত হয়েছে। এ ঘটনায় মোটরসাইকেলের অপর আরোহী আবির হোসেন গুরুতর আহত হয়েছে। বিস্তারিত",
-   "published": 1798735772,
-   "score": 13.61
-  },
-  {
-   "id": "4f300aee4984",
-   "title": "পুলিশে বড় রদবদল: ৩ রেঞ্জের ডিআইজি ও ৪ জেলার এসপিসহ ১৩ কর্মকর্তা বদলি",
-   "link": "https://www.ajkerpatrika.com/national/ajp8wog59x6bz",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/স্বরাষ্ট্র-মন্ত্রণালয়-4cf577.jpg",
-   "summary": "বাংলাদেশ পুলিশের উচ্চপর্যায়ে বড় ধরনের রদবদল করা হয়েছে। ঢাকা, খুলনা ও রংপুর রেঞ্জের উপমহাপরিদর্শক (ডিআইজি) এবং শরীয়তপুর, যশোর, নড়াইল ও ময়মনসিংহ জেলার পুলিশ সুপারসহ (এসপি) মোট ১৩ কর্মকর্তাকে বদলি ও পদায়ন করা হয়েছে। বিস্তার",
-   "published": 1798735640,
-   "score": 13.59
-  },
-  {
-   "id": "49299a6ca7c0",
-   "title": "বগুড়ায় গান পাউডার ও বিস্ফোরক তৈরির উপাদানসহ গ্রেপ্তার ৪",
-   "link": "https://www.dhakapost.com/country/509551",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/bagura-20261231224525.jpg?cid=509551",
-   "summary": "",
-   "published": 1798735525,
-   "score": 13.58
-  },
-  {
-   "id": "3114147166ed",
-   "title": "সার্কভুক্ত ৬ দেশের নেতাদের কাছে প্রধানমন্ত্রীর নববর্ষের শুভেচ্ছা ও উপহার",
-   "link": "https://www.ajkerpatrika.com/national/ajppzciwf3u50",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/pm_yQQr3xu.jpg",
-   "summary": "ইংরেজি নববর্ষ ২০২৭ উপলক্ষে কূটনৈতিক শিষ্টাচারের নতুন দিগন্ত উন্মোচন করেছেন প্রধানমন্ত্রী তারেক রহমান। নতুন বছরের শুরুতেই দক্ষিণ এশিয়ার আঞ্চলিক জোট সার্কভুক্ত ছয়টি দেশের সরকারপ্রধানদের কাছে ব্যক্তিগত শুভেচ্ছা ও উপহার পাঠি",
-   "published": 1798735507,
-   "score": 13.57
-  },
-  {
-   "id": "69fabf80213f",
-   "title": "দ্য ডেইলি স্টারের ভারপ্রাপ্ত সম্পাদক হলেন কামাল আহমেদ",
-   "link": "https://www.ajkerpatrika.com/bangladesh/dhaka/ajpipws6mok40",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/Untitled-4-bacc94.jpg",
-   "summary": "ইংরেজি দৈনিক দ্য ডেইলি স্টারের ভারপ্রাপ্ত সম্পাদক হিসেবে সাংবাদিক কামাল আহমেদকে নিয়োগ দেওয়া হয়েছে। পত্রিকাটির সম্পাদক ও প্রকাশক মাহফুজ আনাম আজ বৃহস্পতিবার (৩১ ডিসেম্বর) এ নিয়োগের ঘোষণা দেন। আগামীকাল ১ জানুয়ারি থেকে এ নিয়",
-   "published": 1798735408,
-   "score": 13.56
-  },
-  {
-   "id": "51c1a7e046f4",
-   "title": "মালদ্বীপে তিন প্রবাসী বাংলাদেশির মৃত্যু, মরদেহ দেশে পাঠাল হাইকমিশন",
-   "link": "https://www.dhakapost.com/probash/509550",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/maldieves-20261231223558.jpg?cid=509550",
-   "summary": "",
-   "published": 1798734958,
-   "score": 13.5
-  },
-  {
-   "id": "4e6f1839468f",
-   "title": "উল্কাবৃষ্টি, সুপারমুন ও সূর্যগ্রহণ—২০২৭ সালের আকাশে কখন কী",
-   "link": "https://www.ajkerpatrika.com/environment/ajp955cpe7er3",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/A-supermoon-rises-near-Sydney's-Bondi-Beach-in-October-2024.-6c3168.jpg",
-   "summary": "২০২৭ সালজুড়ে আকাশপ্রেমীদের জন্য অপেক্ষা করছে নানা মহাজাগতিক দৃশ্য। নতুন বছরের শুরুতেই দেখা মিলবে উল্কাবৃষ্টির। এ ছাড়া বছরজুড়ে একাধিক উল্কাবৃষ্টি ছাড়াও থাকবে সুপারমুন, পূর্ণিমা, সূর্যগ্রহণ ও চন্দ্রগ্রহণ। পাশাপাশি সৌরজগতের",
-   "published": 1798734891,
-   "score": 13.49
-  },
-  {
-   "id": "21446e67c624",
-   "title": "বেলুচিস্তানে সন্ত্রাসী হামলায় পাকিস্তানের ১৮ সেনা নিহত",
-   "link": "https://www.dhakapost.com/international/509549",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/pak-20261231223312.jpg?cid=509549",
-   "summary": "",
-   "published": 1798734792,
-   "score": 13.47
-  },
-  {
-   "id": "b371e64b101c",
-   "title": "নানা আয়োজনে রিমার্ক সপ্তাহ উদযাপন, দুর্বার গতিতে এগিয়ে যাওয়া প্রত্যয়",
-   "link": "https://www.dhakapost.com/economy/509548",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/remark-20261231223647.jpg?cid=509548",
-   "summary": "",
-   "published": 1798734693,
-   "score": 13.46
-  },
-  {
-   "id": "1392ec811dea",
-   "title": "নিখোঁজের ৯ মাস পর বিলে মিলল ব্যক্তির কঙ্কাল, আটক ৪",
-   "link": "https://www.dhakapost.com/country/509547",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/dhaka-post-8-20261231222930.jpg?cid=509547",
-   "summary": "",
-   "published": 1798734570,
-   "score": 13.44
-  },
-  {
-   "id": "88b4382e72b6",
-   "title": "বছরের শেষ দিনে কর্তোয়ার চোটে চিন্তায় রিয়াল",
-   "link": "https://www.ajkerpatrika.com/sports/football/ajpm4xtd1cns2",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/tois-64e6d8.gif",
-   "summary": "বছরের শেষ দিনটা ভালো কাটল না থিবো কর্তোয়ার। নতুন বছরকে সামনে রেখে অনুশীলনে নেমে চোট পেয়েছেন রিয়াল মাদ্রিদের এই গোলরক্ষক। বিস্তারিত",
-   "published": 1798734552,
-   "score": 13.44
-  },
-  {
-   "id": "7f084318751c",
-   "title": "নতুন বছরের বিনিয়োগে কতটুকু সোনা রাখবেন",
-   "link": "https://www.ajkerpatrika.com/business/ajpmp1u2vtr5x",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/Gold_0zeG1zv.jpg",
-   "summary": "সোনার দাম বাড়লে যেমন বিনিয়োগকারীদের মধ্যে কেনার আগ্রহ তৈরি হয়, তেমনি দরপতন হলে অনেকেই অপেক্ষা করেন আরও কম দামে কেনার আশায়। ২০২৬ সালে বাংলাদেশের সোনার বাজারে এমন ওঠানামা দেখা গেছে। বছরের শুরুতে প্রতি ভরি ২২ ক্যারেট সোনার ",
-   "published": 1798734547,
-   "score": 13.44
-  },
-  {
-   "id": "c50ca8f5a002",
-   "title": "পদক জয়ে কাবাডিতে পুরস্কার",
-   "link": "https://www.dhakapost.com/sports/509546",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/untitled-1-copy-20261231222856.jpg?cid=509546",
-   "summary": "",
-   "published": 1798734536,
-   "score": 13.44
-  },
-  {
-   "id": "ab7b9081edf4",
-   "title": "নববর্ষ উদযাপনে আতশবাজি-ফানুস বন্ধের দাবি ১৭৪ সংগঠনের",
-   "link": "https://www.dhakapost.com/national/509545",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/new-year-20261231222454.jpg?cid=509545",
-   "summary": "",
-   "published": 1798734294,
-   "score": 13.41
-  },
-  {
-   "id": "2cf0fdf5b66d",
-   "title": "ভারতের আসামে পুলিশ আউটপোস্টে গুলি",
-   "link": "https://www.dhakapost.com/international/509544",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/asssam-20261231222202.jpg?cid=509544",
-   "summary": "",
-   "published": 1798734122,
-   "score": 13.38
-  },
-  {
-   "id": "2f7ddf6cd399",
-   "title": "মোদিকে নতুন বছরের উপহার হিসেবে জামদানির কুর্তা পাঠালেন তারেক রহমান",
-   "link": "https://www.prothomalo.com/video/bangladesh/1jlludm9i8",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/i7wwrgr8/WEB-1.jpg",
-   "summary": "",
-   "published": 1798734000,
-   "score": 13.36
-  },
-  {
-   "id": "76e5c51d812e",
-   "title": "রেললাইন ভাঙা, লাল কাপড় উড়িয়ে ট্রেন থামালেন স্থানীয় বাসিন্দারা",
-   "link": "https://www.prothomalo.com/bangladesh/district/i4z947dd32",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/dfdwalmb/sirajgonjdh12882026123120261231190841-1.jpg",
-   "summary": "সিরাজগঞ্জের উল্লাপাড়ায় চাঁদপুর গ্রামের পাশে রেললাইনে আজ বৃহস্পতিবার বেলা পৌনে দুইটার দিকে এ ঘটনা ঘটে।",
-   "published": 1798733944,
-   "score": 13.36
-  },
-  {
-   "id": "3223fb1388a5",
-   "title": "খুলনাসহ পশ্চিমাঞ্চলে কাল থেকে ট্রেন চলাচল শুরু, ৪ স্টেশনে যাত্রাবিরতি বন্ধ",
-   "link": "https://www.ajkerpatrika.com/bangladesh/khulna/ajphn16ge5b6o",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/trn_4FO9bBJ.jpg",
-   "summary": "খুলনাসহ পশ্চিমাঞ্চলের বিভিন্ন রুটে আগামীকাল ১ জানুয়ারি থেকে পর্যায়ক্রমে ট্রেন চলাচল শুরু হচ্ছে। ২ জানুয়ারি থেকে চালু হবে সাম্প্রতিক সময়ে বাতিল হওয়া আরও কয়েকটি ট্রেন। তবে ভাঙ্গা, ভাঙ্গা জংশন, মুকসুদপুর ও কাশিয়ানী জংশন স্ট",
-   "published": 1798733675,
-   "score": 13.32
-  },
-  {
-   "id": "4311dff8c9fd",
-   "title": "শ্রীপুরে বিএনপি কর্মী হত্যা ও আনসারের গাড়ি ভাঙচুরের ঘটনায় দুই মামলা",
-   "link": "https://www.ajkerpatrika.com/bangladesh/gazipur/ajpyc96sgxnll",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/Untitled-13-5b470f.jpg",
-   "summary": "গাজীপুরের শ্রীপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সভানেত্রী শেখ হাসিনার ভারত থেকে বাংলাদেশে আসার ঘোষণাকে কেন্দ্র করে আনসারের গাড়ি ভাঙচুর ও বিএনপির কর্মী মো. হাবিবুর রহমান হবিকে কুপিয়ে হত্যার ঘটনায় পৃথক দুটি মামলা হয়েছে। ",
-   "published": 1798733576,
-   "score": 13.31
-  },
-  {
-   "id": "6d1b55aa40c1",
-   "title": "ফুটবলের পথে এসে হকির প্রেমে",
-   "link": "https://www.ajkerpatrika.com/sports/other-sports/ajpm5hzl8m4e3",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/hocky-a576de.gif",
-   "summary": "ব্র্যাক ব্যাংক অপরাজেয় আলো নারী হকি ডেভেলপমেন্ট কাপ ২০২৬-এ ৫ ম্যাচে ১২ গোল করে হয়েছেন সর্বোচ্চ গোলদাতা। মওলানা ভাসানী হকি স্টেডিয়ামে ফাইনালে জোন-২ (রাজশাহী ও রংপুর বিভাগীয় দল)-কে ৬-০ গোলে উড়িয়ে শিরোপাও জিতেছে তাঁর দল জোন",
-   "published": 1798733480,
-   "score": 13.29
-  },
-  {
-   "id": "a369145dd0e6",
-   "title": "নতুন বছরে যে বিষয়গুলোতে লক্ষ্য রাখবেন",
-   "link": "https://www.dhakapost.com/lifestyle/509543",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/new-year-1-20261231221048.jpg?cid=509543",
-   "summary": "",
-   "published": 1798733448,
-   "score": 13.29
-  },
-  {
-   "id": "0071062cefd3",
-   "title": "সরকার রেশন দিয়েছে, খাওয়ার সময় দেয়নি: নিহত এসআইয়ের বাবার আর্তনাদ",
-   "link": "https://www.ajkerpatrika.com/bangladesh/jashore/ajpfxq3mk8is0",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/বাবলা-1e68b3.jpg",
-   "summary": "‘আমার একটাই ছেলে। আমিও পুলিশে চাকরি করেছি। পুলিশের এমন একটা পেশা, সরকার রেশন দিচ্ছে; কিন্তু খাওয়ার সময় দেয় নাই। এই রেশনটা দিয়েছে খেতে, কিন্তু পুলিশকে সেই সময়টা দেওয়া হয় নাই।’ কান্নাজড়িত কণ্ঠে এসব কথা বলেন যশোরে কার্যক্রম",
-   "published": 1798733374,
-   "score": 13.28
-  },
-  {
-   "id": "939aef227a11",
-   "title": "প্রাপ্তির হাসি ও অপ্রাপ্তির দীর্ঘশ্বাস, দেনা-পাওনার হিসাবে কেমন গেল ২০২৬",
-   "link": "https://www.ajkerpatrika.com/video/ajp04yqv49tjp",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/maxresdefault(1)-591e8b.jpg",
-   "summary": "প্রাপ্তির হাসি ও অপ্রাপ্তির দীর্ঘশ্বাস, দেনা-পাওনার হিসাবে কেমন গেল ২০২৬ বিস্তারিত",
-   "published": 1798733173,
-   "score": 13.25
-  },
-  {
-   "id": "47ac65332083",
-   "title": "আর্সেনালের সঙ্গে দীর্ঘমেয়াদি চুক্তি ম্যাক্স ডাউম্যানের",
-   "link": "https://www.dhakapost.com/sports/509542",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/untitled-1-20261231220249.jpg?cid=509542",
-   "summary": "",
-   "published": 1798732969,
-   "score": 13.22
+   "score": 11.01
   }
  ],
  "latest": [
@@ -549,8 +549,569 @@
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/250f/live/e61d1a30-0531-11f2-99bc-6bc8f8b395ce.jpg",
    "summary": "বিশ্বের বিভিন্ন অঞ্চল ইংরেজি নতুন বছর ২০২৭ সালকে স্বাগত জানাচ্ছে নানা আয়োজনে। অন্যান্য অঞ্চলের তুলনায় বেশ কয়েক ঘণ্টা আগে নতুন বছরকে স্বাগত জানিয়েছেন প্রশান্ত মহাসাগরের পূর্ব দিকের ছোটো দ্বীপগুলোর বাসিন্দারা।",
-   "published": 1798738575,
-   "score": 14.0
+   "published": 1798757751,
+   "score": 24.0
+  },
+  {
+   "id": "cba8e840c0e8",
+   "title": "বুর্জ খলিফার আতশবাজি, ড্রোন শো ও সার্কাসে ২০২৭ সালকে বরণ করল দুবাই",
+   "link": "https://www.dhakapost.com/probash/509565",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/burge-khalifa-dubai-20270101044150.jpg?cid=509565",
+   "summary": "",
+   "published": 1798756910,
+   "score": 13.88
+  },
+  {
+   "id": "be2588327065",
+   "title": "ভুয়া গুদামে সার ডিলার নিয়োগ, পানির পাইপ-শৌচাগারেও অনিয়ম",
+   "link": "https://www.jagonews24.com/economy/news/1196159",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "দেশের চার জেলায় বিভিন্ন সরকারি প্রকল্প ও প্রতিষ্ঠানে অনিয়ম, দুর্নীতি এবং অর্থ আত্মসাতের অভিযোগে অভিযান চালিয়েছে দুর্নীতি দমন কমিশনের (দুদক) এনফোর্সমেন্ট ইউনিট...",
+   "published": 1798756530,
+   "score": 11.83
+  },
+  {
+   "id": "faf7ad471bb6",
+   "title": "শিক্ষার্থীদের জন্য সুখবর, আবারও শুরু হচ্ছে উপবৃত্তির আবেদন",
+   "link": "https://www.dhakapost.com/national/509564",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/prime-minister-help-trust-20270101040931.jpg?cid=509564",
+   "summary": "",
+   "published": 1798754971,
+   "score": 13.61
+  },
+  {
+   "id": "56cbb41f8813",
+   "title": "৩৯ বছর পর ঢাবিতে প্রথম বর্ষে ক্লাস করবেন বিএনপির এমপি কামরুজ্জামান রতন",
+   "link": "https://www.dhakapost.com/campus/509563",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/du-logo-20270101033222.jpg?cid=509563",
+   "summary": "",
+   "published": 1798752742,
+   "score": 23.3
+  },
+  {
+   "id": "1e425c0c45ad",
+   "title": "নিরাপত্তার কারণে বন্ধ থাকা বেনাপোল রুটের সব ট্রেন চালু হচ্ছে আজ",
+   "link": "https://www.jagonews24.com/country/news/1196158",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "নতুন বছরের প্রথম দিন শুক্রবার (১ জানুয়ারি) থেকে যশোরের বেনাপোল থেকে দুটি আন্তনগর ও একটি কমিউটার ট্রেন আবারও চলবে। বৃহস্পতিবার (৩১ ডিসেম্বর) রেলওয়ে পশ্চিম অঞ্চলের জেনারেল ম্যানেজারের সই করা এক পত্রে বিষয়টি জানা গেছে...",
+   "published": 1798752495,
+   "score": 11.27
+  },
+  {
+   "id": "97d9f7ae1b45",
+   "title": "আজকের নামাজের সময়সূচি: ০১ জানুয়ারি ২০২৭",
+   "link": "https://www.ajkerpatrika.com/islam/ajp2cty1skivb",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/Jummah-juma-Friday-salat-time-Islam-namaz.jpg",
+   "summary": "নামাজ আমাদের জীবনের এক অবিচ্ছেদ্য অংশ। একজন মুমিনের জন্য নামাজ হলো আধ্যাত্মিক প্রশান্তি ও জীবনের বরকত লাভের সর্বোত্তম মাধ্যম। প্রতিদিন সময়মতো নামাজ আদায় করা প্রতিটি মুসলমানের ওপর ফরজ। নিচে ঢাকা ও তার পার্শ্ববর্তী এলাকার ",
+   "published": 1798750854,
+   "score": 13.04
+  },
+  {
+   "id": "53900662ccf0",
+   "title": "ভারতের অঙ্গরাজ্য হওয়ার জন্য দেশ স্বাধীন করিনি: আবদুস সালাম",
+   "link": "https://www.prothomalo.com/politics/r90m8n1dpx",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/5h8d4ab3/Abdus-Salam-01.jpeg",
+   "summary": "তিনি বলেছেন, বাংলাদেশের এক ইঞ্চি জমির মর্যাদা রক্ষায় প্রয়োজনে জীবন দিতে হবে, তবু আপস করা যাবে না।",
+   "published": 1798750764,
+   "score": 13.03
+  },
+  {
+   "id": "dc044821bd93",
+   "title": "খুলনায় আতঙ্ক কাটছেই না: এক বছরে ৯২ হত্যাকাণ্ড",
+   "link": "https://www.ajkerpatrika.com/bangladesh/khulna/ajp6nw22r92wo",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/Untitled-2-4e90f7.jpg",
+   "summary": "দেশের অন্যান্য অঞ্চলের তুলনায় ২০২৬ সালে খুনখারাপি, চাঁদাবাজি, মব, গোলাগুলিসহ অপরাধপ্রবণতার কারণে আলোচনায় ছিল খুলনা। নগর ও জেলায় হত্যা মামলা হয়েছে ৮৭টি। হত্যাকাণ্ডের ঘটনা ঘটেছে ৯২টি। বিস্তারিত",
+   "published": 1798750702,
+   "score": 13.02
+  },
+  {
+   "id": "72da7c5475da",
+   "title": "যশোরের নতুন পুলিশ সুপার তৌহিদুল আরিফ",
+   "link": "https://www.dhakapost.com/country/509562",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/police-super-jashore-20270101025540.jpg?cid=509562",
+   "summary": "",
+   "published": 1798750540,
+   "score": 13.0
+  },
+  {
+   "id": "fc725a11aef3",
+   "title": "কৃষি গুচ্ছ পরীক্ষার্থীদের যাতায়াতে বাকৃবির বিশেষ বাস সার্ভিস",
+   "link": "https://www.jagonews24.com/campus/news/1196157",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "কৃষি গুচ্ছ পদ্ধতিতে স্নাতক প্রথম বর্ষের ২০২৬-২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষা সামনে রেখে পরীক্ষার্থীদের যাতায়াত সহজ করতে বিশেষ বাস সার্ভিস চালুর সিদ্ধান্ত নিয়েছে বাংলাদেশ কৃষি বিশ্ববিদ্যালয় (বাকৃবি) কর্তৃপক্ষ...",
+   "published": 1798750510,
+   "score": 10.99
+  },
+  {
+   "id": "bee89b6136c5",
+   "title": "ভোলার বোরহানউদ্দিন: সড়ক পাকা হয়নি তিন বছরেও, উড়ছে ধুলা",
+   "link": "https://www.ajkerpatrika.com/bangladesh/bhola/ajp6d9z87qhce",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/রাস্তা-2-0da291.jpg",
+   "summary": "ভোলার বোরহানউদ্দিন উপজেলার সাচড়া ইউনিয়নের দরুন বাজার থেকে সোনা বাজার পর্যন্ত ছয় কিলোমিটার সড়ক পাকাকরণের কাজ প্রায় তিন বছরেও শেষ করতে পারেনি ঠিকাদারি প্রতিষ্ঠান। সড়কের কাজ মাঝপথে বন্ধ থাকায় দীর্ঘদিন ধরে দুর্ভোগ পোহাচ্ছেন ",
+   "published": 1798750103,
+   "score": 12.94
+  },
+  {
+   "id": "acab11932cdf",
+   "title": "বরিশাল বিভাগীয় পুলিশ হাসপাতাল: ১৪ হাজার পুলিশের জন্য ৪ চিকিৎসক",
+   "link": "https://www.ajkerpatrika.com/bangladesh/barisal/ajprp5eu7u2ah",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/বিভাগীয়-পুলিশ-f425b9.jpg",
+   "summary": "প্রায় ১৪ হাজার পুলিশ সদস্য ও তাঁদের পরিবারের চিকিৎসাসেবার দায়িত্ব বরিশাল বিভাগীয় পুলিশ হাসপাতালের। অথচ হাসপাতালটিতে চিকিৎসক রয়েছেন মাত্র চারজন। প্রতিদিন গড়ে ৫০০ রোগীর চাপ সামলাতে গিয়ে হিমশিম খাচ্ছেন তাঁরা। ফলে দীর্ঘ সময় ",
+   "published": 1798749816,
+   "score": 12.9
+  },
+  {
+   "id": "db9adf400b84",
+   "title": "ঢাকা বিশ্ববিদ্যালয়ের হলে ঝুলন্ত অবস্থায় শিক্ষার্থীকে উদ্ধার, হাসপাতালে নেওয়ার পর মৃত ঘোষণা",
+   "link": "https://www.prothomalo.com/bangladesh/capital/88310quw9k",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo/import/media/2017/08/18/7f5d1edb8552aedeb9fb0a48e86d8e3d-5996e94ebf1d6.jpg",
+   "summary": "ওই শিক্ষার্থীর নাম মেহেদী হাসান। তিনি বিশ্ববিদ্যালয়ের ম্যানেজমেন্ট বিভাগের ২০২০-২১ শিক্ষাবর্ষের শিক্ষার্থী। তাঁর বাড়ি গোপালগঞ্জ জেলার মুকসুদপুর এলাকায়। তবে তাঁর পরিবার খুলনায় থাকত।",
+   "published": 1798749770,
+   "score": 12.89
+  },
+  {
+   "id": "c2c0d17bb71e",
+   "title": "গোপালগঞ্জ হয়ে ১১ জেলার যান চলাচল স্বাভাবিক, ফিরছে স্বস্তি",
+   "link": "https://www.prothomalo.com/bangladesh/m5zs22efci",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/em3q5r0a/Capture.PNG",
+   "summary": "সেনাবাহিনীসহ যৌথ বাহিনীর টহল–অভিযান। খুলছে দোকানপাট। টানা ১১ দিনের অবরোধের পর সচল হয়েছে ঢাকা–বরিশাল মহাসড়কের টেকেরহাট অংশ।",
+   "published": 1798749363,
+   "score": 12.83
+  },
+  {
+   "id": "348102c9b0a0",
+   "title": "আগামী আগস্টের আগেই শেষ হবে বিচারকাজ",
+   "link": "https://www.ajkerpatrika.com/national/ajpvsseso6grw",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/Aminul-Islam-30cd4c.jpg",
+   "summary": "জুলাই-আগস্টের আন্দোলন চলাকালে মানবতাবিরোধী অপরাধের বিচারের জন্য পুনর্গঠিত আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল এ পর্যন্ত ১০টি মামলার রায় দিয়েছেন। বিচারাধীন রয়েছে বেশ কয়েকটি। বিচারপ্রক্রিয়া নিয়ে কথা বলেছেন ট্রাইব্যুনালের চিফ প্",
+   "published": 1798749149,
+   "score": 12.8
+  },
+  {
+   "id": "a8ae9eb08e2d",
+   "title": "নতুন বছরের অর্থনীতি: প্রবৃদ্ধি বাড়ানোর চেয়ে বড় চ্যালেঞ্জ আস্থা ফেরানো",
+   "link": "https://www.ajkerpatrika.com/business/ajp5s3fgz475t",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/arthnt-ekhno-skcnmkh-07_h2398Lk.jpg",
+   "summary": "নতুন বছর মানেই অর্থনীতিতে নতুন সম্ভাবনার প্রত্যাশা। কিন্তু ২০২৭ সালের শুরুতে দেশের সামনে সম্ভাবনার চেয়ে পুরোনো সংকটের বোঝাই বেশি। মূল্যস্ফীতির চাপ, দুর্বল ব্যাংকব্যবস্থা, বেসরকারি বিনিয়োগে স্থবিরতা, জ্বালানি অনিশ্চয়তা ও ",
+   "published": 1798748731,
+   "score": 12.75
+  },
+  {
+   "id": "65f6c48ef7af",
+   "title": "প্রবাসী আয় কমায় ও ডলার বিক্রির কারণে রিজার্ভ কমে ২৮ বিলিয়ন ডলারের ঘরে",
+   "link": "https://www.prothomalo.com/business/bank/ftgb70e8ks",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2025-09-15/a25kk0eg/10.avif",
+   "summary": "আন্তর্জাতিক মুদ্রা তহবিলের (আইএমএফ) হিসাবপদ্ধতি বিপিএম৬ অনুযায়ী গত ২৪ ডিসেম্বর রিজার্ভের পরিমাণ ছিল ২ হাজার ৯২৫ কোটি মার্কিন ডলার।",
+   "published": 1798748541,
+   "score": 22.72
+  },
+  {
+   "id": "8544acfa6a17",
+   "title": "ক্র্যাবের সভাপতি আলাউদ্দিন, সাধারণ সম্পাদক সিরাজুল",
+   "link": "https://www.prothomalo.com/bangladesh/n87obtljip",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/zk53leod/crab.jpeg",
+   "summary": "বৃহস্পতিবার নির্বাচনের ফল ঘোষণা করা হয়। এর আগে সকাল ৯টা থেকে বিকেল ৪টা পর্যন্ত ভোট গ্রহণ চলে।",
+   "published": 1798748487,
+   "score": 12.71
+  },
+  {
+   "id": "8b97048caf7c",
+   "title": "আইনশৃঙ্খলা: বন্ধ করা যাচ্ছে না মব",
+   "link": "https://www.ajkerpatrika.com/national/ajp9qmx89iwx2",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/sbrstr-mntrnly_3dTyL1o.jpg",
+   "summary": "কোনোভাবেই বন্ধ করা যাচ্ছে না ‘মব ভায়োলেন্স’ বা বেআইনিভাবে দলবদ্ধ বিশৃঙ্খলার ঘটনা। ড. মুহাম্মদ ইউনূসের অন্তর্বর্তী সরকারের আমলে শুরু হওয়া মব সহিংসতা নির্বাচিত সরকার দায়িত্ব নেওয়ার ১০ মাস পরও তেমন নিয়ন্ত্রণে আসেনি। মাঝে কি",
+   "published": 1798748460,
+   "score": 12.71
+  },
+  {
+   "id": "bbd121991752",
+   "title": "মা হচ্ছেন তাসনিম জারা",
+   "link": "https://www.dhakapost.com/social-media/509561",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/tasnim-jara-a-20270101021839.jpg?cid=509561",
+   "summary": "",
+   "published": 1798748319,
+   "score": 22.69
+  },
+  {
+   "id": "d62f476e1072",
+   "title": "ডিকাবের সভাপতি রাশেদ মেহেদী, সা. সম্পাদক আশিকুর",
+   "link": "https://www.prothomalo.com/bangladesh/vohac209i0",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/81afmhwg/Untitled-2.jpg",
+   "summary": "ডিপ্লোমেটিক করেসপনডেন্টস অ্যাসোসিয়েশন বাংলাদেশের (ডিকাব) নতুন সভাপতি রাশেদ মেহেদী এবং সাধারণ সম্পাদক নির্বাচিত হয়েছেন মো. আশিকুর রহমান।",
+   "published": 1798748274,
+   "score": 12.68
+  },
+  {
+   "id": "7c6ff90df831",
+   "title": "যশোরে এসআই বাবলা দাস হত্যায় মামলা, আসামি শতাধিক",
+   "link": "https://www.jagonews24.com/country/news/1196156",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের সহিংসতার মধ্যে গুলিবিদ্ধ হয়ে জেলা গোয়েন্দা পুলিশের (ডিবি) উপপরিদর্শক (এসআই) বাবলা দাস নিহত হওয়ার ঘটনায় মামলা হয়েছে। ঘটনার চার দিন পর করা এ মামলায় শতাধিক ব্যক্তিকে আসামি ক",
+   "published": 1798748160,
+   "score": 10.67
+  },
+  {
+   "id": "dd72633a226c",
+   "title": "আতশবাজির আলোর ঝলকানিতে নতুন বর্ষবরণ",
+   "link": "https://www.prothomalo.com/bangladesh/capital/afl5oo608e",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/cg36zl77/Dhaka-New-Year-01.jpeg",
+   "summary": "মধ্যরাতে আতশবাজির আলোর ঝলকানিতে খ্রিষ্টীয় নতুন বছর ২০২৭ কে বরণ করে নিলেন ঢাকার বাসিন্দারা।",
+   "published": 1798747630,
+   "score": 12.59
+  },
+  {
+   "id": "adbd5b4b90cc",
+   "title": "বৈদ্যুতিক খুঁটিতে মোটরসাইকেলের ধাক্কা, শিবির নেতা নিহত",
+   "link": "https://www.jagonews24.com/country/news/1196155",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "নোয়াখালীর সুবর্ণচরে মোটরসাইকেলের নিয়ন্ত্রণ হারিয়ে বৈদ্যুতিক খুঁটিতে ধাক্কা লেগে নুর ইসলাম রনি (১৫) নামের এক তরুণ নিহত হয়েছে। এ ঘটনায় আবির হোসেন নামের আরও একজন গুরুতর আহত হয়েছেন...",
+   "published": 1798747141,
+   "score": 10.53
+  },
+  {
+   "id": "1e16383d6b83",
+   "title": "ঢাবিতে প্রবেশে কড়াকড়ি, থার্টিফার্স্টের রাতে ফাঁকা ক্যাম্পাস",
+   "link": "https://www.dhakapost.com/campus/509560",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/checking-20270101015416.jpg?cid=509560",
+   "summary": "",
+   "published": 1798746856,
+   "score": 12.49
+  },
+  {
+   "id": "effa07656059",
+   "title": "গভীর সমুদ্রে ডুবে যাওয়া বোটের ৬ জেলেকে জীবিত উদ্ধার",
+   "link": "https://www.jagonews24.com/country/news/1196154",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "সেন্টমার্টিনে গভীর সমুদ্রে ডুবে যাওয়া মাছ ধরার একটি বোটের ৬ জেলেকে জীবিত উদ্ধার করেছে কোস্ট গার্ড। বৃহস্পতিবার (৩১ ডিসেম্বর) রাতে কোস্ট গার্ডের মিডিয়া কর্মকর্তা লেফটেন্যান্ট কমান্ডার সুমন আল মুকিত এ তথ্য জানান...",
+   "published": 1798746475,
+   "score": 10.43
+  },
+  {
+   "id": "853a7d090550",
+   "title": "‘দেশের স্বাধীনতা ও সার্বভৌমত্বের প্রশ্নে আপসের সুযোগ নেই’",
+   "link": "https://www.jagonews24.com/politics/news/1196153",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "আধিপত্যবাদী ষড়যন্ত্র ও ফ্যাসিবাদী অপতৎপরতার বিরুদ্ধে আগামী শনিবার (২ জানুয়ারি) ঢাকায় অনুষ্ঠেয় জাতীয় সমাবেশ সফল করতে সর্বস্তরের জনগণের প্রতি আহ্বান জানিয়েছেন চট্টগ্রাম মহানগর জামায়াতের নায়েবে আমির অধ্যক্ষ মুহাম্মদ নুরুল আ",
+   "published": 1798745504,
+   "score": 10.3
+  },
+  {
+   "id": "b7cd9785af26",
+   "title": "ঢাবির হলকক্ষে শিক্ষার্থীর মৃত্যু, মিলল চিরকুট",
+   "link": "https://www.dhakapost.com/campus/509559",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/dath-s-20270101012709.jpg?cid=509559",
+   "summary": "",
+   "published": 1798745229,
+   "score": 12.26
+  },
+  {
+   "id": "326783f8997f",
+   "title": "প্রপদ কার্যালয়, পাঠক সমাবেশ ও জাবি শিক্ষক রেজওয়ানা করিমের কক্ষে হামলা একই সুতায় গাঁথা",
+   "link": "https://www.prothomalo.com/bangladesh/uifockxpa2",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2025-12-19/ulzbxw1w/%E0%A6%97%E0%A6%A3%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%95-%E0%A6%85%E0%A6%A7%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BF.avif",
+   "summary": "এসব ঘটনাকে ‘পরিকল্পিত অপচেষ্টা’ উল্লেখ করে গণতান্ত্রিক অধিকার কমিটি বলেছে, ঘটনাগুলো একই সুতায় গাঁথা।",
+   "published": 1798745053,
+   "score": 12.24
+  },
+  {
+   "id": "f188121231ca",
+   "title": "৪০ বছর পর ঢাকা বিশ্ববিদ্যালয়ে প্রথম বর্ষে ক্লাস করবেন বিএনপির এমপি কামরুজ্জামান রতন",
+   "link": "https://www.prothomalo.com/bangladesh/zhkv7ik5pj",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/a9z8pic3/Kamrujjaman-Ratan-01.jpg",
+   "summary": "কামরুজ্জামান রতন মুন্সিগঞ্জ-৩ আসনের সংসদ সদস্য। ১৯৮৭ সালে এরশাদবিরোধী আন্দোলনের সময় বিশ্ববিদ্যালয় থেকে বহিষ্কার করা হয়েছিল তাঁকে।",
+   "published": 1798745008,
+   "score": 22.23
+  },
+  {
+   "id": "c42466cc4cd7",
+   "title": "ফটিকছড়িতে এমপি-হেফাজত বিরোধের অবসান, বক্তব্য প্রত্যাহার",
+   "link": "https://www.jagonews24.com/national/news/1196152",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "চট্টগ্রামের ফটিকছড়িতে মাদরাসা নিয়ে মন্তব্যের জেরে স্থানীয় সংসদ সদস্য (এমপি) সরোয়ার আলমগীর ও হেফাজতে ইসলাম বাংলাদেশের নেতাদের মধ্যে সৃষ্ট বিরোধের অবসান হয়েছে। ধর্মমন্ত্রীর মধ্যস্থতায় অনুষ্ঠিত বৈঠকে আগের বক্তব্য প্রত্যাহার",
+   "published": 1798744808,
+   "score": 10.2
+  },
+  {
+   "id": "0e92b7a3e426",
+   "title": "নতুন বছরের শুরুতেই ৪ জেলার এসপি পদে রদবদল",
+   "link": "https://www.dhakapost.com/national/509558",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/police-super-20270101011236.jpg?cid=509558",
+   "summary": "",
+   "published": 1798744356,
+   "score": 12.14
+  },
+  {
+   "id": "9e69344965b7",
+   "title": "ভারতের আধিপত্যবাদের বিরুদ্ধে আমাদের দল একটাই: নাসীরুদ্দীন পাটওয়ারী",
+   "link": "https://www.jagonews24.com/country/news/1196151",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম আহ্বায়ক নাসীরুদ্দীন পাটওয়ারী বলেছেন, সরকারকে বলবো আপনারা শেখ হাসিনাকে সুযোগ দিতে দিতে বর্ডার পর্যন্ত এসেছে। ভারতকে সুযোগ দিয়েছিলেন, আপনাদের ক্ষমতার মসনদ নিয়ে টান দিয়েছিল। আশা",
+   "published": 1798743987,
+   "score": 10.09
+  },
+  {
+   "id": "6ae8891d13f0",
+   "title": "মা হচ্ছেন তাসনিম জারা, নিজেই জানালেন ফেসবুকে",
+   "link": "https://www.prothomalo.com/bangladesh/i2tllx6xts",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/z68an8bl/Tasnim-Jara-01.jpg",
+   "summary": "‘আমি আর খালেদ আমাদের প্রথম সন্তানের অপেক্ষায় আছি। আমাদের তিনজনের জন্য দোয়া করবেন। প্রথমবার মা হওয়ার এই অভিজ্ঞতা তো জীবনে একবারই হবে। তাই যতটা সম্ভব লিখে রাখছি,’ লিখেছেন তিনি।",
+   "published": 1798743725,
+   "score": 22.05
+  },
+  {
+   "id": "e53c14287ac8",
+   "title": "আপিল বিভাগে গত বছরের তুলনায় মামলা নিষ্পত্তি বেড়েছে ৮৭ শতাংশের বেশি বেড়েছে",
+   "link": "https://www.prothomalo.com/bangladesh/dgkc6vq50u",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-07-02/zc58a8zg/Supreme.png",
+   "summary": "বিজ্ঞপ্তি অনুযায়ী, ২০২৫ সালের তুলনায় ২০২৬ সালে আপিল বিভাগে মামলা নিষ্পত্তি বেড়েছে ৮৭ দশমিক ২ শতাংশ। আর হাইকোর্ট বিভাগে বেড়েছে ৯০ দশমিক ৩ শতাংশ।",
+   "published": 1798743223,
+   "score": 11.98
+  },
+  {
+   "id": "692a15e0c8b2",
+   "title": "খুলনা রেঞ্জের ডিআইজি এলেন ঢাকা রেঞ্জের দায়িত্বে, শরীয়তপুর-ময়মনসিংহের এসপিও বদল",
+   "link": "https://www.prothomalo.com/bangladesh/ku8taj3ahz",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-11-23/7pu2jjyk/WhatsApp-Image-2026-11-23-at-12.46.48-PM.jpeg",
+   "summary": "মৃত্যুদণ্ডপ্রাপ্ত শেখ হাসিনার পেট্রাপোল সীমান্তে আসার আগের রাতে যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের তৎপরতা ঠেকাতে ভূমিকার জন্য আলোচিত হয়েছিলেন পুলিশের খুলনা রেঞ্জের উপমহাপরিদর্শক (ডিআইজি) মো. রেজাউল করিম।",
+   "published": 1798743187,
+   "score": 11.98
+  },
+  {
+   "id": "1cf868cd82e5",
+   "title": "ময়মনসিংহে কম্বল পেলেন ২৪০ জন",
+   "link": "https://www.prothomalo.com/bangladesh/district/qctak7xf2c",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/4da722fi/mymensingh11111111111111111111111.jpg",
+   "summary": "শীতার্ত মানুষের খোঁজ নিতে কম্বল বিতরণের আগের দুই দিন গ্রামে গ্রামে ঘুরেছেন ময়মনসিংহ বন্ধুসভার সদস্যরা।",
+   "published": 1798743141,
+   "score": 11.97
+  },
+  {
+   "id": "623865f6d2ce",
+   "title": "কড়াকড়ি নিরাপত্তার মধ্যেও রাজধানীতে আতশবাজি ও ফানুসে নতুন বছর বরণ",
+   "link": "https://www.ajkerpatrika.com/bangladesh/dhaka/ajpprca00r5gn",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/2027-667222.jpg",
+   "summary": "ইংরেজি নববর্ষ ২০২৭-এর প্রথম প্রহরে আলোকসজ্জা ও আতশবাজিতে মুখর ছিল রাজধানী ঢাকা। আতশবাজি, পটকা ও ফানুস ওড়ানোর নিষেধাজ্ঞা উপেক্ষার অভিযোগ ওঠে। নিরাপত্তায় চেকপোস্ট, তল্লাশি ও বাড়তি টহল দেয় পুলিশ। মিরপুর-১৪-তে একটি ছাদের আগু",
+   "published": 1798742984,
+   "score": 11.95
+  },
+  {
+   "id": "287b0b8cd00d",
+   "title": "তুরস্কে বাস দুর্ঘটনায় প্রাণহানিতে প্রধানমন্ত্রীর শোক প্রকাশ",
+   "link": "https://www.jagonews24.com/national/news/1196150",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "তুরস্কে ভয়াবহ বাস দুর্ঘটনায় ২৩ জনের প্রাণহানি ও আরও অনেকের আহত হওয়ার ঘটনায় গভীর শোক ও দুঃখ প্রকাশ করেছেন প্রধানমন্ত্রী তারেক রহমান। বৃহস্পতিবার (৩১ ডিসেম্বর) এক শোকবার্তায় তিনি এ শোক প্রকাশ করেন...",
+   "published": 1798742902,
+   "score": 9.94
+  },
+  {
+   "id": "22e3ee8faf02",
+   "title": "মিরপুরে বাসার ছাদে আগুন, ফানুস থেকে সূত্রপাতের ধারণা",
+   "link": "https://www.jagonews24.com/national/news/1196149",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "রাজধানীর মিরপুর-১৪ নম্বর এলাকায় একটি বাসার ছাদে আগুন লাগার ঘটনা ঘটেছে। বৃহস্পতিবার (৩১ ডিসেম্বর) দিবাগত রাত ১২টা ১১ মিনিটে এ বিষয়ে ফায়ার সার্ভিসের নিয়ন্ত্রণকক্ষে সংবাদ আসে...",
+   "published": 1798742440,
+   "score": 19.87
+  },
+  {
+   "id": "e6f5e8406c76",
+   "title": "নিষেধাজ্ঞা উপেক্ষা করে পটকা-আতশবাজিতে নতুন বছর উদযাপন",
+   "link": "https://www.dhakapost.com/national/509557",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/thirty-fist-20270101003940.jpg?cid=509557",
+   "summary": "",
+   "published": 1798742380,
+   "score": 11.86
+  },
+  {
+   "id": "77c884bbcd86",
+   "title": "সিলেট সীমান্তে বিএসএফ সদস্য আটক, বিজিবির কাছে হস্তান্তর",
+   "link": "https://www.ajkerpatrika.com/bangladesh/sylhet/ajpnrhbf0hepe",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/BSF-39ab24.jpg",
+   "summary": "সিলেটের তামাবিল সীমান্তের সোনাটিলা এলাকায় বাংলাদেশের ভেতরে প্রবেশের অভিযোগে বিএসএফের এক সদস্যকে আটক করেন স্থানীয়রা। পরে তাঁকে বিজিবির কাছে হস্তান্তর করা হয়। বিজিবি জানিয়েছে, পতাকা বৈঠকের মাধ্যমে তাঁকে ফেরত পাঠানোর উদ্যোগ",
+   "published": 1798741686,
+   "score": 21.77
+  },
+  {
+   "id": "a75301132365",
+   "title": "থার্টিফার্স্টের রাতে মিরপুরে বাসার ছাদে আগুন, ফানুসের সন্দেহ",
+   "link": "https://www.dhakapost.com/national/509556",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/fireaa-20270101002409.jpg?cid=509556",
+   "summary": "",
+   "published": 1798741449,
+   "score": 21.74
+  },
+  {
+   "id": "00a8acb7b9b8",
+   "title": "এবারও নিষেধাজ্ঞা অমান্য করে ঢাকা শহরজুড়ে আতশবাজি-পটকা",
+   "link": "https://www.jagonews24.com/national/news/1196148",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "বিগত বছরকে বিদায় জানিয়ে নতুন উদ্দীপনা আর প্রত্যাশায় ২০২৭ সালকে স্বাগত জানিয়েছে দেশবাসী। খ্রিষ্টীয় নতুন বছরকে বরণ করতে আতশবাজি ও ফানুস উড়িয়ে উৎসবে মেতে ওঠেন ঢাকাবাসী...",
+   "published": 1798741297,
+   "score": 9.71
+  },
+  {
+   "id": "078482d9f7fb",
+   "title": "২৮ ডিসেম্বর শেখ হাসিনাকে পুশইনের চেষ্টা করেছিল ভারত: নাহিদ ইসলাম",
+   "link": "https://www.jagonews24.com/country/news/1196147",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "জাতীয় নাগরিক পার্টির (এনসিপি) আহ্বায়ক ও বিরোধীদলীয় চিফ হুইপ নাহিদ ইসলাম বলেছেন, ২৮ ডিসেম্বর ভারত শেখ হাসিনাকে পুশইন করার চেষ্টা করেছিল। সেদিন বাংলাদেশকে বিচ্ছিন্ন করে দখলের চেষ্টা করা হয়েছিল। দেশের ছাত্র-জনতা সেই চেষ্টা ",
+   "published": 1798740370,
+   "score": 9.59
+  },
+  {
+   "id": "1aa9ca4c8813",
+   "title": "গণতন্ত্র ও সার্বভৌমত্ব রক্ষায় খালেদা জিয়া ছিলেন আপসহীন: রাষ্ট্রপতি",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QVDhGN2JtLTRZb01Ob3ZCdkdXVUF0N0x3N0ZtajZodmpsM0hfdFMwbTZDQVlORVYwTi1kUFpXbFQyVG9SLTBUV0VKLXFfZXBUTzVZRENKdEJOTnZuZmc?oc=5",
+   "source": "bdnews24.com",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=bangla.bdnews24.com&sz=64",
+   "image": "",
+   "summary": "গণতন্ত্র ও সার্বভৌমত্ব রক্ষায় খালেদা জিয়া ছিলেন আপসহীন: রাষ্ট্রপতি bdnews24.com ছাত্রজীবনে শহিদ জিয়া ও খালেদা জিয়ার সান্নিধ্যের স্মৃতিচারণ, কাঁদলেন মুখ্য সচিব Dainik Shiksha স্বাধীনতা-সার্বভৌমত্বে আঘাতের চেষ্টা করলে ",
+   "published": 1798739880,
+   "score": 9.52
+  },
+  {
+   "id": "354bd66d4305",
+   "title": "চাঁদপুরে শটগান-কার্তুজ ও গাঁজাসহ যুবক গ্রেপ্তার",
+   "link": "https://www.dhakapost.com/country/509555",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/short-gan-20261231235724.jpg?cid=509555",
+   "summary": "",
+   "published": 1798739844,
+   "score": 11.51
+  },
+  {
+   "id": "6f0e68b0b4be",
+   "title": "নতুন বছরেই শেয়ার বাজার নিয়ে খুশির খবর",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVE3MjFWdG9DNFZOQkxuSzFieGNibGtYQm1kOXlCeVN5QlNtRGpORUtJVkNYUjVwNW9LZF9ySFpsZlVGekhVaU41MUZyanRPUzVtay1HSTU0N2NEeXhLdUZsMGwxRjFmcXhSbXVjLVpUbmtFcHZWV00xbmVENktSVUNOWTU2aUN1VWFsWnlTTzVnaDFYTlBNOQ?oc=5",
+   "source": "India Hood",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=indiahood.in&sz=64",
+   "image": "",
+   "summary": "নতুন বছরেই শেয়ার বাজার নিয়ে খুশির খবর India Hood শেয়ার বাজার কতটা লাফ দেবে ২০২৭ সালে? এক ধাক্কায় ৩৭% 'গেইন' হবে? https://tinyurl.com/2p9z385d সবিস্তারে পড়ুন প্রথম কমেন্টে... #YearEnder2026 #YearEnderStockMarket #Zee2",
+   "published": 1798739287,
+   "score": 9.44
+  },
+  {
+   "id": "508cfecdfe10",
+   "title": "প্রাইম ব্যাংক নিউ ইয়ার কাপ গলফ টুর্নামেন্টের সমাপনী ও পুরস্কার বিতরণী অনুষ্ঠিত",
+   "link": "https://www.ajkerpatrika.com/bangladesh/dhaka/ajpy9sywpebju",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/army-golf-8bc363.jpg",
+   "summary": "ঢাকা সেনানিবাসের আর্মি গলফ ক্লাবে আজ বৃহস্পতিবার ৫ম প্রাইম ব্যাংক নিউ ইয়ার কাপ গলফ টুর্নামেন্ট ২০২৬-এর সমাপনী ও পুরস্কার বিতরণী অনুষ্ঠান অনুষ্ঠিত হয়েছে। অনুষ্ঠানে সেনাপ্রধান জেনারেল ওয়াকার-উজ-জামান, এসবিপি, ওএসপি, এসজিপি",
+   "published": 1798738839,
+   "score": 11.37
+  },
+  {
+   "id": "bd081325aff6",
+   "title": "২৮ বিলিয়ন ডলারের ঘরে নামলো বৈদেশিক মুদ্রার রিজার্ভ",
+   "link": "https://www.jagonews24.com/economy/news/1196146",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "দেশের বৈদেশিক মুদ্রার রিজার্ভে নিম্নমুখী প্রবণতা অব্যাহত রয়েছে। ডলারের চাহিদা মেটাতে কেন্দ্রীয় ব্যাংকের ধারাবাহিক বিক্রি এবং প্রবাসী আয়ে সাম্প্রতিক সময়ে ভাটা পড়ায় রিজার্ভ কমেছে...",
+   "published": 1798738629,
+   "score": 19.34
+  },
+  {
+   "id": "5600b561e707",
+   "title": "সিলেটে ছাত্র জোট-ছাত্রশক্তির সংঘর্ষ, আহত ৮",
+   "link": "https://www.dhakapost.com/country/509554",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/conflict-ncp-democratic-chatrajot-20261231233700.jpg?cid=509554",
+   "summary": "",
+   "published": 1798738620,
+   "score": 11.34
   },
   {
    "id": "c9d94d9fc2af",
@@ -561,7 +1122,7 @@
    "image": "",
    "summary": "২০২৭ সালের এসএসসি পরীক্ষায় দেশের সব কেন্দ্রের প্রতিটি কক্ষে থাকবে সিসিটিভি ক্যামেরা। সুষ্ঠু, নকলমুক্ত ও শান্তিপূর্ণ পরিবেশে পরীক্ষা আয়োজনের লক্ষ্যে সিসিটিভি ক্যামেরা স্থাপন বাধ্যতামূলক করা হয়েছে। এরই মধ্যে এ নির্দেশনা বা",
    "published": 1798738302,
-   "score": 11.96
+   "score": 9.3
   },
   {
    "id": "050bfa417069",
@@ -570,31 +1131,20 @@
    "source": "আজকের পত্রিকা",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
    "image": "https://images.ajkerpatrika.com/original_images/নিহত-6ce222.jpg",
-   "summary": "শেরপুরের ঝিনাইগাতীতে দুলাল কোচ নামে এক ক্ষুদ্র নৃগোষ্ঠীর যুবকের রক্তাক্ত মরদেহ উদ্ধার করেছে পুলিশ। বৃহস্পতিবার দুপুরে উপজেলার নলকুড়া ইউনিয়নের ডাকাবর গ্রামের মো. আলমগীর হোসেনের বাড়ি থেকে তাঁর মরদেহ উদ্ধার করা হয়। এ সময় পু",
+   "summary": "শেরপুরের ঝিনাইগাতীতে দুলাল কোচ নামের এক ক্ষুদ্র নৃগোষ্ঠীর যুবকের রক্তাক্ত মরদেহ উদ্ধার করেছে পুলিশ। আজ বৃহস্পতিবার দুপুরে উপজেলার নলকুড়া ইউনিয়নের ডাকাবর গ্রামের মো. আলমগীর হোসেনের বাড়ি থেকে তাঁর মরদেহ উদ্ধার করা হয়। এ সম",
    "published": 1798738063,
-   "score": 13.93
+   "score": 11.27
   },
   {
    "id": "1674042a4343",
-   "title": "চীনের সঙ্গে উত্তেজনার কারণ হতে পারেন মঙ্গোলিয়ার ১১ বছর বয়সী নতুন ধর্মীয় নেতা",
+   "title": "চীনের সঙ্গে উত্তেজনার কারণ হতে পারে মঙ্গোলিয়ার ১১ বছর বয়সী নতুন ধর্মীয় নেতা",
    "link": "https://www.ajkerpatrika.com/international/asia/ajpjrotrolgw7",
    "source": "আজকের পত্রিকা",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
    "image": "https://images.ajkerpatrika.com/original_images/ruyjhngfiujm-1d647f.jpg",
-   "summary": "মঙ্গোলিয়ার নতুন আধ্যাত্মিক নেতা হিসেবে নির্বাচিত হয়েছে ১১ বছর বয়সী এক বালক। তিব্বতি বৌদ্ধধর্মের কয়েক শতাব্দী পুরোনো ঐতিহ্য অনুসরণ করে তাকে জেবৎসুন্দাম্বা খুতুখতু বা বোগদ গেগেনের দশম পুনর্জন্ম হিসেবে স্বীকৃতি দেওয়া হয়েছে।",
+   "summary": "মঙ্গোলিয়ার নতুন আধ্যাত্মিক নেতা হিসেবে নির্বাচিত হয়েছে ১১ বছর বয়সী এক কিশোর। তিব্বতি বৌদ্ধধর্মের কয়েক শতাব্দী পুরোনো ঐতিহ্য অনুসরণ করে তাকে জেবৎসুন্দাম্বা খুতুখতু বা বোগদ গেগেনের দশম পুনর্জন্ম হিসেবে স্বীকৃতি দেওয়া হয়েছে",
    "published": 1798737917,
-   "score": 13.91
-  },
-  {
-   "id": "be97fb38c6c1",
-   "title": "হঠাৎ বিকট শব্দ, মহাসড়কে গাড়ি থামতেই গলায় ছুরি ধরে ডাকাত দল",
-   "link": "https://www.prothomalo.com/bangladesh/district/wbr5kqf3o2",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/oalnybpl/WhatsApp-Image-2026-12-31-at-11.06.10-PM.jpeg",
-   "summary": "শব্দ শুনে চালক গাড়ি থামিয়ে নিচে নামতেই তাঁকে ঘিরে ধরে অস্ত্রধারী কয়েকজন। গলায় ছুরি ধরে জিম্মি করা হয় গাড়িতে থাকা এক সেনাসদস্যের স্ত্রী ও মেয়েকে।",
-   "published": 1798737732,
-   "score": 13.88
+   "score": 11.24
   },
   {
    "id": "4f80113116f0",
@@ -603,53 +1153,9 @@
    "source": "জাগো নিউজ",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
    "image": "",
-   "summary": "বাংলাদেশ পুলিশের পাঁচজন ঊর্ধ্বতন কর্মকর্তাকে বদলি করেছে স্বরাষ্ট্র মন্ত্রণালয়। এর মধ্যে ঢাকা রেঞ্জের ডিআইজি ও রংপুর রেঞ্জের ডিআইজিকে পরিবর্তন করে নতুন দুই কর্মকর্তাকে দায়িত্ব দেওয়া হয়েছে...",
+   "summary": "খুলনা রেঞ্জের ডিআইজি রেজা ঢাকায়, রংপুরে বাশার",
    "published": 1798737297,
-   "score": 11.82
-  },
-  {
-   "id": "24ea96e6a044",
-   "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের বিচার অপরিহার্য, বললেন চিফ প্রসিকিউটর ও অন্যান্য খবর",
-   "link": "https://www.prothomalo.com/video/bangladesh/63s577uawn",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/n69a5am9/AUDIO-NEWS-THUMB-UP.jpg",
-   "summary": "",
-   "published": 1798737289,
-   "score": 13.82
-  },
-  {
-   "id": "98e3afa80cbd",
-   "title": "সুদ ২–৩ শতাংশ কমলে ৮১ শতাংশ উদ্যোক্তা ঋণ ৫০ শতাংশ বেশি নেবেন",
-   "link": "https://www.prothomalo.com/business/bank/kobo0qa1ed",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/s66b9221/WhatsApp-Image-2026-12-31-at-11.05.17-PM.jpeg",
-   "summary": "বেসরকারি খাতের ঋণপ্রবাহ বাড়াতে নীতি সুদহার কমিয়েছে বাংলাদেশ ব্যাংক। তবে বিনিয়োগ বাড়াতে ব্যবসার পরিবেশের উন্নয়নও জরুরি।",
-   "published": 1798737248,
-   "score": 13.82
-  },
-  {
-   "id": "b493eb51b8ab",
-   "title": "টানা ৮ বছর গ্রাহকের কাছে দেশসেরা ব্র্যান্ড বিকাশ",
-   "link": "https://www.prothomalo.com/video/9bp7aouyub",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/qpmo1wkw/WhatsApp-Image-2026-12-31-at-3.08.28-PM-1.jpeg",
-   "summary": "",
-   "published": 1798737160,
-   "score": 13.8
-  },
-  {
-   "id": "16e698d115ee",
-   "title": "প্রপদের কার্যালয় দখল ঘিরে মারামারি: ঢাবিতে ছাত্রশক্তি ও বাম ছাত্রসংগঠনগুলোর পাল্টাপাল্টি বিক্ষোভ মিছিল",
-   "link": "https://www.prothomalo.com/bangladesh/capital/j6bevpete7",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "",
-   "summary": "",
-   "published": 1798736768,
-   "score": 11.75
+   "score": 9.16
   },
   {
    "id": "2b1e0e91edfa",
@@ -658,20 +1164,9 @@
    "source": "জাগো নিউজ",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
    "image": "",
-   "summary": "যশোর, নড়াইল, শরীয়তপুর ও ময়মনসিংহ জেলায় নতুন পুলিশ সুপার (এসপি) নিয়োগ দিয়েছে সরকার। বৃহস্পতিবার (৩১ ডিসেম্বর) স্বরাষ্ট্র মন্ত্রণালয়ের পুলিশ-১ শাখা থেকে এ সংক্রান্ত একটি প্রজ্ঞাপন জারি করা হয়...",
+   "summary": "৪ জেলায় নতুন পুলিশ সুপার নিয়োগ দিলো সরকার",
    "published": 1798736713,
-   "score": 11.74
-  },
-  {
-   "id": "cc1deae3a50a",
-   "title": "২৮ ডিসেম্বর শুধু শেখ হাসিনাকে পুশ ইন নয়, এটা ছিল বাংলাদেশ দখলের পরিকল্পনা",
-   "link": "https://www.prothomalo.com/bangladesh/district/l21o1q91s3",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/osakcccf/cumilla1.jpg",
-   "summary": "কুমিল্লার দেবীদ্বার উপজেলা পরিষদ চত্বরের কেন্দ্রীয় শহীদ মিনারে এক সমাবেশে প্রধান অতিথির বক্তব্যে নাহিদ ইসলাম এ কথা বলেন।",
-   "published": 1798736401,
-   "score": 13.7
+   "score": 9.08
   },
   {
    "id": "e3860d67d83a",
@@ -682,7 +1177,7 @@
    "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/dhaka-post-9-20261231225737.jpg?cid=509553",
    "summary": "",
    "published": 1798736306,
-   "score": 23.68
+   "score": 21.02
   },
   {
    "id": "495e591899f2",
@@ -691,9 +1186,9 @@
    "source": "জাগো নিউজ",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
    "image": "",
-   "summary": "কূটনৈতিক শিষ্টাচারের এক নতুন দিগন্ত উন্মোচন করলেন প্রধানমন্ত্রী তারেক রহমান। সার্কভুক্ত ছয়টি দেশ—ভুটান, ভারত, মালদ্বীপ, নেপাল, পাকিস্তান ও শ্রীলঙ্কার সরকারপ্রধানদের কাছে ইংরেজি নববর্ষ ২০২৭ উপলক্ষে প্রধানমন্ত্রীর পক্ষ থেক",
+   "summary": "৬ দেশ ও ৪৯ দূতাবাসে নববর্ষের শুভেচ্ছা পাঠালেন তারেক রহমান",
    "published": 1798736286,
-   "score": 11.68
+   "score": 9.02
   },
   {
    "id": "2fc013bc1dce",
@@ -704,7 +1199,7 @@
    "image": "https://images.ajkerpatrika.com/original_images/মারধর-2965c8.jpg",
    "summary": "মেহেরপুর সদর উপজেলার কুতুবপুর ইউনিয়নের কার্যক্রম নিষিদ্ধ সংগঠন আওয়ামী লীগের নেতা ও সাবেক ইউপি সদস্য গোলাম মোর্তজা মতুকে গণপিটুনি দিয়ে পুলিশে সোপর্দ করেছেন স্থানীয় বিএনপি নেতা-কর্মীরা। স্থানীয় নির্বাচনে অংশ নিতে চেয়ারম্যা",
    "published": 1798736237,
-   "score": 13.68
+   "score": 11.01
   },
   {
    "id": "b15ab023aac2",
@@ -715,7 +1210,18 @@
    "image": "https://images.ajkerpatrika.com/original_images/শ্রীমঙ্গল-48c327.jpg",
    "summary": "নিরাপদ আবাসস্থল সংকুচিত হওয়া এবং খাদ্য সংকটের কারণে লোকালয়ে বাড়ছে বন্যপ্রাণীর আনাগোনা। কখনো বসতবাড়ি, কখনো চা-বাগান, বাজার কিংবা মহাসড়কের পাশে দেখা মিলছে বিভিন্ন প্রজাতির বন্যপ্রাণীর। এসব প্রাণীকে হত্যা না করে নিরাপদে উদ্",
    "published": 1798736058,
-   "score": 13.65
+   "score": 10.99
+  },
+  {
+   "id": "3cae603e4058",
+   "title": "২০২৬ সালে বিশ্ব চাকরির বাজারে চাহিদার শীর্ষে ছিল যে ১০ পেশা",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IVDZxZmJENjYzcWUtLVJ0bTRTQ1ltdnZDTkNmWHozckk5b0hjY0MyT0F1TUJmMFJsX013TzB3R2FON1NZSjdaU2RNNnh3ZWxJX2Jr?oc=5",
+   "source": "Jugantor",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jugantor.com&sz=64",
+   "image": "",
+   "summary": "২০২৬ সালে বিশ্ব চাকরির বাজারে চাহিদার শীর্ষে ছিল যে ১০ পেশা Jugantor ২০২৬ সালের দিকে ফিরে তাকালে: কৃত্রিম বুদ্ধিমত্তা কীভাবে চাকরির বাজার বদলে দিচ্ছে? Vietnam.vn ২০২৭ সালে বিশ্বজুড়ে চাকরির বাজারে AI এর বড় বদল ও যেসব দক",
+   "published": 1798736007,
+   "score": 8.98
   },
   {
    "id": "fbb50ec569db",
@@ -726,18 +1232,7 @@
    "image": "https://images.ajkerpatrika.com/original_images/jnprssn-mntrnly.jpg",
    "summary": "যশোর ও নড়াইলের জেলা প্রশাসককে (ডিসি) দায়িত্ব থেকে প্রত্যাহার করেছে সরকার। এ বিষয়ে আজ বৃহস্পতিবার (৩১ ডিসেম্বর) রাতে পৃথক প্রজ্ঞাপন জারি করেছে জনপ্রশাসন মন্ত্রণালয়। বিস্তারিত",
    "published": 1798736005,
-   "score": 23.64
-  },
-  {
-   "id": "40365354b3fb",
-   "title": "কে এই সিলভিয়া তুয়া, যাঁর যোগ দেওয়ার পর জয়ের দেখা পাচ্ছে ইউনাইটেড",
-   "link": "https://www.prothomalo.com/sports/football/u6yigq7052",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/mgycv216/2026-12-30T192159Z1204939871UP1EMCU1HSMB3RTRMADP3SOCCER-ENGLAND-MUN-SUN.JPG",
-   "summary": "",
-   "published": 1798735924,
-   "score": 13.63
+   "score": 20.98
   },
   {
    "id": "53bc1715bb43",
@@ -748,7 +1243,7 @@
    "image": "",
    "summary": "কে এই সিলভিয়া তুয়া, যাঁর যোগ দেওয়ার পর জয়ের দেখা পাচ্ছে ইউনাইটেড প্রথম আলো",
    "published": 1798735924,
-   "score": 11.63
+   "score": 8.97
   },
   {
    "id": "60ab2afc65be",
@@ -759,7 +1254,7 @@
    "image": "https://images.ajkerpatrika.com/original_images/Untitled-15-37c244.jpg",
    "summary": "নোয়াখালীর সুবর্ণচর উপজেলায় মোটরসাইকেলের নিয়ন্ত্রণ হারিয়ে বৈদ্যুতিক খুঁটিতে ধাক্কা লেগে নুর ইসলাম রনি (১৫) নামের এক কিশোর নিহত হয়েছে। এ ঘটনায় মোটরসাইকেলের অপর আরোহী আবির হোসেন গুরুতর আহত হয়েছে। বিস্তারিত",
    "published": 1798735772,
-   "score": 13.61
+   "score": 10.95
   },
   {
    "id": "7ee957cd7ed0",
@@ -770,18 +1265,18 @@
    "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/jonoproshashon-20261231224839.jpg?cid=509552",
    "summary": "",
    "published": 1798735719,
-   "score": 23.6
+   "score": 20.94
   },
   {
    "id": "4f300aee4984",
-   "title": "পুলিশে বড় রদবদল: ৩ রেঞ্জের ডিআইজি ও ৪ জেলার এসপিসহ ১৩ কর্মকর্তা বদলি",
+   "title": "তিন রেঞ্জের ডিআইজি ও চার জেলার এসপিসহ ১৩ কর্মকর্তাকে বদলি",
    "link": "https://www.ajkerpatrika.com/national/ajp8wog59x6bz",
    "source": "আজকের পত্রিকা",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
    "image": "https://images.ajkerpatrika.com/original_images/স্বরাষ্ট্র-মন্ত্রণালয়-4cf577.jpg",
    "summary": "বাংলাদেশ পুলিশের উচ্চপর্যায়ে বড় ধরনের রদবদল করা হয়েছে। ঢাকা, খুলনা ও রংপুর রেঞ্জের উপমহাপরিদর্শক (ডিআইজি) এবং শরীয়তপুর, যশোর, নড়াইল ও ময়মনসিংহ জেলার পুলিশ সুপারসহ (এসপি) মোট ১৩ কর্মকর্তাকে বদলি ও পদায়ন করা হয়েছে। বিস্তার",
    "published": 1798735640,
-   "score": 13.59
+   "score": 10.93
   },
   {
    "id": "49299a6ca7c0",
@@ -792,7 +1287,7 @@
    "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/bagura-20261231224525.jpg?cid=509551",
    "summary": "",
    "published": 1798735525,
-   "score": 13.58
+   "score": 10.91
   },
   {
    "id": "3114147166ed",
@@ -803,18 +1298,7 @@
    "image": "https://images.ajkerpatrika.com/original_images/pm_yQQr3xu.jpg",
    "summary": "ইংরেজি নববর্ষ ২০২৭ উপলক্ষে কূটনৈতিক শিষ্টাচারের নতুন দিগন্ত উন্মোচন করেছেন প্রধানমন্ত্রী তারেক রহমান। নতুন বছরের শুরুতেই দক্ষিণ এশিয়ার আঞ্চলিক জোট সার্কভুক্ত ছয়টি দেশের সরকারপ্রধানদের কাছে ব্যক্তিগত শুভেচ্ছা ও উপহার পাঠি",
    "published": 1798735507,
-   "score": 13.57
-  },
-  {
-   "id": "7122eb99bfa4",
-   "title": "সিলেট সীমান্তে বিএসএফ সদস্যের অনুপ্রবেশ, আটক করল বিজিবি",
-   "link": "https://www.prothomalo.com/bangladesh/district/8acp3bpxo1",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-09-08/wsmitgaj/1.avif",
-   "summary": "সিলেটের গোয়াইনঘাট উপজেলার তামাবিল সীমান্তবর্তী এলাকা থেকে অস্ত্রসহ ভারতীয় সীমান্তরক্ষী বাহিনীর (বিএসএফ) এক সদস্যকে আটক করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)।",
-   "published": 1798735505,
-   "score": 23.57
+   "score": 10.91
   },
   {
    "id": "69fabf80213f",
@@ -825,7 +1309,18 @@
    "image": "https://images.ajkerpatrika.com/original_images/Untitled-4-bacc94.jpg",
    "summary": "ইংরেজি দৈনিক দ্য ডেইলি স্টারের ভারপ্রাপ্ত সম্পাদক হিসেবে সাংবাদিক কামাল আহমেদকে নিয়োগ দেওয়া হয়েছে। পত্রিকাটির সম্পাদক ও প্রকাশক মাহফুজ আনাম আজ বৃহস্পতিবার (৩১ ডিসেম্বর) এ নিয়োগের ঘোষণা দেন। আগামীকাল ১ জানুয়ারি থেকে এ নিয়",
    "published": 1798735408,
-   "score": 13.56
+   "score": 10.9
+  },
+  {
+   "id": "47060dd5db09",
+   "title": "আতশবাজি, ঘণ্টা, ড্রোন শো: বর্ণিল আয়োজনে নতুন বছরকে বরণ করছে বিশ্ব",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PTC1GMkFUMUV1SFg0S1g4U3dUNGx0Z3JJQ2lJQ0FOeFFYNE1PTFpCOXhqbUlISkFmeEMzTW5mUnZCNkRRaUQyU2I4czFVMERHcmRpYnFQWlpRYVFBdUxhUkYzSQ?oc=5",
+   "source": "BBC",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=64",
+   "image": "",
+   "summary": "আতশবাজি, ঘণ্টা, ড্রোন শো: বর্ণিল আয়োজনে নতুন বছরকে বরণ করছে বিশ্ব BBC রাতের আকাশে রঙের উৎসব, ছবিতে বিশ্বজুড়ে নতুন বছরের আগমন bdnews24.com সবার আগে নতুন বছরকে স্বাগত জানাল নিউজিল্যান্ড The Daily Ittefaq আতশবাজি, আলো আর ",
+   "published": 1798735291,
+   "score": 18.88
   },
   {
    "id": "c2fa3f6cd723",
@@ -836,7 +1331,7 @@
    "image": "",
    "summary": "ঠান্ডা বাড়ছে! কলকাতা-সহ দক্ষিণবঙ্গে পারদপতন আসন্ন, জাঁকিয়ে শীত কি ফিরবে নতুন বছরে? কী পূর্বাভাস Anandabazar Patrika West Bengal Weather Update: নতুন বছরে নামবে পারদ! কলকাতায় ফের ১২-১৩ ডিগ্রিতে তাপমাত্রা কবে থেকে? জেনে ",
    "published": 1798735209,
-   "score": 11.53
+   "score": 8.87
   },
   {
    "id": "47b136cdbf98",
@@ -845,9 +1340,9 @@
    "source": "জাগো নিউজ",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
    "image": "",
-   "summary": "এবার যশোর ও নড়াইলের জেলা প্রশাসককে (ডিসি) সরিয়ে দেওয়া হয়েছে। যশোরের জেলা প্রশাসক মোহাম্মদ আশেক হাসানকে বিশেষ ভারপ্রাপ্ত কর্মকর্তা (ওএসডি) করা হয়েছে। অন্যদিকে, নড়াইলের জেলা প্রশাসক মোহাম্মদ আবদুল ছালামকে জনপ্রশাসন মন্ত্রণ",
+   "summary": "এবার সরানো হলো যশোর ও নড়াইলের ডিসি",
    "published": 1798735111,
-   "score": 11.52
+   "score": 8.86
   },
   {
    "id": "51c1a7e046f4",
@@ -858,7 +1353,7 @@
    "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/maldieves-20261231223558.jpg?cid=509550",
    "summary": "",
    "published": 1798734958,
-   "score": 13.5
+   "score": 10.83
   },
   {
    "id": "4e6f1839468f",
@@ -869,7 +1364,7 @@
    "image": "https://images.ajkerpatrika.com/original_images/A-supermoon-rises-near-Sydney's-Bondi-Beach-in-October-2024.-6c3168.jpg",
    "summary": "২০২৭ সালজুড়ে আকাশপ্রেমীদের জন্য অপেক্ষা করছে নানা মহাজাগতিক দৃশ্য। নতুন বছরের শুরুতেই দেখা মিলবে উল্কাবৃষ্টির। এ ছাড়া বছরজুড়ে একাধিক উল্কাবৃষ্টি ছাড়াও থাকবে সুপারমুন, পূর্ণিমা, সূর্যগ্রহণ ও চন্দ্রগ্রহণ। পাশাপাশি সৌরজগতের",
    "published": 1798734891,
-   "score": 13.49
+   "score": 10.82
   },
   {
    "id": "21446e67c624",
@@ -880,7 +1375,7 @@
    "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/pak-20261231223312.jpg?cid=509549",
    "summary": "",
    "published": 1798734792,
-   "score": 13.47
+   "score": 10.81
   },
   {
    "id": "b371e64b101c",
@@ -891,18 +1386,7 @@
    "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/remark-20261231223647.jpg?cid=509548",
    "summary": "",
    "published": 1798734693,
-   "score": 13.46
-  },
-  {
-   "id": "30c6afb46727",
-   "title": "‘শেখ হাসিনা ফিরলে কোপাব’, মেসেজ দিয়ে বাকৃবিতে নিষিদ্ধ ছাত্রলীগ কর্মী আটক",
-   "link": "https://www.ajkerpatrika.com/bangladesh/mymensingh/ajpxi3pagchyg",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/বাকৃবি-ae52ce.jpg",
-   "summary": "ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরা নিয়ে ফেসবুকে পোস্ট দেওয়ার পাশাপাশি এক সহপাঠীকে মেসেঞ্জারে ‘শেখ হাসিনা ফিরলে দুজনকে কোপাব’ লিখে হুমকি দেওয়ার অভিযোগ উঠেছে বাংলাদেশ কৃষি বিশ্ববিদ্যালয়ের (বাকৃবি) এক ছাত",
-   "published": 1798734668,
-   "score": 23.46
+   "score": 10.8
   },
   {
    "id": "1392ec811dea",
@@ -913,29 +1397,7 @@
    "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/dhaka-post-8-20261231222930.jpg?cid=509547",
    "summary": "",
    "published": 1798734570,
-   "score": 13.44
-  },
-  {
-   "id": "88b4382e72b6",
-   "title": "বছরের শেষ দিনে কর্তোয়ার চোটে চিন্তায় রিয়াল",
-   "link": "https://www.ajkerpatrika.com/sports/football/ajpm4xtd1cns2",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/tois-64e6d8.gif",
-   "summary": "বছরের শেষ দিনটা ভালো কাটল না থিবো কর্তোয়ার। নতুন বছরকে সামনে রেখে অনুশীলনে নেমে চোট পেয়েছেন রিয়াল মাদ্রিদের এই গোলরক্ষক। বিস্তারিত",
-   "published": 1798734552,
-   "score": 13.44
-  },
-  {
-   "id": "7f084318751c",
-   "title": "নতুন বছরের বিনিয়োগে কতটুকু সোনা রাখবেন",
-   "link": "https://www.ajkerpatrika.com/business/ajpmp1u2vtr5x",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/Gold_0zeG1zv.jpg",
-   "summary": "সোনার দাম বাড়লে যেমন বিনিয়োগকারীদের মধ্যে কেনার আগ্রহ তৈরি হয়, তেমনি দরপতন হলে অনেকেই অপেক্ষা করেন আরও কম দামে কেনার আশায়। ২০২৬ সালে বাংলাদেশের সোনার বাজারে এমন ওঠানামা দেখা গেছে। বছরের শুরুতে প্রতি ভরি ২২ ক্যারেট সোনার ",
-   "published": 1798734547,
-   "score": 13.44
+   "score": 10.78
   },
   {
    "id": "c50ca8f5a002",
@@ -946,73 +1408,7 @@
    "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/untitled-1-copy-20261231222856.jpg?cid=509546",
    "summary": "",
    "published": 1798734536,
-   "score": 13.44
-  },
-  {
-   "id": "ab7b9081edf4",
-   "title": "নববর্ষ উদযাপনে আতশবাজি-ফানুস বন্ধের দাবি ১৭৪ সংগঠনের",
-   "link": "https://www.dhakapost.com/national/509545",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/new-year-20261231222454.jpg?cid=509545",
-   "summary": "",
-   "published": 1798734294,
-   "score": 13.41
-  },
-  {
-   "id": "2cf0fdf5b66d",
-   "title": "ভারতের আসামে পুলিশ আউটপোস্টে গুলি",
-   "link": "https://www.dhakapost.com/international/509544",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/asssam-20261231222202.jpg?cid=509544",
-   "summary": "",
-   "published": 1798734122,
-   "score": 13.38
-  },
-  {
-   "id": "2f7ddf6cd399",
-   "title": "মোদিকে নতুন বছরের উপহার হিসেবে জামদানির কুর্তা পাঠালেন তারেক রহমান",
-   "link": "https://www.prothomalo.com/video/bangladesh/1jlludm9i8",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/i7wwrgr8/WEB-1.jpg",
-   "summary": "",
-   "published": 1798734000,
-   "score": 13.36
-  },
-  {
-   "id": "76e5c51d812e",
-   "title": "রেললাইন ভাঙা, লাল কাপড় উড়িয়ে ট্রেন থামালেন স্থানীয় বাসিন্দারা",
-   "link": "https://www.prothomalo.com/bangladesh/district/i4z947dd32",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/dfdwalmb/sirajgonjdh12882026123120261231190841-1.jpg",
-   "summary": "সিরাজগঞ্জের উল্লাপাড়ায় চাঁদপুর গ্রামের পাশে রেললাইনে আজ বৃহস্পতিবার বেলা পৌনে দুইটার দিকে এ ঘটনা ঘটে।",
-   "published": 1798733944,
-   "score": 13.36
-  },
-  {
-   "id": "37e564977d18",
-   "title": "সংগঠন হিসেবে আওয়ামী লীগের বিচার অপরিহার্য হয়ে পড়েছে: চিফ প্রসিকিউটর",
-   "link": "https://www.prothomalo.com/video/bangladesh/4hcso49z25",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/r45xrygl/web.jpg",
-   "summary": "",
-   "published": 1798733700,
-   "score": 13.32
-  },
-  {
-   "id": "3223fb1388a5",
-   "title": "খুলনাসহ পশ্চিমাঞ্চলে কাল থেকে ট্রেন চলাচল শুরু, ৪ স্টেশনে যাত্রাবিরতি বন্ধ",
-   "link": "https://www.ajkerpatrika.com/bangladesh/khulna/ajphn16ge5b6o",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/trn_4FO9bBJ.jpg",
-   "summary": "খুলনাসহ পশ্চিমাঞ্চলের বিভিন্ন রুটে আগামীকাল ১ জানুয়ারি থেকে পর্যায়ক্রমে ট্রেন চলাচল শুরু হচ্ছে। ২ জানুয়ারি থেকে চালু হবে সাম্প্রতিক সময়ে বাতিল হওয়া আরও কয়েকটি ট্রেন। তবে ভাঙ্গা, ভাঙ্গা জংশন, মুকসুদপুর ও কাশিয়ানী জংশন স্ট",
-   "published": 1798733675,
-   "score": 13.32
+   "score": 10.78
   },
   {
    "id": "68a16806a0d1",
@@ -1021,53 +1417,9 @@
    "source": "জাগো নিউজ",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
    "image": "",
-   "summary": "‘শেখ হাসিনা ফিরলে দুজনকে কোপাব’—মেসেঞ্জারে এমন হুমকি দেওয়ার অভিযোগ উঠেছে বাংলাদেশ কৃষি বিশ্ববিদ্যালয়ের...",
+   "summary": "‘শেখ হাসিনা ফিরলে কোপাব’ মেসেঞ্জারে নিষিদ্ধ ছাত্রলীগ নেতার হুমকি",
    "published": 1798733618,
-   "score": 21.31
-  },
-  {
-   "id": "4311dff8c9fd",
-   "title": "শ্রীপুরে বিএনপি কর্মী হত্যা ও আনসারের গাড়ি ভাঙচুরের ঘটনায় দুই মামলা",
-   "link": "https://www.ajkerpatrika.com/bangladesh/gazipur/ajpyc96sgxnll",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/Untitled-13-5b470f.jpg",
-   "summary": "গাজীপুরের শ্রীপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সভানেত্রী শেখ হাসিনার ভারত থেকে বাংলাদেশে আসার ঘোষণাকে কেন্দ্র করে আনসারের গাড়ি ভাঙচুর ও বিএনপির কর্মী মো. হাবিবুর রহমান হবিকে কুপিয়ে হত্যার ঘটনায় পৃথক দুটি মামলা হয়েছে। ",
-   "published": 1798733576,
-   "score": 13.31
-  },
-  {
-   "id": "6d1b55aa40c1",
-   "title": "ফুটবলের পথে এসে হকির প্রেমে",
-   "link": "https://www.ajkerpatrika.com/sports/other-sports/ajpm5hzl8m4e3",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/hocky-a576de.gif",
-   "summary": "ব্র্যাক ব্যাংক অপরাজেয় আলো নারী হকি ডেভেলপমেন্ট কাপ ২০২৬-এ ৫ ম্যাচে ১২ গোল করে হয়েছেন সর্বোচ্চ গোলদাতা। মওলানা ভাসানী হকি স্টেডিয়ামে ফাইনালে জোন-২ (রাজশাহী ও রংপুর বিভাগীয় দল)-কে ৬-০ গোলে উড়িয়ে শিরোপাও জিতেছে তাঁর দল জোন",
-   "published": 1798733480,
-   "score": 13.29
-  },
-  {
-   "id": "a369145dd0e6",
-   "title": "নতুন বছরে যে বিষয়গুলোতে লক্ষ্য রাখবেন",
-   "link": "https://www.dhakapost.com/lifestyle/509543",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/new-year-1-20261231221048.jpg?cid=509543",
-   "summary": "",
-   "published": 1798733448,
-   "score": 13.29
-  },
-  {
-   "id": "0071062cefd3",
-   "title": "সরকার রেশন দিয়েছে, খাওয়ার সময় দেয়নি: নিহত এসআইয়ের বাবার আর্তনাদ",
-   "link": "https://www.ajkerpatrika.com/bangladesh/jashore/ajpfxq3mk8is0",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/বাবলা-1e68b3.jpg",
-   "summary": "‘আমার একটাই ছেলে। আমিও পুলিশে চাকরি করেছি। পুলিশের এমন একটা পেশা, সরকার রেশন দিচ্ছে; কিন্তু খাওয়ার সময় দেয় নাই। এই রেশনটা দিয়েছে খেতে, কিন্তু পুলিশকে সেই সময়টা দেওয়া হয় নাই।’ কান্নাজড়িত কণ্ঠে এসব কথা বলেন যশোরে কার্যক্রম",
-   "published": 1798733374,
-   "score": 13.28
+   "score": 8.65
   },
   {
    "id": "5212fca15d5b",
@@ -1076,20 +1428,9 @@
    "source": "জাগো নিউজ",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
    "image": "",
-   "summary": "ঢাকাই সিনেমার আলোচিত অভিনেত্রী নুসরাত ফারিয়া। বছরজুড়ে নানা ঘটনায় আলোচনায় ছিলেন তিনি। কখনো শুটিং স্পটে সংবাদকর্মীদের সঙ্গে আচরণ.....",
+   "summary": "যারা ঘৃণা করেন তাদের জন্য নুসরাত ফারিয়ার বার্তা",
    "published": 1798733271,
-   "score": 11.26
-  },
-  {
-   "id": "939aef227a11",
-   "title": "প্রাপ্তির হাসি ও অপ্রাপ্তির দীর্ঘশ্বাস, দেনা-পাওনার হিসাবে কেমন গেল ২০২৬",
-   "link": "https://www.ajkerpatrika.com/video/ajp04yqv49tjp",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/maxresdefault(1)-591e8b.jpg",
-   "summary": "প্রাপ্তির হাসি ও অপ্রাপ্তির দীর্ঘশ্বাস, দেনা-পাওনার হিসাবে কেমন গেল ২০২৬ বিস্তারিত",
-   "published": 1798733173,
-   "score": 13.25
+   "score": 8.6
   },
   {
    "id": "13faeb3ae9ee",
@@ -1098,119 +1439,9 @@
    "source": "জাগো নিউজ",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
    "image": "",
-   "summary": "বলিউড বাদশাহ শাহরুখ খানের সিনেমা মানেই দর্শকদের বাড়তি আগ্রহ। তবে এবারের ‘কিং’ যেন শুধু পুরোনো ভক্তদের জন্য নয়, নতুন প্রজন্মকেও বড়পর্দায় টানার বিশেষ...",
+   "summary": "যে কারণে বাজিমাত করেছে শাহরুখের ‘কিং’ সিনেমাটি",
    "published": 1798732971,
-   "score": 11.22
-  },
-  {
-   "id": "47ac65332083",
-   "title": "আর্সেনালের সঙ্গে দীর্ঘমেয়াদি চুক্তি ম্যাক্স ডাউম্যানের",
-   "link": "https://www.dhakapost.com/sports/509542",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/untitled-1-20261231220249.jpg?cid=509542",
-   "summary": "",
-   "published": 1798732969,
-   "score": 13.22
-  },
-  {
-   "id": "d29d42865de7",
-   "title": "উল্টো স্রোতে উরুগুয়ে, দিচ্ছে অভিবাসীদের স্থায়ী বসবাসের সুযোগ",
-   "link": "https://www.dhakapost.com/international/509541",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/migrants-20261231220152.jpg?cid=509541",
-   "summary": "",
-   "published": 1798732912,
-   "score": 13.21
-  },
-  {
-   "id": "16d34f30809b",
-   "title": "সুন্দরবনে বনদস্যুদের কবল থেকে ১০ জেলেকে উদ্ধার করল কোস্ট গার্ড",
-   "link": "https://www.ajkerpatrika.com/bangladesh/khulna/ajpedlprivf9b",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/সুন্দরবন-62c466.jpg",
-   "summary": "সুন্দরবনে কোস্ট গার্ডের নজরদারি ড্রোন লক্ষ্য করে গুলি ছুড়েছে দুর্বৃত্তরা। গতকাল বুধবার সন্ধ্যায় খুলনার কয়রা উপজেলার কোলের খাল-সংলগ্ন সুন্দরবনে গুলি ছোড়ে দুর্বৃত্তরা। পরে ওই এলাকায় তল্লাশি চালিয়ে বনদস্যু ‘মামা-ভাগনে’ ওরফে",
-   "published": 1798732904,
-   "score": 13.21
-  },
-  {
-   "id": "42477d108637",
-   "title": "স্ত্রী–ছেলের মৃত্যু নিয়ে একেকবার একেক তথ্য, শেষে বেরিয়ে এল তিনিই খুনি",
-   "link": "https://www.prothomalo.com/bangladesh/district/p75vhuzv3m",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2025-04-21/ip86dsgz/rumorscanne_2.jpg",
-   "summary": "গ্রেপ্তার মিথুন সরদারের বাড়ি বরিশালের গৌরনদী পৌরসভার ৬ নম্বর ওয়ার্ডের শাওড়া এলাকায়। তিনি স্থানীয় একটি প্রাথমিক বিদ্যালয়ের দপ্তরি হিসেবে কর্মরত।",
-   "published": 1798732900,
-   "score": 13.21
-  },
-  {
-   "id": "4d851b907699",
-   "title": "খালেদা জিয়ার মৃত্যুবার্ষিকী উপলক্ষ্যে বিইউবিটিতে দোয়া মাহফিল অনুষ্ঠিত",
-   "link": "https://www.dhakapost.com/economy/509540",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/bubt-20261231220128.jpg?cid=509540",
-   "summary": "",
-   "published": 1798732888,
-   "score": 13.21
-  },
-  {
-   "id": "820d443030c4",
-   "title": "এআইয়ে সতর্ক, শেয়ারবাজার ও সোনায় আগ্রহী বিশ্বের ধনীরা",
-   "link": "https://www.prothomalo.com/business/world-business/r29t1u4qmi",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-08-08/rajquq5c/WhatsApp-Image-2026-08-08-at-8.05.19-PM.jpeg",
-   "summary": "",
-   "published": 1798732800,
-   "score": 13.2
-  },
-  {
-   "id": "1909e526cd0f",
-   "title": "জলপাই খেলে কি ত্বকের বয়স কমে",
-   "link": "https://www.bondhushava.com/feature/aqnqme78vg",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bondhushava.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2023-11/789f1ca0-f9f3-4a58-a2d4-c0e0d79e94c8/20231118_SA_0007.jpg",
-   "summary": "জলপাই শুনে অনেকে বিদেশি অলিভের কথা ভাবেন। দুটি কিন্তু এক ফল নয়। দেশি জলপাইয়ের বৈজ্ঞানিক নাম ইলিওকার্পাস সেরাটাস, গোত্র ইলিওকার্পেসি। আর যে অলিভ থেকে অলিভ অয়েল হয়, তার নাম ওলিয়া ইউরোপিয়া।",
-   "published": 1798732800,
-   "score": 13.2
-  },
-  {
-   "id": "5431b4c6ea71",
-   "title": "এআইয়ে সতর্ক, শেয়ারবাজার ও সোনায় আগ্রহী বিশ্বের ধনীরা",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwcmRoVFFaMnY2THJOdmJaeEFhWGM0OWRLN3FsRzdkY2tvVmZwbEVGOWlrRWtNb3JiWm1JTHdTd1pBWFBoWWhKdXVaLTVpZ3BwYXhyTVZrMDR0d3NpNDBoR1A4ajV6elBIMkFDODh30gF7QVVfeXFMTlFBcmh5enNqbTlmaGNCQVUxZE9jc2s2amtSR0pNLUl0VUNFR1BBWlJiS3Q2enJqcWlWaWkyQUtPMk1KLWxWMmhxemJSdXBzeFc2d2EyS2Z2aEtxTjNPWjFxX0dIX3pBSzdZY001Mms3MURhMkVIYjFCYnRJ?oc=5",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "",
-   "summary": "এআইয়ে সতর্ক, শেয়ারবাজার ও সোনায় আগ্রহী বিশ্বের ধনীরা প্রথম আলো যে খাত থেকে অর্থ সরিয়ে নিচ্ছেন বিশ্বের শীর্ষ ধনীরা জাতীয় অর্থনীতি ২০২৭ সালে বিশ্বের অতি-ধনীরা কোথায় বিনিয়োগ করবেন? Vietnam.vn বিনিয়োগে বড় বদল আনছেন বিশ",
-   "published": 1798732800,
-   "score": 11.2
-  },
-  {
-   "id": "153a032a0206",
-   "title": "শুয়ে পড়লে কাশি বাড়ে কেন?",
-   "link": "https://www.dhakapost.com/lifestyle/509539",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/kashi-1-20261231215819.jpg?cid=509539",
-   "summary": "",
-   "published": 1798732700,
-   "score": 13.18
-  },
-  {
-   "id": "12053c3a911e",
-   "title": "খামেনির ওপর হামলায় ঘনিষ্ঠ সহযোগীর হাত ছিল কি না খতিয়ে দেখছে ইরান",
-   "link": "https://www.dhakapost.com/international/509538",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/ali-20261231215710.jpg?cid=509538",
-   "summary": "",
-   "published": 1798732631,
-   "score": 13.17
+   "score": 8.56
   },
   {
    "id": "7ca34121fe82",
@@ -1219,9 +1450,9 @@
    "source": "জাগো নিউজ",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
    "image": "",
-   "summary": "অভিবাসন-সংক্রান্ত আইনি প্রক্রিয়া শেষে অঙ্কিত নামে ওই যুবককে ভারতে ফেরত পাঠানোর উদ্যোগ নেওয়া হতে পারে...",
+   "summary": "যুক্তরাষ্ট্রে শিশু নির্যাতন ও যৌন নিপীড়নের দায়ে ভারতীয় যুবকের কারাদণ্ড",
    "published": 1798732612,
-   "score": 11.17
+   "score": 8.51
   },
   {
    "id": "55c823035a78",
@@ -1232,29 +1463,7 @@
    "image": "",
    "summary": "সাত দিনে কত আয় করলো শাহরুখের ‘কিং’? Banglanews24 শাহরুখ খানের 'কিং': দুর্গাপূজার প্যান্ডেল আর বোরকা সংক্রান্ত দুটি দৃশ্য নিয়ে কেন বিতর্ক BBC শুধু ‘কিং’ নয়, আগেও শাহরুখের অনেক ছবি ঘিরে উঠেছে নানা বিতর্ক! কখনও বদলেছে দৃশ",
    "published": 1798732611,
-   "score": 11.17
-  },
-  {
-   "id": "905f440e39a7",
-   "title": "স্ত্রী-সন্তানকে হত্যা: দাবি করেছিলেন নামাজ থেকে ফিরে দেখেন রক্তাক্ত পড়ে আছে",
-   "link": "https://www.ajkerpatrika.com/bangladesh/barisal/ajp31t4481vf4",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/Arest-Karagar-krgr.jpg",
-   "summary": "বরিশালের গৌরনদীতে স্ত্রী মাহফুজা বেগম ও ছয় বছর বয়সী ছেলে তুহিনকে হত্যার অভিযোগে কাউসার হোসেন মিঠুন সরদারকে গ্রেপ্তার করেছে পুলিশ। পুলিশ বলছে, জিজ্ঞাসাবাদে তিনি হত্যার কথা স্বীকার করেছেন। নিহতের বোনের করা মামলায় তাঁকে আদা",
-   "published": 1798732600,
-   "score": 13.17
-  },
-  {
-   "id": "71ea51668672",
-   "title": "শুক্রবার শহীদ মিনারে গাইবেন জেমস ও ন্যানসি",
-   "link": "https://www.dhakapost.com/entertainment/509537",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/concert-20261231215639.jpg?cid=509537",
-   "summary": "",
-   "published": 1798732599,
-   "score": 13.17
+   "score": 8.51
   },
   {
    "id": "fd3b9263abb1",
@@ -1263,9 +1472,9 @@
    "source": "জাগো নিউজ",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
    "image": "",
-   "summary": "ভারতের বিরুদ্ধে মুইজ্জুর বক্তব্যের সমালোচনা করেছেন মালদ্বীপের সাবেক প্রেসিডেন্টসহ তিন শীর্ষ নেতা। তারা দুই দেশের সম্পর্ক রক্ষার আহ্বান জানিয়েছেন।",
+   "summary": "ভারতের পক্ষ নিয়ে মালদ্বীপের প্রেসিডেন্টের সমালোচনা করছেন কারা?",
    "published": 1798732579,
-   "score": 11.17
+   "score": 8.5
   },
   {
    "id": "09f2236dad51",
@@ -1274,174 +1483,20 @@
    "source": "জাগো নিউজ",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
    "image": "",
-   "summary": "বাংলাদেশ কৃষি বিশ্ববিদ্যালয়ের (বাকৃবি) কেন্দ্রীয় মসজিদের নতুন নির্মিত একটি কক্ষ থেকে থাই গ্লাস খুলে চুরির চেষ্টার সময় এক যুবককে আটক করেছেন স্থানীয় লোকজন....",
+   "summary": "বাকৃবি কেন্দ্রীয় মসজিদে চুরি করতে এসে যুবক আটক",
    "published": 1798732442,
-   "score": 11.15
+   "score": 8.48
   },
   {
-   "id": "d0c0ffa6cb60",
-   "title": "নকশাবহির্ভূত নির্মাণ: চার ভবন সিলগালা, ১৪টির গ্যাস-বিদ্যুৎ বিচ্ছিন্ন",
-   "link": "https://www.jagonews24.com/national/news/1196134",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "id": "621ab9e7b34e",
+   "title": "‘ছেলেটা চাকরি পেত...’, আগেই জলের দরে জমি বেচে চোখ ছলছল সিঙ্গুরের অষ্টের",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWUZuMXZ3VUlzZjc4SXdYdHl1eTJuVmV5Uks3bFBGVlBZY2dmWEZzU0JHcnNhUXFHalJ6R0hRTXoxSjd3VWpsd0UxR1Fna2U0aU5XeXZ6ZU51MmgyaER2YVNVQnI1NjJhYlNhU2dOeF95V285dHIyazV4UG9WQ0ZRTjI1WGtLZHEtY1ItelhWeE1mSzdHcE5HS3dPSGxRRGV4Y2gyZjJyQmJva1VhZmVtRS1vWFdfbGtGY1lZMTd0UEhpU3M2OW9SSEtOYjQwQdIB2wFBVV95cUxOUTNQdzNjMkZwc3NyOWVJRHB6dlQxRlBXVF80ejJFbmVKNWVsaE11OXZ5a19JOExVZmtWX2tQU2l6dmdMdjV6Q3dsQUxkUmJsOXVqQXJPNW5uU3ljUF9wTTV0RVVkMHl0NHFySVU4bkVndnpaZTVZcHZ6SHBnanQyaXphVmUwSVdYVFlwMXdYRVkxd2pfZmtHRnAyajZaTG90a0N0Vk5udklLYXk1QnNkWmsydlRhOFdISjFSbWlfeVBSYkhFUl94aExucEFEZUhWaHZULVRITHRRVUE?oc=5",
+   "source": "Ei Samay",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=eisamay.com&sz=64",
    "image": "",
-   "summary": "চট্টগ্রাম নগরে অনুমোদিত নকশা অমান্য করে নির্মাণসহ বিভিন্ন অনিয়মের অভিযোগে চারটি ভবন সিলগালা করেছে চট্টগ্রাম উন্নয়ন কর্তৃপক্ষ (চউক)...",
-   "published": 1798732403,
-   "score": 11.14
-  },
-  {
-   "id": "c7db8ffe462c",
-   "title": "ঘোষণা দিয়ে রাজনীতি ছাড়লেন যুবলীগ নেতা",
-   "link": "https://www.jagonews24.com/country/news/1196133",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
-   "image": "",
-   "summary": "নড়াইলে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের রাজনীতি ছাড়ার ঘোষণা দিয়েছেন মো. এনায়েত হোসেন নামের এক যুবলীগ নেতা...",
-   "published": 1798732340,
-   "score": 11.13
-  },
-  {
-   "id": "407b7c48a7d4",
-   "title": "ঢাকা মহানগরী দক্ষিণ জামায়াতের ২০২৭-২৮ কার্যকালের পূর্ণাঙ্গ কমিটি গঠিত",
-   "link": "https://www.dhakapost.com/politics/509536",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/golam-parwar-20261231215109.jpg?cid=509536",
-   "summary": "",
-   "published": 1798732270,
-   "score": 13.12
-  },
-  {
-   "id": "dc363e802663",
-   "title": "একটি মৃত্যুর দাম কত? | ২০২৬-এর নির্মম খতিয়ান",
-   "link": "https://www.prothomalo.com/video/bangladesh/u91qfwgokm",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/77r1qc9l/WEB1.jpg",
-   "summary": "",
-   "published": 1798732200,
-   "score": 13.11
-  },
-  {
-   "id": "6c6835b729da",
-   "title": "দাম ও ওজনে কারচুপি: ১৩ জেলায় ৩০ প্রতিষ্ঠানকে জরিমানা",
-   "link": "https://www.jagonews24.com/economy/news/1196132",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
-   "image": "",
-   "summary": "সবজি ও ভোজ্যতেলসহ নিত্যপণ্যের বাজার স্থিতিশীল রাখতে ১৩ জেলায় অভিযান চালিয়েছে ভোক্তা অধিদপ্তর। অনিয়মের দায়ে ৩০টি প্রতিষ্ঠানকে ২ লাখ ৩৯ হাজার ৫০০ টাকা জরিমানা...",
-   "published": 1798732185,
-   "score": 11.11
-  },
-  {
-   "id": "40c79f1e7da8",
-   "title": "ময়মনসিংহের রেল ও সড়ক যোগাযোগ উন্নয়নে সমন্বিত উদ্যোগ নেওয়া হবে",
-   "link": "https://www.dhakapost.com/country/509535",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/mymenshing-20261231214919.jpg?cid=509535",
-   "summary": "",
-   "published": 1798732159,
-   "score": 13.11
-  },
-  {
-   "id": "0484bbc5f570",
-   "title": "দক্ষিণ-পশ্চিমাঞ্চল শিল্পায়নে পিছিয়ে রয়েছে গ্যাস সংযোগ না থাকার কারণে",
-   "link": "https://www.dhakapost.com/country/509534",
-   "source": "ঢাকা পোস্ট",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/jhinaidha-20261231214859.jpg?cid=509534",
-   "summary": "",
-   "published": 1798732139,
-   "score": 13.11
-  },
-  {
-   "id": "563b09a27d2d",
-   "title": "সিলেটে ছাত্রশক্তি-বাম সংগঠনের নেতাকর্মীদের সংঘর্ষ, আহত ৮",
-   "link": "https://www.jagonews24.com/country/news/1196131",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
-   "image": "",
-   "summary": "সিলেটে জাতীয় ছাত্রশক্তি ও বামপন্থী ছাত্র সংগঠনগুলোর নেতাকর্মীদের মধ্যে সংঘর্ষের ঘটনা ঘটেছে। এতে উভয় পক্ষের অন্তত আটজন আহত হয়েছেন...",
-   "published": 1798732017,
-   "score": 11.09
-  },
-  {
-   "id": "33916a9f9ca4",
-   "title": "ঢাকার শাহ আলীতে মাদ্রাসায় শিশুকে ধর্ষণ, আরেক মাদ্রাসার শিক্ষক গ্রেপ্তার",
-   "link": "https://www.prothomalo.com/bangladesh/crime/ztsst4kb08",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo/import/media/2019/04/29/6f534c9f301e6ce14fb13eaca02ad2e6-5cc6a0a80c2ef.jpg",
-   "summary": "",
-   "published": 1798731855,
-   "score": 13.07
-  },
-  {
-   "id": "4abc76d735fd",
-   "title": "২০২৬ সালে হাইকোর্টে এক লাখের বেশি মামলা নিষ্পত্তি",
-   "link": "https://www.jagonews24.com/law-courts/news/1196130",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
-   "image": "",
-   "summary": "২০২৬ সালে হাইকোর্টে এক লাখের বেশি মামলা নিষ্পত্তি",
-   "published": 1798731839,
-   "score": 11.06
-  },
-  {
-   "id": "d0640e367f69",
-   "title": "বর্ষবরণের সেই গানটি ইউটিউবে ১২ কোটি ভিউ অতিক্রম করেছে",
-   "link": "https://www.jagonews24.com/entertainment/news/1196129",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
-   "image": "",
-   "summary": "বর্ষবরণের সেই গানটি ইউটিউবে ১২ কোটি ভিউ অতিক্রম করেছে",
-   "published": 1798731602,
-   "score": 11.03
-  },
-  {
-   "id": "de424d9a3e82",
-   "title": "মা হচ্ছেন তাসনিম জারা",
-   "link": "https://www.jagonews24.com/politics/news/1196128",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
-   "image": "",
-   "summary": "মা হচ্ছেন তাসনিম জারা",
-   "published": 1798731532,
-   "score": 11.02
-  },
-  {
-   "id": "e097b03ea8f6",
-   "title": "২০২৭ সালে বিশ্ব অর্থনীতির সামনে বড় বিপদ কী কী",
-   "link": "https://www.prothomalo.com/video/business/2yez0nxjvi",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/m7ojgbe7/WEB.jpg",
-   "summary": "",
-   "published": 1798731000,
-   "score": 12.95
-  },
-  {
-   "id": "3416f79a6abc",
-   "title": "ঢাকা জেলা প্রশাসকের কার্যালয়ে নিয়োগ, আবেদন ফি ১১২ টাকা",
-   "link": "https://www.jagonews24.com/jago-jobs/news/1196127",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
-   "image": "",
-   "summary": "ঢাকা জেলা প্রশাসকের কার্যালয়ে নিয়োগ, আবেদন ফি ১১২ টাকা",
-   "published": 1798730990,
-   "score": 10.95
-  },
-  {
-   "id": "8d8d1c429f5c",
-   "title": "সার্বভৌমত্বের প্রশ্নে আপস করতে শেখাননি খালেদা জিয়া: রাষ্ট্রপতি",
-   "link": "https://www.prothomalo.com/politics/n9wz1x90ik",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/lrig5oqp/mirja-fokrul.jpg",
-   "summary": "",
-   "published": 1798730817,
-   "score": 12.92
+   "summary": "‘ছেলেটা চাকরি পেত...’, আগেই জলের দরে জমি বেচে চোখ ছলছল সিঙ্গুরের অষ্টের Ei Samay Kunal Ghosh on Singur: কেন তৃণমূল ১৫ বছরে সিঙ্গুরে শিল্প করতে পারেনি ? ব্যর্থতার দায় কার ? মুখ ABP Ananda Singur: সিঙ্গুরের গ্রামে গ্রামে শ",
+   "published": 1798730938,
+   "score": 8.28
   },
   {
    "id": "601516779ffd",
@@ -1450,152 +1505,42 @@
    "source": "Bangladesh Sangbad Sangstha (BSS)",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bssnews.net&sz=64",
    "image": "",
-   "summary": "সালতামামি ২০২৬ : শিল্প-সাহিত্য হারালো যাদের | বিশেষ প্রতিবেদন | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS) ২০২৬: যে মৃত্যু নাড়িয়ে দিয়েছে এ শহরকে, যে প্রয়াণে ধাক্কা খেয়েছে কলকাতার বিনোদনদুনিয়া Anandab",
+   "summary": "সালতামামি ২০২৬ : শিল্প-সাহিত্য হারালো যাদের | বিশেষ প্রতিবেদন | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS) শোবিজ অঙ্গন যেসব গুণী মানুষকে হারিয়েছে The Daily Ittefaq যাঁদের হারিয়েছি Ajker Patrika বিদায়",
    "published": 1798730640,
-   "score": 20.9
+   "score": 8.23
   },
   {
-   "id": "e5970a05ba7a",
-   "title": "সিলেটে গণতান্ত্রিক ছাত্র জোট ও ছাত্রশক্তির সংঘর্ষ, আহত ৮",
-   "link": "https://www.prothomalo.com/bangladesh/district/902onzgako",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/65boum37/sylhet1.jpg",
-   "summary": "সিলেটে বামপন্থী ছাত্রসংগঠনগুলোর মোর্চা গণতান্ত্রিক ছাত্র জোট ও জাতীয় নাগরিক পার্টির (এনসিপি) ছাত্রসংগঠন জাতীয় ছাত্রশক্তির নেতা-কর্মীদের মধ্যে সংঘর্ষের ঘটনা ঘটেছে।",
-   "published": 1798730483,
-   "score": 12.88
+   "id": "01c90b3af96f",
+   "title": "ভারতের সেভেন সিস্টার্সে এবার পুলিশ ফাঁড়িতে গুলি, চরম উত্তেজনা",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jVWtSYjFnQzVwVDF2ZWtKUzdFR1VOd3Vjc3BPM3RyN19vQzJSX0k2SGc0V0xSNUQ1czRWeUI2VW91NmVjZnU3dVAwOGVIcjhRX3ZWbTBrU0FQc2pGNmR0YW5jaw?oc=5",
+   "source": "Jagonews24",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "image": "",
+   "summary": "ভারতের সেভেন সিস্টার্সে এবার পুলিশ ফাঁড়িতে গুলি, চরম উত্তেজনা Jagonews24 সেভেন সিস্টার্সে ফের রক্তক্ষয়ী উত্তেজনা, এবার আসাম-নাগাল্যান্ড সীমান্তে পুলিশ ফাঁড়ি লক্ষ্য করে গুলি AmaderShomoy.com ভারতে 'সেভেন সিস্টার্সের' দ",
+   "published": 1798728127,
+   "score": 7.89
   },
   {
-   "id": "fd46c3f9e6f0",
-   "title": "সরকারের টনক নড়েছিল প্রথম আলোর আলোচিত যেসব খবরে",
-   "link": "https://www.prothomalo.com/video/bangladesh/xv0bp2visf",
+   "id": "1389be4ea64b",
+   "title": "নতুন বছরের উপহার হিসেবে ভারতের প্রধানমন্ত্রী মোদিকে জামদানির কুর্তা পাঠালেন প্রধানমন্ত্রী তারেক রহমান",
+   "link": "https://www.prothomalo.com/bangladesh/9enqipreqh",
    "source": "প্রথম আলো",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/7l9pead8/WEB.jpg",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-05-28/sx1ybd0q/PM.jpg",
    "summary": "",
-   "published": 1798730400,
-   "score": 12.86
+   "published": 1798727586,
+   "score": 9.81
   },
   {
-   "id": "ddf8f406d722",
-   "title": "অসুস্থ বৃদ্ধকে উদ্ধার করে হাসপাতালে নিলেন ইউএনও",
-   "link": "https://www.jagonews24.com/country/news/1196126",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
+   "id": "e342d036c7fb",
+   "title": "২০২৭ সালে কৃত্রিম বুদ্ধিমত্তা কোথায় গিয়ে ঠেকবে?",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qVUkzQnpzcTNPYmdQVkl0VlpqY1NNSzhxQTZvQnBKRzQtc0JWWlFJSGV6T1VBc0ZUVmgyNVNQNXRCa2tWRDN6UjNiTUFteEVrMmJTdzR2djZFS2xXYmJuU2xhOHZiZmVKcGpF?oc=5",
+   "source": "কালের কণ্ঠ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.kalerkantho.com&sz=64",
    "image": "",
-   "summary": "অসুস্থ বৃদ্ধকে উদ্ধার করে হাসপাতালে নিলেন ইউএনও",
-   "published": 1798730368,
-   "score": 10.86
-  },
-  {
-   "id": "77b11bf12412",
-   "title": "ইরানে নতুন হামলার পরিকল্পনা ট্রাম্পের, এবারই হবে চূড়ান্ত পরিণতি?",
-   "link": "https://www.jagonews24.com/international/news/1196125",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
-   "image": "",
-   "summary": "ইরানে নতুন হামলার পরিকল্পনা ট্রাম্পের, এবারই হবে চূড়ান্ত পরিণতি?",
-   "published": 1798730135,
-   "score": 10.83
-  },
-  {
-   "id": "d6553d8ae503",
-   "title": "শেখ হাসিনার ফেরার চেষ্টার আগের রাতে নিজের ভূমিকা কী ছিল, জানালেন রাশেদ",
-   "link": "https://www.jagonews24.com/politics/news/1196124",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
-   "image": "",
-   "summary": "শেখ হাসিনার ফেরার চেষ্টার আগের রাতে নিজের ভূমিকা কী ছিল, জানালেন রাশেদ",
-   "published": 1798730113,
-   "score": 20.82
-  },
-  {
-   "id": "b5d1cb4dbb2c",
-   "title": "সরকারের টনক নড়েছিল প্রথম আলোর আলোচিত যেসব খবরে",
-   "link": "https://www.prothomalo.com/video/bangladesh/qya4octfbd",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/7l9pead8/WEB.jpg",
-   "summary": "",
-   "published": 1798730100,
-   "score": 12.82
-  },
-  {
-   "id": "6e75c5240ad7",
-   "title": "ব্রাহ্মণবাড়িয়ায় লেবেল ক্রসিংয়ে অটোরিকশা-ইজিবাইক-মোটরসাইকেলকে ট্রেনের ধাক্কা, নারী নিহত",
-   "link": "https://www.prothomalo.com/bangladesh/district/gbfn5e637a",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/r1skepce/bbariadh051720261231img-20261231-wa0056.jpg",
-   "summary": "আজ বৃহস্পতিবার বেলা অনুমানিক দেড়টার দিকে ব্রাহ্মণবাড়িয়া জেলা শহরের পৈরতলা লেবেল ক্রসিংয়ে এ দুর্ঘটনা ঘটে।",
-   "published": 1798730063,
-   "score": 12.82
-  },
-  {
-   "id": "c21696f8029e",
-   "title": "খালেদা জিয়া দেশ ও জনগণের স্বার্থে কখনো আপস করেননি: ডা. শাহাদাত",
-   "link": "https://www.jagonews24.com/politics/news/1196123",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
-   "image": "",
-   "summary": "খালেদা জিয়া দেশ ও জনগণের স্বার্থে কখনো আপস করেননি: ডা. শাহাদাত",
-   "published": 1798729919,
-   "score": 10.8
-  },
-  {
-   "id": "b5241795bb11",
-   "title": "এ ধরনের সিনেমা বাংলাদেশে খুব কম হয়েছে: তমা মির্জা",
-   "link": "https://www.jagonews24.com/entertainment/news/1196122",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
-   "image": "",
-   "summary": "এ ধরনের সিনেমা বাংলাদেশে খুব কম হয়েছে: তমা মির্জা",
-   "published": 1798729772,
-   "score": 10.78
-  },
-  {
-   "id": "df2eeaa6c01e",
-   "title": "ক্র‍্যাবের নতুন সভাপতি আরিফ, সম্পাদক সিরাজ",
-   "link": "https://www.jagonews24.com/mass-media/news/1196121",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
-   "image": "",
-   "summary": "ক্র‍্যাবের নতুন সভাপতি আরিফ, সম্পাদক সিরাজ",
-   "published": 1798729567,
-   "score": 10.75
-  },
-  {
-   "id": "cb4ba0f2e040",
-   "title": "ব্যালট থেকে শূন্যরেখা: আশায় শুরু ২০২৬ যেভাবে শেষ হলো অস্থিরতায়",
-   "link": "https://www.prothomalo.com/video/bangladesh/f80aowmtfp",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/yu9yxzqz/WEB.jpg",
-   "summary": "",
-   "published": 1798728992,
-   "score": 12.67
-  },
-  {
-   "id": "2fccabf33a4f",
-   "title": "এবার পাঠ্যপুস্তকেও ‘অপারেশন সিঁদুর’, ধর্ম ও নকশালমুক্ত ভারতের কাহিনি",
-   "link": "https://www.prothomalo.com/world/india/9ucefwlou9",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2025-05-15/j3w1sh8k/modi-anikk.jpg",
-   "summary": "",
-   "published": 1798728545,
-   "score": 12.61
-  },
-  {
-   "id": "dcb31f3f9615",
-   "title": "দণ্ডপ্রাপ্ত আসামি নির্ধারণ করবেন না কোন সীমান্ত দিয়ে আসবেন: মাহদী আমিন",
-   "link": "https://news.google.com/rss/articles/CBMivgRBVV95cUxPWTFULWozam95WEM2STdqa1MtS3oxNVRhemZ4QndHU3FSemZTcmJleGxuLUVmZ056b2JaQllZaXBzWGxvZWhobVlBTVpLVzRKZkh6Vm02aDNsX2kwUC0yLU5zNGJVTWkzNGQzbzc2SVRwSEtKczN3UVUyRlowMUZESm1jVTdUTC1VeGZCV0tidzA2MzJYYXQzUHVHY2htQldNRnhLTmpzV2RWc1A1Tk1rZHFZVEU0eFlzLTdUV2lwOG8yRzFrbDFRQldMMWluSjdYRXRWZ3l6cGhLeU94bDNTdUhWSDJ6TEtZLVlubzVuaUltT1JQWlZSYUV0VmN2OFA5TWg4SEE4dUdYM255X0tqTEV5MFU5T2NPTkw4WUpiTUNQTzA4MXI2UC0tME5iWkZSb0ZhVllLMmlqTFQ0S1h4dHM0dEZOaHg3SklSS2dieGh0akU1Z28yQ0NjRWxrbzFQSEpsUVdqdkMyQ01FNzYwQzQzNDFNTHlxMHFtRGVYc0p3Qlk3MjRKV3BMRmM3RENDRzNmZ1JjVGxINGZFbVBrVmxHdkt5clJUbzFlS3drbGNqVlhDTmtjTmM0VEhsWmpnR2Q2dTczU21UQjRkYkJsRFNtRjhjMnp3NWJZb2NWSWk5Z1AzRTBSTzNsTk9zdE5fUndsWHdZWnZuRG1IV2laOElMQmJMQXk4bUxCSERSMVgyTjVrZ2RjcG4xcEZjVy0tZGVUdnBHamU0ZnpUdGFkdkh2V3dGZy16Rl9xU2Jn0gHDBEFVX3lxTE0ySTQtZWZiU2NpeXFhUkUyekh0aFQ1Wl9xWUpoR1RnV05SbmJwcFp4d1ZqODR0RUkzUFY0aWY1d3hWV0xrOEMyaXBZRU1YUGRMRktUYXhCNUlHOVpNek9sWHkwekFXRmVjMlNuUGdTNHlYSGY1c0ZXeGEzbXpiQVQwQ0l0SzBkbkU3ZDJWTnA0ZHZ1eWsxaFp5UXdySUF6ekEtU2d6VlZxTHR4eXVPdk52NXU3eF94ajlsZFZGMGpNdUdvT3o0cFVQcTR5SWtzazU4V2JSNGZIOXZOWWtQNEc1cDBOQ0JqV1ZrWUp4dzdON0FwUzFHZ1NmZjVCZ3Z0bFUxdThtNHpzRlBnYm04cmZCQURUN1RxWTZCNW0tWDhMYlZjb3AwcEk0ck1YN2MtTGY5bTFBTFdVSmxhc1R5NmdxNmFldi1aamtYMnhWQnZpUjhDcFhXNzNCaTJCSmZjclE4SmFhUXRTTlBhUVhpODF0VE16NWc4VEFRdHZtMFFPcExDbUp1UUxUdEVfTzY1bXBhZ3VrenVwUVNUdGtwQlNEdGRabHF4MjZGcXFlcjNSbnl4NEoydUFoZjdzZkxvejV6bXduY1dneGhCYURmQ3g0cjZIaVBkY01ZcnJxa2FnWDZtaEJMRjd5dHBCalh0OXVpNE9FVk9jYTM3SzRMNTlubG1uY1JsOUc2Y1FZazdXeDg4emEwYjBzSHFrckFtTkdwdEhBcDhiVkx4UXhpSFNTdVcyTDRfMkp5YkNCNUh2TndpOA?oc=5",
-   "source": "The Daily Ittefaq",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ittefaq.com.bd&sz=64",
-   "image": "",
-   "summary": "দণ্ডপ্রাপ্ত আসামি নির্ধারণ করবেন না কোন সীমান্ত দিয়ে আসবেন: মাহদী আমিন The Daily Ittefaq ভারতের সঙ্গে সম্পর্ক হাসিনার ওপর নির্ভর করে না: পররাষ্ট্র প্রতিমন্ত্রী bdnews24.com হাসিনা অপ্রাসঙ্গিক, ভারতের সঙ্গে সম্পর্ক তাকে ",
-   "published": 1798725354,
-   "score": 10.16
+   "summary": "২০২৭ সালে কৃত্রিম বুদ্ধিমত্তা কোথায় গিয়ে ঠেকবে? কালের কণ্ঠ ভারত নিয়ন্ত্রিত কাশ্মীরে তুষারধসে প্রায় ৬০ জনের মৃত্যুর আশঙ্কা bdnews24.com কাশ্মীরে তুষারধস | কাশ্মীরে ভারী তুষারপাতে ২৪ জনের প্রাণহানি | দ্য ডেইলি স্টার দ্",
+   "published": 1798725765,
+   "score": 7.56
   },
   {
    "id": "3cd3a03c3832",
@@ -1606,18 +1551,7 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9549/live/902e5720-0508-11f2-b979-8da7a3a83feb.jpg",
    "summary": "বাংলাদেশের ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার চেষ্টা ঘিরে কয়েক দিনের সংঘাতের পর বাংলাদেশের দক্ষিণ ও দক্ষিণাঞ্চলের জেলাগুলোতে এখন কী অবস্থা, সরকারের ঘোষিত যৌথ অভিযানই বা কতটা বিস্তৃত হয়েছে?",
    "published": 1798724617,
-   "score": 12.06
-  },
-  {
-   "id": "e7ccac108a3f",
-   "title": "বর্ষবরণের রাতে নিরাপত্তা বাড়াতে তৎপর কলকাতা পুলিশ! যান চলাচল নিয়ন্ত্রণ, পানশালা, হোটেলের সামনে নজরদারি",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZHdfaVpaR1VNTDN5Yl9iQ1ljQlc3T0QwMG5EM1BqUnpKX3psTjZpd3EwZkIyQU84SjdPX1JFMWNCcUsxV2NuamdpRFY5YU0xOVo1NWNsWGszR25kelJtRXZ0cEl3WUdHMUNRTHcyaUFmQlFoVmxjelVnUHpsZ1BnQkV2YTRiQUNZaFpTckU2X3E5ckVUSjZ5clJLeTVZU2QwQjhiRVU5ZWV2UdIBrwFBVV95cUxNMW5CRGF3T2VXR21haE4yNzE1bl9EVjVtVUw1WTZocnU0X3hZbXlhUkRpSmMwMlkxNmFPMGNPdU50LVdmTG1zM0d5QnlhQTA2SWhUeU9jclBpLTVJbjR3N2Z6SXRqRTA3NXhuZUR5YTVPd1FjWXR5bnktT0Q0cFJTcXl6c2ZqWDY4dGQyTXVCb3A3RXVYZlhFMkdTcHpNdG52WDJRZVpxWnZLdGoyOGNJ?oc=5",
-   "source": "Anandabazar Patrika",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.anandabazar.com&sz=64",
-   "image": "",
-   "summary": "বর্ষবরণের রাতে নিরাপত্তা বাড়াতে তৎপর কলকাতা পুলিশ! যান চলাচল নিয়ন্ত্রণ, পানশালা, হোটেলের সামনে নজরদারি Anandabazar Patrika Kolkata Traffic Restriction: বর্ষবরণে কলকাতায় বিশেষ ট্রাফিক বিধিনিষেধ! কোন পথে চলবে গাড়ি? কোথা",
-   "published": 1798723864,
-   "score": 9.96
+   "score": 9.4
   },
   {
    "id": "e4dd3d22f3db",
@@ -1626,9 +1560,9 @@
    "source": "SAMAKAL",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=samakal.com&sz=64",
    "image": "",
-   "summary": "গোপালগঞ্জে সড়কে শুরু যান চলাচল, স্বস্তিতে মানুষ SAMAKAL বেনাপোল ও গোপালগঞ্জের পরিস্থিতি এখন কেমন? BBC টুঙ্গিপাড়ায় সেনাবাহিনীর অভিযানের পর যানচলাচল শুরু bdnews24.com গোপালগঞ্জে স্বাভাবিক হচ্ছে জনজীবন, ‘অলআউট’ অভিযান শু",
-   "published": 1798721281,
-   "score": 9.6
+   "summary": "গোপালগঞ্জে সড়কে শুরু যান চলাচল, স্বস্তিতে মানুষ SAMAKAL বেনাপোল ও গোপালগঞ্জের পরিস্থিতি এখন কেমন? BBC গোপালগঞ্জসহ বৃহত্তর ফরিদপুর অঞ্চলে ফিরছে শান্তি, স্বাভাবিক হচ্ছে জনজীবন দৈনিক ইনকিলাব গোপালগঞ্জে স্বাভাবিক হচ্ছে জনজী",
+   "published": 1798721220,
+   "score": 6.93
   },
   {
    "id": "01e53f946e31",
@@ -1637,9 +1571,9 @@
    "source": "প্রথম আলো",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
    "image": "",
-   "summary": "৬৫ বছর বয়সে বিয়ে করলেন ‘আশিকি’ অভিনেতা প্রথম আলো ‘নিজেকে দ্বিতীয় সুযোগ দিলাম’, যোগাসন প্রশিক্ষক মনদীপকে বিয়ে করলেন অভিনেতা দীপক তিজোরী Anandabazar Patrika ৬৫ বছর বয়সে বিয়ের পিঁড়িতে ‘আশিকি’ অভিনেতা The Daily Ittefaq Dipak",
+   "summary": "৬৫ বছর বয়সে বিয়ে করলেন ‘আশিকি’ অভিনেতা প্রথম আলো ‘নিজেকে দ্বিতীয় সুযোগ দিলাম’, যোগাসন প্রশিক্ষক মনদীপকে বিয়ে করলেন অভিনেতা দীপক তিজোরী Anandabazar Patrika ৬৫ বছরে বিয়ে অভিনেতার, স্ত্রীর সঙ্গে বয়সের ব্যবধান ২৪ Banglanew",
    "published": 1798721100,
-   "score": 9.57
+   "score": 6.91
   },
   {
    "id": "2d751a709c9b",
@@ -1650,7 +1584,18 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df92/live/13732590-0507-11f2-b462-6bbda1ac84cb.jpg",
    "summary": "আন্তর্জাতিক দিক থেকে ২০২৬ সাল ছিল অনেক ঘটনাবহুল। বছরটি ছিল বিশ্বের অনেক হিসেব নিকেশ পাল্টে দেওয়ার মতো। তেমন ১০টি আলোচিত ঘটনা কী ছিল?",
    "published": 1798719621,
-   "score": 11.37
+   "score": 8.7
+  },
+  {
+   "id": "6ab76361d93b",
+   "title": "চোরাই পণ্যের মতো শেখ হাসিনার দেশে ঢোকার সুযোগ নেই: মাহ্দী আমিন",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tNGI1SW9kWnRQamhsUUZHMXZPc2hCZ25waDBubVZZbzUwV1d4UGFNamZab1BvMmQ1Yy1GMUhWek9BWVlsSUNSYXJlblpGb2ZieTBF?oc=5",
+   "source": "Jugantor",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jugantor.com&sz=64",
+   "image": "",
+   "summary": "চোরাই পণ্যের মতো শেখ হাসিনার দেশে ঢোকার সুযোগ নেই: মাহ্দী আমিন Jugantor হাসিনা অপ্রাসঙ্গিক, ভারতের সঙ্গে সম্পর্ক তাকে ঘিরে নয়: হুমায়ুন কবির দ্য ডেইলি স্টার বাংলা দণ্ডপ্রাপ্ত আসামি নির্ধারণ করবেন না কোন সীমান্ত দিয়ে আস",
+   "published": 1798719294,
+   "score": 6.66
   },
   {
    "id": "eed7cc1abcb5",
@@ -1659,64 +1604,31 @@
    "source": "bdnews24.com",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=bangla.bdnews24.com&sz=64",
    "image": "",
-   "summary": "ট্রাম্পের দাবি নাকচ: কিউবায় ক্ষেপণাস্ত্র তৈরির প্রমাণ পায়নি মার্কিন গোয়েন্দারা bdnews24.com মার্কিন সাম্রাজ্যবাদের কাছে মাথা নত করব না: কিউবার প্রেসিডেন্ট প্রথম আলো জাতিসংঘের বৈঠকে চীন-রাশিয়ার তোপের মুখে যুক্তরাষ্ট্র",
+   "summary": "ট্রাম্পের দাবি নাকচ: কিউবায় ক্ষেপণাস্ত্র তৈরির প্রমাণ পায়নি মার্কিন গোয়েন্দারা bdnews24.com জাতিসংঘের বৈঠকে চীন-রাশিয়ার তোপের মুখে যুক্তরাষ্ট্র BBC ট্রাম্পকে কিউবার ড্রোন হামলার হুমকি সম্পর্কে তথ্য দিয়েছিল ইসরায়েল, দ",
    "published": 1798718160,
-   "score": 9.16
+   "score": 6.5
   },
   {
-   "id": "31807eea928b",
-   "title": "খালেদা জিয়ার নীতিতে দেশ পরিচালনার আহ্বান জামায়াত আমিরের",
-   "link": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxQbng0emFWaTk5YTRZZkEzVFdsbGlVMTdCSXhDbkxieG5ELU5MV3h5X2hnWmMySm1Mako4UzQ2bHE4aVp1U3NSTWkwYjRVNkVyUTY1S1pMWlp3ZUNmR285VUktSUoyVGttUFBScDY0R0hWR1BVSmgxc3hLS2hwT19nLTFZMm9JZUdxdVVRSnUwSXVPNGROLTRnRGtiMDFLVDVCOTd1UGFqREtxSnZfY1A2XzZSS0NZVWw0dmNjVzN0QXU0T3JvQ0hYZDRVSUo0VHF5MnJrRklCVXpPdGtKSFNGLWYyU1c2eDZLQXFlU2FCVERsUVNIUDIxZk9sRlpXTlBjTWxlWlFlTnJsVHZEdENoalB0T2JLVDR0c2l4dzJIOGY5Skk4MHVONl9pNXgwU3lMYXRTSkNsYlpEUUpaUENsV2xTaVZYTExqeTdtZFUwZFZKcU5iVXFWcnRTcjVWcl9hMk5OMC11OEhoUnU0NUZPQ0R5UWFLdzBCUXM2TnE0RjlIY1JsSU1keXg0WVlMTER6cU03R2FXLXlQaURsQmE5aU40TEE2RkhRdTh2RU1EdWdqLVhfbzJ1SDhwNUhsUDdRQ3dIMnBCUkYyaDhGVGRwaVg4dkMxbG9Vamg5OGNfRDEybkZab2xJWWxvV2dldUJRUXFES0RBTEVuTGFHRnp4cS1sREFkQXdVaFFKbUN5VlUtWXhYNmIwdlN4dWNxWjMxV19Tdkh6dVR0eTN1MVlSWEZWdzJTaFNEd01NLS1XcTl5YjRjVmY1cy0xUHJYVU9RdUcxd005Q3ctRTNZTjNRVGFxMHNVa1R5dXAxStIB8gRBVV95cUxPRFlwTUxQclZIcHlwUGdqYWptUXBnRWdINzA1VlpiRzRlaHlMSEtKdDd6NHY0YXNaYjFuY3Vxc09XRUFwZk9SSFF6SEJLLW5pQXp0bWhGTnFlYmo5VGR2dGtvRVRtZUlHVDZrU3ZobDViX1dCR2JKalI3cmVZSUZOek1sNzBJcXVOWmhWZ1JfaEtTOG5xbThHSmNocjF5cEdzQlRBNHlVcjMxN3pKSE5VQ0xIbzJUTnBIZHZLeHpZNHZEQ0xPNzc2X1VNNHl6ZXNaSEZqR2NpZzlGbkRySTRXZ2hSTWJGRnRRdGhsNXdpOUtNZGkyeEtxUmlNRUxkcTV0Y01ldUZ4OENJdzZNNHpHX0I3cnlKWlQ3aF9JRmFOSTNueThlbV9kaWUtdjJPM2pzMkd2dkhpbk1LVzRsZ2lnYlVCWGZkUU95UmxSYklsV2k2MzdqTTVZNDRQamdhUFNJeU05eUJkU0dkSFlHT1F0Wl9PSHdPWWVwUmloV0VqUVctNmplNnVmTWlMWU11d09CYU5UOFJINHFXNmJXWVU3eUh5a252cWxlY1RXV01sUkVobi1ZdUJXcjVJTnBQYnpndFNrTkQtYXNuTTlDUWxXNUotSUpvN3NaajNoTFQtM0Y3OS1odmFVYUJlN19MeEMzYmI3aUFScHh2encwcmdWMGNQQ252WUhwM19vYU03djVXT2tPbFAycm9rbG4tdTY4ZU54M2NQZ2ZLNkkzdXNDeEJVTVpCeUltUmVlbHliWFNIX0Y5cTdkWTI5aUpCaktVc2RuNkQ1YnhCQTFJelRUckN5anVQSi1yUlBKdG04VDdWUQ?oc=5",
-   "source": "Bangla Tribune",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.banglatribune.com&sz=64",
+   "id": "391c03b20063",
+   "title": "সেন্ট মার্টিনে বছরের শেষ সূর্যাস্ত",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZYXdqMGZ4UjBQS2xIQmYzanFETlF2SVBtaEdscHhTdzU2RXBvUkUwZFhYT0U0X1huQkNjS0tEUlZrQ2VXYzNVTElSRHlyN2NiSFk0U3lMM25iTnZKV1Z6YWN3VQ?oc=5",
+   "source": "bdnews24.com",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=bangla.bdnews24.com&sz=64",
    "image": "",
-   "summary": "খালেদা জিয়ার নীতিতে দেশ পরিচালনার আহ্বান জামায়াত আমিরের Bangla Tribune ঢাকার শোক ছুঁয়েছিল বিশ্বকে Ntvbd জাতীয় সংসদে খালেদা জিয়ার স্মরণসভায় প্রধানমন্ত্রী Banglanews24 স্বাধীনতা-সার্বভৌমত্বে আঘাতের চেষ্টা করলে বিষদাঁত ",
-   "published": 1798717180,
-   "score": 9.03
+   "summary": "সেন্ট মার্টিনে বছরের শেষ সূর্যাস্ত bdnews24.com কক্সবাজার সমুদ্রসৈকতে বছরের শেষ সূর্যাস্ত Banglanews24 সমুদ্র পাড়ে বসে বছরের শেষ সূর্যোদয় দেখা, সন্ধ্যায় শেষ সূর্যাস্তের অপেক্ষা Dainik Amader Barta রাজনৈতিক অস্থিরতা ও ",
+   "published": 1798717920,
+   "score": 6.47
   },
   {
-   "id": "b1ae60b8f074",
-   "title": "ভারত নিয়ন্ত্রীত কাশ্মীরে তুষারধস, নিখোঁজ ৬৩",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ueWdCTTNfdmE5eDFWQTZzSlNobVpjY1BaVVItaV80Vkg1Ny1rQmpuTElxWHdqejRRWmQ3YkhKNTNlRVd5UnM1SmpIUHZnRXNvXzFQWDNFUnJBbUdMNjREaXdFbDVGbzNnNWFmb2UyWlVqaXZr?oc=5",
-   "source": "Banglanews24",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.banglanews24.com&sz=64",
+   "id": "034c7a092f81",
+   "title": "‘বিএনপি-কে নিয়ে পাকিস্তান খুশি’! পেট্রাপোলের ঘটনা নিয়ে ইসলামাবাদের বিবৃতির পরেই খোঁচা দিয়ে বলল হাসিনার দল",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTlNWLUxtRFZQNXdGcXV3TjIzNnlKeEpvd1A1YmJjTm5qNTI2alRrVXJEVnVIZm5LUGNNWGg2ZmFTZDA0eDJqd3F4bl9sWUdOamk1WnhjcEgweGZOdW93cFQxdzZfNFhSWHBLUlliMkxxSUtUTlh3elY1Q1BfcDZBRVRPTkRER0lRXzl3XzJsMFl2cGZlMWFJeURLODRVNktLckk4bC1EcVVDNkFURkNzaGNKQkJyYllwMFRJT21BcUVueGdYYnd0WG9yd19DdjlsUmc40gHYAUFVX3lxTE1qdHBPSFNoRkIxQWhLenZ4VmFyakR0aS01X2x1U0N1Z2RIT3dvOHl1blJXOHdscHRieURha2xnQm9ieVNqRDRLTDNMY0gwMThIMFd2Q1NYeXVELXBiZXlUY0tXWDI3ZHpIYmo4Qi1QTzFSeWdvUVI4MHN1a0REVWNuWDZxLXpQa2N5MENZd0VGbjJiUTJEemZzbFNENjN5YjBTLUtPYWZ5Q2UxdWliZ1VhMG02M2pRT0Uzd1RLOTlyYkdjWEg4SXRrR2k2SlFMb1BXcnhWd0pKVA?oc=5",
+   "source": "Anandabazar Patrika",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.anandabazar.com&sz=64",
    "image": "",
-   "summary": "ভারত নিয়ন্ত্রীত কাশ্মীরে তুষারধস, নিখোঁজ ৬৩ Banglanews24 কাশ্মীরে তুষারধস | কাশ্মীরে ভারী তুষারপাতে ২৪ জনের প্রাণহানি | দ্য ডেইলি স্টার দ্য ডেইলি স্টার বাংলা ভারত নিয়ন্ত্রিত কাশ্মীরে তুষারধসে প্রায় ৬০ জনের মৃত্যুর আশঙ",
-   "published": 1798716590,
-   "score": 8.95
-  },
-  {
-   "id": "cdc6655a2d44",
-   "title": "পশ্চিমবঙ্গে খনি বিপর্যয়ে ১৮ দিনেও সব শ্রমিকের খোঁজ পাওয়া যায়নি",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XMGJaWHJIcWRoZjJsdjNNMWFQeGFmcm92dDFHdjkxZjUwdUVvMzE2VG9VTFpBUF8yak5zWFhyVHVvNmk3STlTOHpzQ1E?oc=5",
-   "source": "Manab Zamin",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.mzamin.com&sz=64",
-   "image": "",
-   "summary": "পশ্চিমবঙ্গে খনি বিপর্যয়ে ১৮ দিনেও সব শ্রমিকের খোঁজ পাওয়া যায়নি Manab Zamin Chinakuri Mine Disaster: চিনাকুড়ি খনি বিপর্যয়ে এখনও নিখোঁজ ২৫ শ্রমিক, দেহ না মিললেও পরিবার পাবে সম্পূর্ণ ক্ষতিপূরণ! ৩০ দিনে ডেথ সার্টিফিকেট ",
-   "published": 1798715041,
-   "score": 8.73
-  },
-  {
-   "id": "b3af3714d469",
-   "title": "২০২৬ সালে ঢালিউডের এক সিনেমার আয় ২৫ কোটি, আলোচিত ৫ সিনেমার আয় কত",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01MTNURWExclJUcGZsY0dZVUFXUGY2SmphTFhkQV9HelRMLWhzdGx1aExTVTZVb1dFQl85d0xkWWZJWGhsMWpicjZGLVExb1pySnBNVkFzOHd5TFkyQkdLQUdDdWlwX1Nqa09CbG9LZ9IBfEFVX3lxTE5yT25VQ3BWaV9VakNJcHpncms3UmdoTUt3WW5LRjh1bTdEdlA2akRoNldSWEIwN3FwN0ZrRWlFYWttN3lqNjBDOWFTdG9aR0g2cTFmMXlaWkJxQ3VvSll0OWowVFFSS0hBTDlZZ0szelNfSlZxN3FndEdyYnE?oc=5",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "",
-   "summary": "২০২৬ সালে ঢালিউডের এক সিনেমার আয় ২৫ কোটি, আলোচিত ৫ সিনেমার আয় কত প্রথম আলো আলোচিত সিনেমার আইএমডিবি রেটিং কত প্রথম আলো ব্লকবাস্টার থেকে বিতর্ক—২০২৬ সালের আলোচিত যত সিনেমা Jugantor রাজনীতি, প্রেম, অভিযান ও আধ্যাত্মিকতা—বছর",
-   "published": 1798714800,
-   "score": 8.7
-  },
-  {
-   "id": "23dc62654a2d",
-   "title": "ইমরান খানের স্বাক্ষর করা ব্যাটের আকাশছোঁয়া দাম",
-   "link": "https://news.google.com/rss/articles/CBMitgRBVV95cUxPS3cwMUNfeFhNUU45QW1BV1U3THhiY3BqeDhuNTl4aDI5TWVxX0tHZHF6dE1uR2RCV3lSaUdiZDZmYWpVY0RJUFZjZTJMRVlYS0ZNZDd1dGNvRFh3dXBhSWwwbEZKM0E2QzB4bEY0Z2xuQW9OQ3BqUHFkMDV2ZUVwSEY1VEpwRDBVNi1TZUZ4Qy1wU1hKSFVPVzhjS0U1aWhJRHJwTzJKQVFvdU1LdmxldWNfcy00dUoxdVlUVEtVcTRpS0xMTExGdHBQci1FU29XZE16dm5iMnhCeXdNVHNUSmtFSFItUWloWXdGZ3U1RXEzOVRDMWRSNGFJb0hvc1A1YXVGM1RUYW05bE9qbktabUFKYlN1R1lpTEJfQU8tbzhfOC02UkhQS2xzNmkzY0Z6TTFPeWpKQ0FkZl95WFFCLTR2eTBKOHZmV1VpT0V0YlBaaTFRUlVPdVhQY3FkbnhQdTdZNlJBbDg4VzdldWxBVzNTQi1WVF95RFFJTzQzdnRQcGpSZk9QTEV2VVZHS0t2REZlNDZ5Uy1XczFrX0NOUWpBNDh4Tmc1TnJSZW9OZU5rbS1lLUhjZ3lxd0V3YmRzS1pmanlSTlZvd3B3SG80N1hIcTJFVmhGUC1RQnlMc25nZU96VU9Eb1dFRHgxZUM1SWFzenVRRjlGMUJEanJzVXZNN1VnR2lsbGVwcU1yMmlxWmo3cGhST3cydTQwOUZCUEc5Z19xdVdHLTU5OWZIOVpSTk9CUQ?oc=5",
-   "source": "Tsports",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tsports.com&sz=64",
-   "image": "",
-   "summary": "ইমরান খানের স্বাক্ষর করা ব্যাটের আকাশছোঁয়া দাম Tsports ইমরান খানের স্বাক্ষরিত ব্যাট ৬ লাখ ৫১ হাজার ডলারে বিক্রি bdnews24.com জেলবন্দি ইমরানের সই করা ব্যাট, বল বিক্রি হল ৬.৪ কোটি টাকায়, প্রাক্তন অধিনায়কের কথা ভেবে আবেগপ্",
-   "published": 1798714773,
-   "score": 8.69
+   "summary": "‘বিএনপি-কে নিয়ে পাকিস্তান খুশি’! পেট্রাপোলের ঘটনা নিয়ে ইসলামাবাদের বিবৃতির পরেই খোঁচা দিয়ে বলল হাসিনার দল Anandabazar Patrika হাসিনার সীমান্তে উপস্থিতি নিয়ে পাকিস্তানের প্রতিক্রিয়া SAMAKAL বাংলাদেশের তীব্র নিন্দা ও প্র",
+   "published": 1798713088,
+   "score": 5.8
   },
   {
    "id": "d70bc0f6c305",
@@ -1727,7 +1639,7 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d369/live/846d2800-f5e8-11f1-a928-eb5b63308f32.jpg",
    "summary": "আপনি কি ফিট থাকার জন্য প্রতিদিন হাঁটেন বা দৌড়ান, অথবা সপ্তাহান্তে ট্রেকিংয়ে যান? কিন্তু আপনি কি কখনো ভেবে দেখেছেন, এই শারীরিক কার্যকলাপের সময়ে আপনার হাঁটুতে কতটা চাপ পড়ে?",
    "published": 1798710684,
-   "score": 10.13
+   "score": 7.46
   },
   {
    "id": "325f53de1eef",
@@ -1738,7 +1650,7 @@
    "image": "",
    "summary": "নৌকাডুবিতে সান্তোসের গোলরক্ষকের মৃত্যু, চালকের বিরুদ্ধে স্ত্রীর বিস্ফোরক অভিযোগ Somoy News Brazil Footballer Death: ব্রাজ়িলের ফুটবলারের ভয়ঙ্কর পরিণতি! মৃত্যু নেমারের সতীর্থের, তলিয়ে ABP Ananda ভিনিসিয়ুসের মৃত্যুর পরও ২০",
    "published": 1798710000,
-   "score": 8.03
+   "score": 5.37
   },
   {
    "id": "cfd80728abdd",
@@ -1747,9 +1659,9 @@
    "source": "প্রথম আলো",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
    "image": "",
-   "summary": "হাসিনার সীমান্তে আসার ঘটনা যে পরীক্ষার সামনে দাঁড় করিয়ে দিল প্রথম আলো শূন্যরেখায় এসে ভারতেই ফিরে গেলেন শেখ হাসিনা প্রথম আলো বেআইনি কিছু করা হয়নি, ঢাকাকে কড়া জবাব দিল্লির Ei Samay ভারতে শেখ হাসিনার চলাচলে কোনো বিধিনিষেধ ",
+   "summary": "হাসিনার সীমান্তে আসার ঘটনা যে পরীক্ষার সামনে দাঁড় করিয়ে দিল প্রথম আলো শূন্যরেখায় এসে ভারতেই ফিরে গেলেন শেখ হাসিনা প্রথম আলো বেআইনি কিছু করা হয়নি, ঢাকাকে কড়া জবাব দিল্লির Ei Samay হাসিনার দেশে ফেরার বিষয়ে যে ব্যাখ্যা দি",
    "published": 1798708410,
-   "score": 7.81
+   "score": 5.15
   },
   {
    "id": "551980420c7e",
@@ -1760,29 +1672,7 @@
    "image": "",
    "summary": "নিজস্ব কম্পিউটারেই এআই মডেল প্রশিক্ষণ, গিগাবাইটের নতুন গ্রাফিক্স কার্ড Ntvbd",
    "published": 1798706549,
-   "score": 7.55
-  },
-  {
-   "id": "d3d135952c65",
-   "title": "জরিমানা ছাড়াই রিটার্ন জমার সময় এক মাস বাড়াতে যাচ্ছে এনবিআর",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03Ujk0NnlTR3p1bmd3Z1Azb0xXdGdoNFBGdGNWR3JwWGZOVVd0bmRiRlBuTVFUSm9zOVpvYUI2WVF3TzdFOXVHems0bUFiT0V6VzJSVEUteDU2Z2xQdmFITXZGT3MxUmJnYXJfOFdR?oc=5",
-   "source": "The Business Standard",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.tbsnews.net&sz=64",
-   "image": "",
-   "summary": "জরিমানা ছাড়াই রিটার্ন জমার সময় এক মাস বাড়াতে যাচ্ছে এনবিআর The Business Standard জরিমানা ছাড়া আয়কর ৩১ জানুয়ারি, আদেশ জারি Dainik Shiksha জরিমানা ছাড়াই আয়কর রিটার্ন জমার সময় এক মাস বাড়াল এনবিআর The Business Stan",
-   "published": 1798704600,
-   "score": 7.28
-  },
-  {
-   "id": "3d4a1cfa1967",
-   "title": "সালতামামি ২০২৬ / ডিজিটাল সার্বভৌমত্বের পথে বাংলাদেশ",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE90Z1JGVFBpSGxYS1JTTGlKaVptQnA3blZodFVNT3FYMkJuR3prYXF2NUpJV1Rocm5hdzh3Q3ViSFIzbThRNHVEMnIwcjAycE9MSVdDYXpHa1R4UWFmb0pRSDBaWWJIbjRScHJwMzhkemd6QQ?oc=5",
-   "source": "Sarabangla",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=sarabangla.net&sz=64",
-   "image": "",
-   "summary": "সালতামামি ২০২৬ / ডিজিটাল সার্বভৌমত্বের পথে বাংলাদেশ Sarabangla ফিরে দেখা: প্রযুক্তিতে কেমন গেল দেশের ২০২৬ bdnews24.com ডিজিটাল সংযোগ ও এআই প্রস্তুতিতে বাংলাদেশ টেককানেক্ট বার্তা Daily Voice Of Asia আলোচিত ৬ ঘটনা SAMAKAL",
-   "published": 1798702500,
-   "score": 16.99
+   "score": 4.89
   },
   {
    "id": "2e69cec6bde1",
@@ -1793,7 +1683,7 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c3e/live/7ed0c4f0-04cb-11f2-b462-6bbda1ac84cb.jpg",
    "summary": "রাশিয়া এবং ইউক্রেনের মধ্যে দ্বিতীয় দফায় যুদ্ধবিরতি কার্যকর হয়েছে এবং এটি পহেলা জানুয়ারি সন্ধ্যা পর্যন্ত চলবে। যদিও এই যুদ্ধবিরতিগুলো কতটা সুফল দিতে পারবে, সেটি নিয়ে প্রশ্ন উঠছে। কারণ, প্রথম দফার যুদ্ধবিরতি শেষ হতেই পাল",
    "published": 1798694556,
-   "score": 7.89
+   "score": 5.22
   },
   {
    "id": "56b6e6f1e5da",
@@ -1802,31 +1692,31 @@
    "source": "Asian Tv Online",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.asiantvonline.com&sz=64",
    "image": "",
-   "summary": "যুদ্ধ ও ডলারের চাপে স্বর্ণের বাজারে বড় ধস Asian Tv Online ১৩ বছরের রেকর্ড ভাঙল স্বর্ণের দরপতন Jugantor ২০১৩ সালের পর বিশ্ববাজারে স্বর্ণের দামে সবচেয়ে বড় বার্ষিক পতন Bangla Tribune বিশ্ববাজারে বাড়ল স্বর্ণের দাম bd-pra",
+   "summary": "যুদ্ধ ও ডলারের চাপে স্বর্ণের বাজারে বড় ধস Asian Tv Online বছরজুড়ে বিশ্ববাজারে স্বর্ণের দামে বড় দরপতন, ১৩ বছরের রেকর্ড Dhakatimes24 ১৩ বছরের রেকর্ড ভাঙল স্বর্ণের দরপতন দৈনিক ইনকিলাব বিশ্ববাজারে বাড়ল স্বর্ণের দাম bd-pr",
    "published": 1798692964,
-   "score": 5.66
+   "score": 3.0
   },
   {
-   "id": "1aa26e61a54f",
-   "title": "বিচার ব্যবস্থায় আস্থা রাখছে রুবেলের পরিবার",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUDAtQkdJb3JoRTFuWUFxaDNCNlFyMjVDTUtvYWhvck5JVm4yYTZhR01VVjlVTU5id3dzdUd5UE1xVlctWWlOV3ZpSDZUMVhzX0haS18tX2tnS0VvZThYU0NVV2V4U1p6UHhBbjNPN0dISnROUEJlSGFjZExSTFl3OHFoUVRTcGlnbk9FUlhNekhOaXlIM0pNWFdMOWlVREo5dGVYS3htMWhBeW8ydjQ4UjB5eTQ3VC1wMWhrNUo3eDVidw?oc=5",
-   "source": "Anandabazar Patrika",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.anandabazar.com&sz=64",
+   "id": "96db2d96271a",
+   "title": "বিগ ব্যাশ লিগসহ টিভিতে আজকের খেলা",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40M055SWJLSWNXSGVtX1FLUUVIRzhnXzhaRFlhRWc0NUNsb25ObUZoZkVPRWlXLTY1WlJuWHVFOVpJaTdpRExrTUtvV2ZkTUxQU0I2cjlrN0J0Zw?oc=5",
+   "source": "Bangla Telegraph",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.banglatelegraph.com&sz=64",
    "image": "",
-   "summary": "বিচার ব্যবস্থায় আস্থা রাখছে রুবেলের পরিবার Anandabazar Patrika ‘হাত খোলা আছে’, কালীগঞ্জে রুবেল শেখের এনকাউন্টার বিতর্কের মাঝেই পুলিশকে বার্তা মুখ্যমন্ত্রী শুভেন্দুর Anandabazar Patrika এনকাউন্টারে লরিচালকের মৃত্যুতে সিআ",
-   "published": 1798686633,
-   "score": 4.79
+   "summary": "বিগ ব্যাশ লিগসহ টিভিতে আজকের খেলা Bangla Telegraph টিভি সূচি (বৃহস্পতিবার, ৩১ ডিসেম্বর ২০২৬) bdnews24.com ডি থ্রি ট্রফি ও নারী ফুটবল লিগসহ টিভিতে আজকের খেলা RTV News টিভিতে আজকের খেলা (৩১ ডিসেম্বর, ২০২৬) সময়ের কণ্ঠস্বর ",
+   "published": 1798690566,
+   "score": 2.67
   },
   {
-   "id": "35ebaa7ed553",
-   "title": "অরেঞ্জ লাইনে চলল পরিদর্শন",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa3pWU3ptMWhsLWJEbDc1dE93QzFtRmk1RklXSTVETE96VllKMHF0M1FDbHpwdFk3X0NHbU81dkwxdVlBWU1mZE95QmZFRmN1QXRrd0RwSW1IeGZCaE4yVGVnY1NKLVk2cG9VSzRRWUhFMjdQUENwendpRkQxd0NaRDZtS0dwbTJBMEtKSmRLVHRWLXVZbG1WUFFRT0dTN0FDVC1RU2syVnJvd29US0pITm1pekdkVVpsZWVPRU50bFBkaGhOSzJZaWNKX1Q3NGZmeE1HS3N3dEdNZVXSAegBQVVfeXFMUHVnYzVrQlRYZDczYkxNalk1LWYxVVZTR0MtNWxYUTdqcjdRMDFCbU5ZYnNaT3ctRjl6S0FYMzJxd3NJdG96aDNUam42ZGstaVlRcmNrSTNCTWpFNTBxRTN1S1NKczRkSjQ0MXpGd2JPdHRaNHF4NHZ1aFVaWkx6R1Q0UGpwRlBQZFVtSjdmLUJnZ1JTNU5MdldXNDhBSUJ1c0FQRE52LTlPZ3JocUtFWVdTVmE4ajcyVWtyc2JHNzgzRmc5ekROenpDR2xicTByX3RuVFN3MmpNdkpoNkJfSVR2Ym8ySDI0eg?oc=5",
-   "source": "Ei Samay",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=eisamay.com&sz=64",
+   "id": "e5de983ad04c",
+   "title": "কারও সাফল্য, কারও ব্যর্থতা!",
+   "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQWncwLU50ZWdfVTI4dE5jSTFGUTV2OEhsYkpGT0JJclNHVVpXeHFVc0FBVEJmZE80ZWJNT3B4bDZ4Y1puTV9kWnMzcTVWQng5cWJsSDJiczRsMnJJM2Mxa2dNZGxyV3Z3Xy1fNmFVaGVjT2xvc0dqWHVLLWJjclpORFp0QkVPcUtfSEtJX3ExaFo0WXNwaVVuTGNiMnFRdElyRnFkZEc5NEV1Vl9xNUdEWFZWYnFqOEd5WHAzdW1UMTlKWXNJOEU4dEljVkNCZHNxY1ZtY0NxS0lpR3RWWTRiSXNaV1czTXIwZG9lU0VPbjdxUnZucDJNMFhiNk9Dei1Bb1FsdlpHNTJWT3owc29CQTJzdndtWk1GZlBLemZMWGpoaHMxWVhNM1labHdpbjQ1YU1PWGo0NFRxM3NUZDRibm9qT1R6ekxudF9fZzl0bGV0djFENmQ1ZnVrSWp1djk3TVE?oc=5",
+   "source": "SAMAKAL",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=samakal.com&sz=64",
    "image": "",
-   "summary": "অরেঞ্জ লাইনে চলল পরিদর্শন Ei Samay বারাসত পর্যন্ত মেট্রো লাইনের সম্প্রসারণ সম্ভব নয়! মুখ্যমন্ত্রীর সাংসদ-ভ্রাতার প্রশ্নের জবাবে জানিয়ে দিলেন রেলমন্ত্রী বৈষ্ণব Anandabazar Patrika বারাসাত পর্যন্ত সম্ভব নয় মেট্রো লাইনের স",
-   "published": 1798686320,
-   "score": 4.74
+   "summary": "কারও সাফল্য, কারও ব্যর্থতা! SAMAKAL Look Back 2026 Tollywood: রাজ্যে সরকার বদলের পাশাপাশি টলিউডেও ভোলবদল! ২০২৬-এ কতটা বদলাল বাংলা ABP Ananda আছে মৃত্যু, আছে উষ্মা, আর কীর্তি দাদাদের! তার সঙ্গে থাকে আরও কিছু, বলে গেল ‘স্প",
+   "published": 1798687800,
+   "score": 2.28
   },
   {
    "id": "09029367c922",
@@ -1835,9 +1725,9 @@
    "source": "Anandabazar Patrika",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.anandabazar.com&sz=64",
    "image": "",
-   "summary": "দু’দিনের উত্তরপ্রদেশ সফরে মুখ্যমন্ত্রী। বাংলাদেশের পরিস্থিতি, হাসিনা-বিতর্ক। ঠান্ডা কবে ফিরবে। নজরে কী কী Anandabazar Patrika West Bengal News Updates: বৃহস্পতিবার বাড়তি মেট্রো, যাত্রী নিরাপত্তায়ও বড় ব্যবস্থা TV9 Bangl",
+   "summary": "দু’দিনের উত্তরপ্রদেশ সফরে মুখ্যমন্ত্রী। বাংলাদেশের পরিস্থিতি, হাসিনা-বিতর্ক। ঠান্ডা কবে ফিরবে। নজরে কী কী Anandabazar Patrika ‘এক রহেঙ্গে তো সেফ রহেঙ্গে’! ভোটের আগে উত্তরপ্রদেশে প্রচারে শুভেন্দু তুললেন তৃণমূল, ওবিসি, অনু",
    "published": 1798683797,
-   "score": 4.39
+   "score": 1.73
   },
   {
    "id": "75c82944bd64",
@@ -1848,7 +1738,7 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b6bc/live/ace6edd0-0465-11f2-b462-6bbda1ac84cb.jpg",
    "summary": "বাংলাদেশের ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা সীমান্তের শূন্যরেখা পর্যন্ত যে আসতে পেরেছিলেন, সেই ঘটনার প্রেক্ষাপটে ভারতের প্রতি বাংলাদেশের সন্দেহ-অবিশ্বাস আরও গভীর হয়েছে। ভারতের সক্রিয় সহযোগিতা বা সমর্থনের বিষয়টি বাংল",
    "published": 1798682627,
-   "score": 6.23
+   "score": 3.57
   },
   {
    "id": "3e1575e2efd2",
@@ -1859,6 +1749,50 @@
    "image": "",
    "summary": "কিউবায় যুক্তরাষ্ট্রের হামলা দু দেশের মধ্যে চলে আসা দ্বন্দ্বে নতুন অধ্যায়ের সূচনা করেছে৷ ডনাল্ড ট্রাম্পের সম্ভাব্য উদ্দেশ্যগুলো বিশ্লেষণের পাশাপাশি আলোচনার মাধ্যমে সমস্যা সমাধানের সম্ভাবনাও খতিয়ে দেখেছে ডয়চে ভেলে৷",
    "published": 1798644900,
+   "score": 0.0
+  },
+  {
+   "id": "43020522ad8c",
+   "title": "শেখ হাসিনার ফেরার চেষ্টার দিনে কুষ্টিয়া কারাগারে কী ঘটেছিল?",
+   "link": "https://www.bbc.com/bengali/articles/cwrkkxmnek60o?at_medium=RSS&at_campaign=rss",
+   "source": "বিবিসি বাংলা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=64",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1de0/live/f9815280-0455-11f2-b858-7d969661e661.jpg",
+   "summary": "কুষ্টিয়া সদর থানার ভারপ্রাপ্ত কর্মকর্তা জাকির হোসেন বিবিসি বাংলাকে বলেছেন, মামলায় জেলা কারাগারের ১০ জন কয়েদির নাম উল্লেখ করে এবং অজ্ঞাতনামা আরও প্রায় এক হাজার বন্দিকে আসামি করা হয়েছে। এ ঘটনার তদন্ত করছে কারা অধিদপ্তর ও জ",
+   "published": 1798644239,
+   "score": 2.0
+  },
+  {
+   "id": "8c22e7a8a131",
+   "title": "সেনা-পুলিশের যৌথ অভিযানের 'টার্গেট' কারা, চলবে কতদিন?",
+   "link": "https://www.bbc.com/bengali/articles/crgjj5j331lwo?at_medium=RSS&at_campaign=rss",
+   "source": "বিবিসি বাংলা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=64",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b994/live/92a33380-045f-11f2-bf77-69cfcc2b6d8b.jpg",
+   "summary": "বাংলাদেশে অবৈধ অস্ত্র উদ্ধারসহ সব ধরনের অপরাধ দমনে দেশজুড়ে যৌথ অভিযান শুরু করেছে বিএনপি সরকার। সেনাবাহিনী, বর্ডার গার্ড বাংলাদেশ (বিজিবি), পুলিশ, স্পেশাল রেসপন্স ব্যাটালিয়ন (এসআরবি) এবং গোয়েন্দা সংস্থাগুলোর সমন্বয়ে পর",
+   "published": 1798642007,
+   "score": 2.0
+  },
+  {
+   "id": "510f4a0f3b10",
+   "title": "বাংলাদেশে সহিংসতায় ৪২ মৃত্যু, চার জেলায় সেনা মোতায়েন",
+   "link": "https://www.dw.com/bn/বাংলাদেশে-সহিংসতায়-৪২-মৃত্যু-চার-জেলায়-সেনা-মোতায়েন/a-80322077?maca=ben-rss-ben-all-3197-rdf",
+   "source": "ডয়চে ভেলে",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dw.com&sz=64",
+   "image": "",
+   "summary": "নভেম্বর থেকে বাংলাদেশে চলমান রাজনৈতিক সহিংসতায় ৪২ জন নিহত ও প্রায় ২০ হাজার মানুষ গ্রেপ্তার হয়েছেন৷ পরিস্থিতি নিয়ন্ত্রণে দেশজুড়ে যৌথ অভিযান জোরদার ও চার জেলায় সেনা মোতায়েন করা হয়েছে৷",
+   "published": 1798641780,
+   "score": 0.0
+  },
+  {
+   "id": "3ef37014b5c7",
+   "title": "ব্রিগেডে লক্ষ কণ্ঠে গীতাপাঠের আসরে সম্প্রীতির বার্তা, নজর কাড়লেন মুসলিম সম্প্রদায়ের প্রতিনিধিরা",
+   "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPMmxWNEdfWWJmZmgxN01hY05rdkU4Q0ZhdHlXVVBaUzh3bG5pWHF2TjVCcWNaM3djZXhXb001Y1ZrM09OdmZ2dDFlQzFvaDZrMHpkT3ZtclRYcmNmTS05TmxWUnU2QnlFQmhEdXZvXzFjZnN5dHN3QjB5X0NkME8wNVdKNU1ILUJrTFlqN1Z5OTd1LWxZYjhFZHpLdFczYU5QanNVV3pQYUx4UUdyTVczbjFRZ1FHdWd1WEJBTXhlVjNQemlJbU9QUldhQ1RnZlJ2MXdDUHo0cXF6eS1STDVGWWJrSHNLN0ZKem54UVlnMkNEQmpjX21MVjhzb1MxSXdkVGYzVUwxSTlkRFVwN0lhaU9Vem5RRmdJUW1jMlB4Y21rVkt6VUJCN29mZkJlZlItUkw5dzhvUnloYTUwdmNQbVF0LUMxU2JoQVBJYw?oc=5",
+   "source": "News18 Bengali",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=bengali.news18.com&sz=64",
+   "image": "",
+   "summary": "ব্রিগেডে লক্ষ কণ্ঠে গীতাপাঠের আসরে সম্প্রীতির বার্তা, নজর কাড়লেন মুসলিম সম্প্রদায়ের প্রতিনিধিরা News18 Bengali হিন্দুদের এক হাতে অস্ত্র, অন্য হাতে শাস্ত্র ধরার আহ্বান দৈনিক ইনকিলাব ‘আমরা হিন্দু, সবার মঙ্গলের জন্য কাজ ক",
+   "published": 1798620720,
    "score": 0.0
   }
  ],
@@ -1871,217 +1805,217 @@
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=64",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/250f/live/e61d1a30-0531-11f2-99bc-6bc8f8b395ce.jpg",
    "summary": "বিশ্বের বিভিন্ন অঞ্চল ইংরেজি নতুন বছর ২০২৭ সালকে স্বাগত জানাচ্ছে নানা আয়োজনে। অন্যান্য অঞ্চলের তুলনায় বেশ কয়েক ঘণ্টা আগে নতুন বছরকে স্বাগত জানিয়েছেন প্রশান্ত মহাসাগরের পূর্ব দিকের ছোটো দ্বীপগুলোর বাসিন্দারা।",
-   "published": 1798738575,
-   "score": 14.0
+   "published": 1798757751,
+   "score": 24.0
   },
   {
-   "id": "c9d94d9fc2af",
-   "title": "এবার এসএসসি পরীক্ষার প্রতিটি কক্ষে থাকবে সিসিটিভি ক্যামেরা",
-   "link": "https://www.jagonews24.com/education/news/1196145",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
-   "image": "",
-   "summary": "২০২৭ সালের এসএসসি পরীক্ষায় দেশের সব কেন্দ্রের প্রতিটি কক্ষে থাকবে সিসিটিভি ক্যামেরা। সুষ্ঠু, নকলমুক্ত ও শান্তিপূর্ণ পরিবেশে পরীক্ষা আয়োজনের লক্ষ্যে সিসিটিভি ক্যামেরা স্থাপন বাধ্যতামূলক করা হয়েছে। এরই মধ্যে এ নির্দেশনা বা",
-   "published": 1798738302,
-   "score": 11.96
-  },
-  {
-   "id": "050bfa417069",
-   "title": "ঝিনাইগাতীতে ক্ষুদ্র নৃগোষ্ঠীর তত্ত্বাবধায়কের রক্তাক্ত মরদেহ উদ্ধার",
-   "link": "https://www.ajkerpatrika.com/bangladesh/sherpur/ajpisw1v4or4s",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/নিহত-6ce222.jpg",
-   "summary": "শেরপুরের ঝিনাইগাতীতে দুলাল কোচ নামে এক ক্ষুদ্র নৃগোষ্ঠীর যুবকের রক্তাক্ত মরদেহ উদ্ধার করেছে পুলিশ। বৃহস্পতিবার দুপুরে উপজেলার নলকুড়া ইউনিয়নের ডাকাবর গ্রামের মো. আলমগীর হোসেনের বাড়ি থেকে তাঁর মরদেহ উদ্ধার করা হয়। এ সময় পু",
-   "published": 1798738063,
-   "score": 13.93
-  },
-  {
-   "id": "1674042a4343",
-   "title": "চীনের সঙ্গে উত্তেজনার কারণ হতে পারেন মঙ্গোলিয়ার ১১ বছর বয়সী নতুন ধর্মীয় নেতা",
-   "link": "https://www.ajkerpatrika.com/international/asia/ajpjrotrolgw7",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/ruyjhngfiujm-1d647f.jpg",
-   "summary": "মঙ্গোলিয়ার নতুন আধ্যাত্মিক নেতা হিসেবে নির্বাচিত হয়েছে ১১ বছর বয়সী এক বালক। তিব্বতি বৌদ্ধধর্মের কয়েক শতাব্দী পুরোনো ঐতিহ্য অনুসরণ করে তাকে জেবৎসুন্দাম্বা খুতুখতু বা বোগদ গেগেনের দশম পুনর্জন্ম হিসেবে স্বীকৃতি দেওয়া হয়েছে।",
-   "published": 1798737917,
-   "score": 13.91
-  },
-  {
-   "id": "be97fb38c6c1",
-   "title": "হঠাৎ বিকট শব্দ, মহাসড়কে গাড়ি থামতেই গলায় ছুরি ধরে ডাকাত দল",
-   "link": "https://www.prothomalo.com/bangladesh/district/wbr5kqf3o2",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/oalnybpl/WhatsApp-Image-2026-12-31-at-11.06.10-PM.jpeg",
-   "summary": "শব্দ শুনে চালক গাড়ি থামিয়ে নিচে নামতেই তাঁকে ঘিরে ধরে অস্ত্রধারী কয়েকজন। গলায় ছুরি ধরে জিম্মি করা হয় গাড়িতে থাকা এক সেনাসদস্যের স্ত্রী ও মেয়েকে।",
-   "published": 1798737732,
+   "id": "cba8e840c0e8",
+   "title": "বুর্জ খলিফার আতশবাজি, ড্রোন শো ও সার্কাসে ২০২৭ সালকে বরণ করল দুবাই",
+   "link": "https://www.dhakapost.com/probash/509565",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/burge-khalifa-dubai-20270101044150.jpg?cid=509565",
+   "summary": "",
+   "published": 1798756910,
    "score": 13.88
   },
   {
-   "id": "4f80113116f0",
-   "title": "খুলনা রেঞ্জের ডিআইজি রেজা ঢাকায়, রংপুরে বাশার",
-   "link": "https://www.jagonews24.com/national/news/1196144",
+   "id": "be2588327065",
+   "title": "ভুয়া গুদামে সার ডিলার নিয়োগ, পানির পাইপ-শৌচাগারেও অনিয়ম",
+   "link": "https://www.jagonews24.com/economy/news/1196159",
    "source": "জাগো নিউজ",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
    "image": "",
-   "summary": "বাংলাদেশ পুলিশের পাঁচজন ঊর্ধ্বতন কর্মকর্তাকে বদলি করেছে স্বরাষ্ট্র মন্ত্রণালয়। এর মধ্যে ঢাকা রেঞ্জের ডিআইজি ও রংপুর রেঞ্জের ডিআইজিকে পরিবর্তন করে নতুন দুই কর্মকর্তাকে দায়িত্ব দেওয়া হয়েছে...",
-   "published": 1798737297,
-   "score": 11.82
+   "summary": "দেশের চার জেলায় বিভিন্ন সরকারি প্রকল্প ও প্রতিষ্ঠানে অনিয়ম, দুর্নীতি এবং অর্থ আত্মসাতের অভিযোগে অভিযান চালিয়েছে দুর্নীতি দমন কমিশনের (দুদক) এনফোর্সমেন্ট ইউনিট...",
+   "published": 1798756530,
+   "score": 11.83
   },
   {
-   "id": "24ea96e6a044",
-   "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের বিচার অপরিহার্য, বললেন চিফ প্রসিকিউটর ও অন্যান্য খবর",
-   "link": "https://www.prothomalo.com/video/bangladesh/63s577uawn",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/n69a5am9/AUDIO-NEWS-THUMB-UP.jpg",
-   "summary": "",
-   "published": 1798737289,
-   "score": 13.82
-  },
-  {
-   "id": "98e3afa80cbd",
-   "title": "সুদ ২–৩ শতাংশ কমলে ৮১ শতাংশ উদ্যোক্তা ঋণ ৫০ শতাংশ বেশি নেবেন",
-   "link": "https://www.prothomalo.com/business/bank/kobo0qa1ed",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/s66b9221/WhatsApp-Image-2026-12-31-at-11.05.17-PM.jpeg",
-   "summary": "বেসরকারি খাতের ঋণপ্রবাহ বাড়াতে নীতি সুদহার কমিয়েছে বাংলাদেশ ব্যাংক। তবে বিনিয়োগ বাড়াতে ব্যবসার পরিবেশের উন্নয়নও জরুরি।",
-   "published": 1798737248,
-   "score": 13.82
-  },
-  {
-   "id": "b493eb51b8ab",
-   "title": "টানা ৮ বছর গ্রাহকের কাছে দেশসেরা ব্র্যান্ড বিকাশ",
-   "link": "https://www.prothomalo.com/video/9bp7aouyub",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/qpmo1wkw/WhatsApp-Image-2026-12-31-at-3.08.28-PM-1.jpeg",
-   "summary": "",
-   "published": 1798737160,
-   "score": 13.8
-  },
-  {
-   "id": "16e698d115ee",
-   "title": "প্রপদের কার্যালয় দখল ঘিরে মারামারি: ঢাবিতে ছাত্রশক্তি ও বাম ছাত্রসংগঠনগুলোর পাল্টাপাল্টি বিক্ষোভ মিছিল",
-   "link": "https://www.prothomalo.com/bangladesh/capital/j6bevpete7",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "",
-   "summary": "",
-   "published": 1798736768,
-   "score": 11.75
-  },
-  {
-   "id": "2b1e0e91edfa",
-   "title": "৪ জেলায় নতুন পুলিশ সুপার নিয়োগ দিলো সরকার",
-   "link": "https://www.jagonews24.com/national/news/1196143",
-   "source": "জাগো নিউজ",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
-   "image": "",
-   "summary": "যশোর, নড়াইল, শরীয়তপুর ও ময়মনসিংহ জেলায় নতুন পুলিশ সুপার (এসপি) নিয়োগ দিয়েছে সরকার। বৃহস্পতিবার (৩১ ডিসেম্বর) স্বরাষ্ট্র মন্ত্রণালয়ের পুলিশ-১ শাখা থেকে এ সংক্রান্ত একটি প্রজ্ঞাপন জারি করা হয়...",
-   "published": 1798736713,
-   "score": 11.74
-  },
-  {
-   "id": "cc1deae3a50a",
-   "title": "২৮ ডিসেম্বর শুধু শেখ হাসিনাকে পুশ ইন নয়, এটা ছিল বাংলাদেশ দখলের পরিকল্পনা",
-   "link": "https://www.prothomalo.com/bangladesh/district/l21o1q91s3",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/osakcccf/cumilla1.jpg",
-   "summary": "কুমিল্লার দেবীদ্বার উপজেলা পরিষদ চত্বরের কেন্দ্রীয় শহীদ মিনারে এক সমাবেশে প্রধান অতিথির বক্তব্যে নাহিদ ইসলাম এ কথা বলেন।",
-   "published": 1798736401,
-   "score": 13.7
-  },
-  {
-   "id": "e3860d67d83a",
-   "title": "সিলেটের তামাবিল সীমান্তে অনুপ্রবেশ, বিজিবির হাতে বিএসএফ সদস্য আটক",
-   "link": "https://www.dhakapost.com/country/509553",
+   "id": "faf7ad471bb6",
+   "title": "শিক্ষার্থীদের জন্য সুখবর, আবারও শুরু হচ্ছে উপবৃত্তির আবেদন",
+   "link": "https://www.dhakapost.com/national/509564",
    "source": "ঢাকা পোস্ট",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
-   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/dhaka-post-9-20261231225737.jpg?cid=509553",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/prime-minister-help-trust-20270101040931.jpg?cid=509564",
    "summary": "",
-   "published": 1798736306,
-   "score": 23.68
+   "published": 1798754971,
+   "score": 13.61
   },
   {
-   "id": "495e591899f2",
-   "title": "৬ দেশ ও ৪৯ দূতাবাসে নববর্ষের শুভেচ্ছা পাঠালেন তারেক রহমান",
-   "link": "https://www.jagonews24.com/national/news/1196142",
+   "id": "56cbb41f8813",
+   "title": "৩৯ বছর পর ঢাবিতে প্রথম বর্ষে ক্লাস করবেন বিএনপির এমপি কামরুজ্জামান রতন",
+   "link": "https://www.dhakapost.com/campus/509563",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/du-logo-20270101033222.jpg?cid=509563",
+   "summary": "",
+   "published": 1798752742,
+   "score": 23.3
+  },
+  {
+   "id": "1e425c0c45ad",
+   "title": "নিরাপত্তার কারণে বন্ধ থাকা বেনাপোল রুটের সব ট্রেন চালু হচ্ছে আজ",
+   "link": "https://www.jagonews24.com/country/news/1196158",
    "source": "জাগো নিউজ",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
    "image": "",
-   "summary": "কূটনৈতিক শিষ্টাচারের এক নতুন দিগন্ত উন্মোচন করলেন প্রধানমন্ত্রী তারেক রহমান। সার্কভুক্ত ছয়টি দেশ—ভুটান, ভারত, মালদ্বীপ, নেপাল, পাকিস্তান ও শ্রীলঙ্কার সরকারপ্রধানদের কাছে ইংরেজি নববর্ষ ২০২৭ উপলক্ষে প্রধানমন্ত্রীর পক্ষ থেক",
-   "published": 1798736286,
-   "score": 11.68
+   "summary": "নতুন বছরের প্রথম দিন শুক্রবার (১ জানুয়ারি) থেকে যশোরের বেনাপোল থেকে দুটি আন্তনগর ও একটি কমিউটার ট্রেন আবারও চলবে। বৃহস্পতিবার (৩১ ডিসেম্বর) রেলওয়ে পশ্চিম অঞ্চলের জেনারেল ম্যানেজারের সই করা এক পত্রে বিষয়টি জানা গেছে...",
+   "published": 1798752495,
+   "score": 11.27
   },
   {
-   "id": "2fc013bc1dce",
-   "title": "ইউপি নির্বাচনের মনোনয়ন নিতে আসা কার্যক্রম নিষিদ্ধ আ.লীগ নেতাকে মারধর",
-   "link": "https://www.ajkerpatrika.com/bangladesh/meherpur/ajpue1h0zxf7r",
+   "id": "97d9f7ae1b45",
+   "title": "আজকের নামাজের সময়সূচি: ০১ জানুয়ারি ২০২৭",
+   "link": "https://www.ajkerpatrika.com/islam/ajp2cty1skivb",
    "source": "আজকের পত্রিকা",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/মারধর-2965c8.jpg",
-   "summary": "মেহেরপুর সদর উপজেলার কুতুবপুর ইউনিয়নের কার্যক্রম নিষিদ্ধ সংগঠন আওয়ামী লীগের নেতা ও সাবেক ইউপি সদস্য গোলাম মোর্তজা মতুকে গণপিটুনি দিয়ে পুলিশে সোপর্দ করেছেন স্থানীয় বিএনপি নেতা-কর্মীরা। স্থানীয় নির্বাচনে অংশ নিতে চেয়ারম্যা",
-   "published": 1798736237,
-   "score": 13.68
+   "image": "https://images.ajkerpatrika.com/original_images/Jummah-juma-Friday-salat-time-Islam-namaz.jpg",
+   "summary": "নামাজ আমাদের জীবনের এক অবিচ্ছেদ্য অংশ। একজন মুমিনের জন্য নামাজ হলো আধ্যাত্মিক প্রশান্তি ও জীবনের বরকত লাভের সর্বোত্তম মাধ্যম। প্রতিদিন সময়মতো নামাজ আদায় করা প্রতিটি মুসলমানের ওপর ফরজ। নিচে ঢাকা ও তার পার্শ্ববর্তী এলাকার ",
+   "published": 1798750854,
+   "score": 13.04
   },
   {
-   "id": "b15ab023aac2",
-   "title": "এক বছরে ১৪৪টি বন্য প্রাণী উদ্ধার করল বন্য প্রাণী সেবা ফাউন্ডেশন",
-   "link": "https://www.ajkerpatrika.com/bangladesh/moulvibazar/ajppmg1bozqwg",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/শ্রীমঙ্গল-48c327.jpg",
-   "summary": "নিরাপদ আবাসস্থল সংকুচিত হওয়া এবং খাদ্য সংকটের কারণে লোকালয়ে বাড়ছে বন্যপ্রাণীর আনাগোনা। কখনো বসতবাড়ি, কখনো চা-বাগান, বাজার কিংবা মহাসড়কের পাশে দেখা মিলছে বিভিন্ন প্রজাতির বন্যপ্রাণীর। এসব প্রাণীকে হত্যা না করে নিরাপদে উদ্",
-   "published": 1798736058,
-   "score": 13.65
-  },
-  {
-   "id": "fbb50ec569db",
-   "title": "যশোর ও নড়াইলের ডিসিকে দায়িত্ব থেকে প্রত্যাহার",
-   "link": "https://www.ajkerpatrika.com/national/ajp6hmeobuoux",
-   "source": "আজকের পত্রিকা",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/jnprssn-mntrnly.jpg",
-   "summary": "যশোর ও নড়াইলের জেলা প্রশাসককে (ডিসি) দায়িত্ব থেকে প্রত্যাহার করেছে সরকার। এ বিষয়ে আজ বৃহস্পতিবার (৩১ ডিসেম্বর) রাতে পৃথক প্রজ্ঞাপন জারি করেছে জনপ্রশাসন মন্ত্রণালয়। বিস্তারিত",
-   "published": 1798736005,
-   "score": 23.64
-  },
-  {
-   "id": "40365354b3fb",
-   "title": "কে এই সিলভিয়া তুয়া, যাঁর যোগ দেওয়ার পর জয়ের দেখা পাচ্ছে ইউনাইটেড",
-   "link": "https://www.prothomalo.com/sports/football/u6yigq7052",
+   "id": "53900662ccf0",
+   "title": "ভারতের অঙ্গরাজ্য হওয়ার জন্য দেশ স্বাধীন করিনি: আবদুস সালাম",
+   "link": "https://www.prothomalo.com/politics/r90m8n1dpx",
    "source": "প্রথম আলো",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/mgycv216/2026-12-30T192159Z1204939871UP1EMCU1HSMB3RTRMADP3SOCCER-ENGLAND-MUN-SUN.JPG",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/5h8d4ab3/Abdus-Salam-01.jpeg",
+   "summary": "তিনি বলেছেন, বাংলাদেশের এক ইঞ্চি জমির মর্যাদা রক্ষায় প্রয়োজনে জীবন দিতে হবে, তবু আপস করা যাবে না।",
+   "published": 1798750764,
+   "score": 13.03
+  },
+  {
+   "id": "dc044821bd93",
+   "title": "খুলনায় আতঙ্ক কাটছেই না: এক বছরে ৯২ হত্যাকাণ্ড",
+   "link": "https://www.ajkerpatrika.com/bangladesh/khulna/ajp6nw22r92wo",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/Untitled-2-4e90f7.jpg",
+   "summary": "দেশের অন্যান্য অঞ্চলের তুলনায় ২০২৬ সালে খুনখারাপি, চাঁদাবাজি, মব, গোলাগুলিসহ অপরাধপ্রবণতার কারণে আলোচনায় ছিল খুলনা। নগর ও জেলায় হত্যা মামলা হয়েছে ৮৭টি। হত্যাকাণ্ডের ঘটনা ঘটেছে ৯২টি। বিস্তারিত",
+   "published": 1798750702,
+   "score": 13.02
+  },
+  {
+   "id": "72da7c5475da",
+   "title": "যশোরের নতুন পুলিশ সুপার তৌহিদুল আরিফ",
+   "link": "https://www.dhakapost.com/country/509562",
+   "source": "ঢাকা পোস্ট",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.dhakapost.com&sz=64",
+   "image": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/police-super-jashore-20270101025540.jpg?cid=509562",
    "summary": "",
-   "published": 1798735924,
-   "score": 13.63
+   "published": 1798750540,
+   "score": 13.0
   },
   {
-   "id": "53bc1715bb43",
-   "title": "কে এই সিলভিয়া তুয়া, যাঁর যোগ দেওয়ার পর জয়ের দেখা পাচ্ছে ইউনাইটেড",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RX1lMd1poNmhMb0l1SlF3NTR6Mm5LNW5vY3ZEN1JlblhNNjRVakJYZll5SDczbjZXVzVoWE5jM0VHOVVOeW14WkhadFF5eEZIajRlNk1INS1CbGtsUjlETW55c9IBcEFVX3lxTE9GNkl3RVVHc1dHUXZaNUsxZ0xqUlRmVlo1bC1ReGtaYjJrUjlhRS0tSkEtdzFHTHdTTnplak1LbzZCXzF5VjFLckdmZDFVY0dSdS16QXJqQ3k2Mk9QZlpJaUNYY0lYMU5NcFRBTmRZRUk?oc=5",
-   "source": "প্রথম আলো",
-   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "id": "fc725a11aef3",
+   "title": "কৃষি গুচ্ছ পরীক্ষার্থীদের যাতায়াতে বাকৃবির বিশেষ বাস সার্ভিস",
+   "link": "https://www.jagonews24.com/campus/news/1196157",
+   "source": "জাগো নিউজ",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.jagonews24.com&sz=64",
    "image": "",
-   "summary": "কে এই সিলভিয়া তুয়া, যাঁর যোগ দেওয়ার পর জয়ের দেখা পাচ্ছে ইউনাইটেড প্রথম আলো",
-   "published": 1798735924,
-   "score": 11.63
+   "summary": "কৃষি গুচ্ছ পদ্ধতিতে স্নাতক প্রথম বর্ষের ২০২৬-২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষা সামনে রেখে পরীক্ষার্থীদের যাতায়াত সহজ করতে বিশেষ বাস সার্ভিস চালুর সিদ্ধান্ত নিয়েছে বাংলাদেশ কৃষি বিশ্ববিদ্যালয় (বাকৃবি) কর্তৃপক্ষ...",
+   "published": 1798750510,
+   "score": 10.99
   },
   {
-   "id": "60ab2afc65be",
-   "title": "সুবর্ণচরে মোটরসাইকেল দুর্ঘটনায় কিশোর নিহত",
-   "link": "https://www.ajkerpatrika.com/bangladesh/noakhali/ajpy967mno2qr",
+   "id": "bee89b6136c5",
+   "title": "ভোলার বোরহানউদ্দিন: সড়ক পাকা হয়নি তিন বছরেও, উড়ছে ধুলা",
+   "link": "https://www.ajkerpatrika.com/bangladesh/bhola/ajp6d9z87qhce",
    "source": "আজকের পত্রিকা",
    "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
-   "image": "https://images.ajkerpatrika.com/original_images/Untitled-15-37c244.jpg",
-   "summary": "নোয়াখালীর সুবর্ণচর উপজেলায় মোটরসাইকেলের নিয়ন্ত্রণ হারিয়ে বৈদ্যুতিক খুঁটিতে ধাক্কা লেগে নুর ইসলাম রনি (১৫) নামের এক কিশোর নিহত হয়েছে। এ ঘটনায় মোটরসাইকেলের অপর আরোহী আবির হোসেন গুরুতর আহত হয়েছে। বিস্তারিত",
-   "published": 1798735772,
-   "score": 13.61
+   "image": "https://images.ajkerpatrika.com/original_images/রাস্তা-2-0da291.jpg",
+   "summary": "ভোলার বোরহানউদ্দিন উপজেলার সাচড়া ইউনিয়নের দরুন বাজার থেকে সোনা বাজার পর্যন্ত ছয় কিলোমিটার সড়ক পাকাকরণের কাজ প্রায় তিন বছরেও শেষ করতে পারেনি ঠিকাদারি প্রতিষ্ঠান। সড়কের কাজ মাঝপথে বন্ধ থাকায় দীর্ঘদিন ধরে দুর্ভোগ পোহাচ্ছেন ",
+   "published": 1798750103,
+   "score": 12.94
+  },
+  {
+   "id": "acab11932cdf",
+   "title": "বরিশাল বিভাগীয় পুলিশ হাসপাতাল: ১৪ হাজার পুলিশের জন্য ৪ চিকিৎসক",
+   "link": "https://www.ajkerpatrika.com/bangladesh/barisal/ajprp5eu7u2ah",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/বিভাগীয়-পুলিশ-f425b9.jpg",
+   "summary": "প্রায় ১৪ হাজার পুলিশ সদস্য ও তাঁদের পরিবারের চিকিৎসাসেবার দায়িত্ব বরিশাল বিভাগীয় পুলিশ হাসপাতালের। অথচ হাসপাতালটিতে চিকিৎসক রয়েছেন মাত্র চারজন। প্রতিদিন গড়ে ৫০০ রোগীর চাপ সামলাতে গিয়ে হিমশিম খাচ্ছেন তাঁরা। ফলে দীর্ঘ সময় ",
+   "published": 1798749816,
+   "score": 12.9
+  },
+  {
+   "id": "db9adf400b84",
+   "title": "ঢাকা বিশ্ববিদ্যালয়ের হলে ঝুলন্ত অবস্থায় শিক্ষার্থীকে উদ্ধার, হাসপাতালে নেওয়ার পর মৃত ঘোষণা",
+   "link": "https://www.prothomalo.com/bangladesh/capital/88310quw9k",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo/import/media/2017/08/18/7f5d1edb8552aedeb9fb0a48e86d8e3d-5996e94ebf1d6.jpg",
+   "summary": "ওই শিক্ষার্থীর নাম মেহেদী হাসান। তিনি বিশ্ববিদ্যালয়ের ম্যানেজমেন্ট বিভাগের ২০২০-২১ শিক্ষাবর্ষের শিক্ষার্থী। তাঁর বাড়ি গোপালগঞ্জ জেলার মুকসুদপুর এলাকায়। তবে তাঁর পরিবার খুলনায় থাকত।",
+   "published": 1798749770,
+   "score": 12.89
+  },
+  {
+   "id": "c2c0d17bb71e",
+   "title": "গোপালগঞ্জ হয়ে ১১ জেলার যান চলাচল স্বাভাবিক, ফিরছে স্বস্তি",
+   "link": "https://www.prothomalo.com/bangladesh/m5zs22efci",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/em3q5r0a/Capture.PNG",
+   "summary": "সেনাবাহিনীসহ যৌথ বাহিনীর টহল–অভিযান। খুলছে দোকানপাট। টানা ১১ দিনের অবরোধের পর সচল হয়েছে ঢাকা–বরিশাল মহাসড়কের টেকেরহাট অংশ।",
+   "published": 1798749363,
+   "score": 12.83
+  },
+  {
+   "id": "348102c9b0a0",
+   "title": "আগামী আগস্টের আগেই শেষ হবে বিচারকাজ",
+   "link": "https://www.ajkerpatrika.com/national/ajpvsseso6grw",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/Aminul-Islam-30cd4c.jpg",
+   "summary": "জুলাই-আগস্টের আন্দোলন চলাকালে মানবতাবিরোধী অপরাধের বিচারের জন্য পুনর্গঠিত আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল এ পর্যন্ত ১০টি মামলার রায় দিয়েছেন। বিচারাধীন রয়েছে বেশ কয়েকটি। বিচারপ্রক্রিয়া নিয়ে কথা বলেছেন ট্রাইব্যুনালের চিফ প্",
+   "published": 1798749149,
+   "score": 12.8
+  },
+  {
+   "id": "a8ae9eb08e2d",
+   "title": "নতুন বছরের অর্থনীতি: প্রবৃদ্ধি বাড়ানোর চেয়ে বড় চ্যালেঞ্জ আস্থা ফেরানো",
+   "link": "https://www.ajkerpatrika.com/business/ajp5s3fgz475t",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/arthnt-ekhno-skcnmkh-07_h2398Lk.jpg",
+   "summary": "নতুন বছর মানেই অর্থনীতিতে নতুন সম্ভাবনার প্রত্যাশা। কিন্তু ২০২৭ সালের শুরুতে দেশের সামনে সম্ভাবনার চেয়ে পুরোনো সংকটের বোঝাই বেশি। মূল্যস্ফীতির চাপ, দুর্বল ব্যাংকব্যবস্থা, বেসরকারি বিনিয়োগে স্থবিরতা, জ্বালানি অনিশ্চয়তা ও ",
+   "published": 1798748731,
+   "score": 12.75
+  },
+  {
+   "id": "65f6c48ef7af",
+   "title": "প্রবাসী আয় কমায় ও ডলার বিক্রির কারণে রিজার্ভ কমে ২৮ বিলিয়ন ডলারের ঘরে",
+   "link": "https://www.prothomalo.com/business/bank/ftgb70e8ks",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2025-09-15/a25kk0eg/10.avif",
+   "summary": "আন্তর্জাতিক মুদ্রা তহবিলের (আইএমএফ) হিসাবপদ্ধতি বিপিএম৬ অনুযায়ী গত ২৪ ডিসেম্বর রিজার্ভের পরিমাণ ছিল ২ হাজার ৯২৫ কোটি মার্কিন ডলার।",
+   "published": 1798748541,
+   "score": 22.72
+  },
+  {
+   "id": "8544acfa6a17",
+   "title": "ক্র্যাবের সভাপতি আলাউদ্দিন, সাধারণ সম্পাদক সিরাজুল",
+   "link": "https://www.prothomalo.com/bangladesh/n87obtljip",
+   "source": "প্রথম আলো",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.prothomalo.com&sz=64",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-31/zk53leod/crab.jpeg",
+   "summary": "বৃহস্পতিবার নির্বাচনের ফল ঘোষণা করা হয়। এর আগে সকাল ৯টা থেকে বিকেল ৪টা পর্যন্ত ভোট গ্রহণ চলে।",
+   "published": 1798748487,
+   "score": 12.71
+  },
+  {
+   "id": "8b97048caf7c",
+   "title": "আইনশৃঙ্খলা: বন্ধ করা যাচ্ছে না মব",
+   "link": "https://www.ajkerpatrika.com/national/ajp9qmx89iwx2",
+   "source": "আজকের পত্রিকা",
+   "sourceIcon": "https://www.google.com/s2/favicons?domain=www.ajkerpatrika.com&sz=64",
+   "image": "https://images.ajkerpatrika.com/original_images/sbrstr-mntrnly_3dTyL1o.jpg",
+   "summary": "কোনোভাবেই বন্ধ করা যাচ্ছে না ‘মব ভায়োলেন্স’ বা বেআইনিভাবে দলবদ্ধ বিশৃঙ্খলার ঘটনা। ড. মুহাম্মদ ইউনূসের অন্তর্বর্তী সরকারের আমলে শুরু হওয়া মব সহিংসতা নির্বাচিত সরকার দায়িত্ব নেওয়ার ১০ মাস পরও তেমন নিয়ন্ত্রণে আসেনি। মাঝে কি",
+   "published": 1798748460,
+   "score": 12.71
   }
  ]
 }
